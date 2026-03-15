@@ -1,0 +1,2337 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsversion='3' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+  <head>
+    <meta content='width=device-width, initial-scale=1, shrink-to-fit=no' name='viewport'/>
+    <meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+    <b:include data='blog' name='all-head-content'/>
+    <title><data:view.title.escaped/></title>
+    
+    <!-- Bootstrap 5 & Icons -->
+    <link href='https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css' rel='stylesheet'/>
+    <link href='https://use.fontawesome.com/releases/v5.15.4/css/all.css' rel='stylesheet'/>
+    <link href='https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&amp;display=swap' rel='stylesheet'/>
+    <link href='https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css' rel='stylesheet'/>
+    
+    <b:skin><![CDATA[
+      /* ADDRESSBAZAR PREMIUM THEME 2026 */
+      :root {
+        --ab-primary: #002e5b;
+        --ab-secondary: #cc0000;
+        --ab-accent: #ff6b35;
+        --ab-dark: #1a2634;
+        --ab-light: #f8f9fc;
+        --ab-gray: #6c757d;
+        --ab-border: #e9ecef;
+        --ab-success: #28a745;
+        --ab-warning: #ffc107;
+        --ab-info: #17a2b8;
+      }
+
+      body {
+        background-color: var(--ab-light);
+        font-family: 'Inter', sans-serif;
+        color: #2d3436;
+        font-size: 14px;
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      /* Typography */
+      h1, h2, h3, h4, h5, h6 {
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      /* Top Bar Enhanced */
+      .top-strip {
+        background: linear-gradient(135deg, #1a2634 0%, #2c3e50 100%);
+        color: #fff;
+        padding: 8px 0;
+        font-size: 13px;
+        border-bottom: 3px solid var(--ab-secondary);
+        position: relative;
+        z-index: 1001;
+      }
+      .top-strip a {
+        color: #fff;
+        text-decoration: none;
+        margin-right: 20px;
+        transition: color 0.3s;
+      }
+      .top-strip a:hover {
+        color: var(--ab-accent);
+      }
+      .top-strip i {
+        margin-right: 5px;
+      }
+
+      /* Header Enhanced */
+      .main-header {
+        background: #fff;
+        padding: 25px 0;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        transition: all 0.3s ease;
+      }
+      .main-header.scrolled {
+        padding: 15px 0;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      }
+      .navbar-brand {
+        font-weight: 800;
+        font-size: 36px;
+        color: var(--ab-primary) !important;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        line-height: 1;
+      }
+      .brand-red {
+        color: var(--ab-secondary);
+      }
+      
+      /* Search Section Enhanced - Exact Original UI */
+      .search-wrapper {
+        background: linear-gradient(135deg, var(--ab-primary), #1a4b7a);
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,46,91,0.2);
+        transition: all 0.3s ease;
+        width: 100%;
+      }
+      .search-wrapper:hover {
+        box-shadow: 0 12px 30px rgba(0,46,91,0.3);
+        transform: translateY(-2px);
+      }
+      .search-wrapper .input-group {
+        background: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+        border: 2px solid transparent;
+        transition: all 0.3s ease;
+      }
+      .search-wrapper .input-group:focus-within {
+        border-color: var(--ab-accent);
+      }
+      .search-wrapper .form-control {
+        height: 52px;
+        border: none;
+        padding: 0 20px;
+        font-size: 15px;
+        background: #fff;
+      }
+      .search-wrapper .form-control:focus {
+        box-shadow: none;
+        outline: none;
+      }
+      .search-wrapper .form-select {
+        height: 52px;
+        border: none;
+        background: #f8f9fa;
+        font-weight: 500;
+        color: var(--ab-primary);
+        cursor: pointer;
+        border-left: 1px solid #dee2e6;
+        width: 140px;
+      }
+      .search-wrapper .form-select:focus {
+        box-shadow: none;
+        outline: none;
+      }
+      .search-wrapper .btn-search {
+        background: var(--ab-secondary);
+        color: #fff;
+        border: none;
+        font-weight: 700;
+        padding: 0 35px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: all 0.3s;
+        position: relative;
+        overflow: hidden;
+        white-space: nowrap;
+      }
+      .search-wrapper .btn-search:hover {
+        background: var(--ab-accent);
+        transform: scale(1.02);
+      }
+
+      /* Mega Stats Bar - Exact Original */
+      .stats-bar {
+        background: #fff;
+        border-radius: 12px;
+        padding: 25px;
+        margin: 30px 0;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.02);
+        border: 1px solid var(--ab-border);
+        transition: all 0.3s ease;
+      }
+      .stats-bar:hover {
+        box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+      }
+      .stat-item {
+        text-align: center;
+        border-right: 1px solid var(--ab-border);
+        transition: transform 0.3s ease;
+      }
+      .stat-item:hover {
+        transform: translateY(-5px);
+      }
+      .stat-item:last-child {
+        border-right: none;
+      }
+      .stat-number {
+        font-size: 32px;
+        font-weight: 800;
+        color: var(--ab-primary);
+        line-height: 1.2;
+      }
+      .stat-label {
+        color: var(--ab-gray);
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      /* Alphabetical Bar Enhanced - Exact Original */
+      .az-bar {
+        background: #fff;
+        border: 1px solid var(--ab-border);
+        margin: 20px 0 30px;
+        padding: 15px;
+        border-radius: 50px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+        position: relative;
+        z-index: 10;
+      }
+      .az-bar a {
+        width: 38px;
+        height: 38px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #edf2f7;
+        margin: 3px;
+        color: var(--ab-primary);
+        font-weight: 700;
+        font-size: 14px;
+        border-radius: 8px;
+        transition: all 0.2s;
+        text-decoration: none;
+        position: relative;
+      }
+      .az-bar a:hover {
+        background: var(--ab-secondary);
+        color: #fff;
+        border-color: var(--ab-secondary);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 10px rgba(204,0,0,0.2);
+      }
+      .az-bar a.active {
+        background: var(--ab-primary);
+        color: #fff;
+        border-color: var(--ab-primary);
+      }
+      .az-bar a .badge-count {
+        position: absolute;
+        top: -8px;
+        right: -8px;
+        background: var(--ab-accent);
+        color: #fff;
+        font-size: 9px;
+        padding: 2px 6px;
+        border-radius: 10px;
+        font-weight: 600;
+      }
+
+      /* Category Cards - Exact Original */
+      .category-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 15px;
+        margin: 25px 0;
+      }
+      .category-card {
+        background: #fff;
+        border: 1px solid var(--ab-border);
+        border-radius: 12px;
+        padding: 20px 15px;
+        text-align: center;
+        transition: all 0.3s;
+        text-decoration: none;
+        color: #2d3436;
+        position: relative;
+        overflow: hidden;
+      }
+      .category-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,46,91,0.1);
+        border-color: var(--ab-primary);
+      }
+      .category-icon {
+        width: 60px;
+        height: 60px;
+        background: var(--ab-light);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 15px;
+        font-size: 24px;
+        color: var(--ab-secondary);
+        transition: all 0.3s;
+      }
+      .category-card:hover .category-icon {
+        transform: scale(1.1);
+        color: var(--ab-accent);
+      }
+      .category-name {
+        font-weight: 600;
+        margin-bottom: 5px;
+      }
+      .category-count {
+        font-size: 12px;
+        color: var(--ab-gray);
+      }
+
+      /* Sidebar Enhanced - Exact Original */
+      .ab-sidebar-box {
+        background: #fff;
+        border: 1px solid var(--ab-border);
+        border-radius: 12px;
+        margin-bottom: 25px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        transition: all 0.3s ease;
+      }
+      .ab-sidebar-box:hover {
+        box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+      }
+      .ab-sidebar-head {
+        background: var(--ab-primary);
+        color: #fff;
+        padding: 15px 20px;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 15px;
+        letter-spacing: 0.5px;
+        position: relative;
+        overflow: hidden;
+      }
+      .ab-sidebar-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        max-height: 400px;
+        overflow-y: auto;
+      }
+      .ab-sidebar-list li {
+        border-bottom: 1px solid #f0f0f0;
+      }
+      .ab-sidebar-list li a {
+        display: flex;
+        align-items: center;
+        padding: 12px 20px;
+        color: #4a5568;
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none;
+        transition: all 0.2s;
+        position: relative;
+      }
+      .ab-sidebar-list li a:hover {
+        background: #f8f9fa;
+        color: var(--ab-secondary);
+        padding-left: 25px;
+      }
+      .ab-sidebar-list li a.active {
+        background: var(--ab-secondary);
+        color: #fff;
+      }
+      .ab-sidebar-list li a.active i {
+        color: #fff;
+      }
+      .ab-sidebar-list i {
+        width: 25px;
+        color: var(--ab-gray);
+        transition: color 0.2s;
+      }
+
+      /* Premium Listing Cards - Exact Original */
+      .listing-card {
+        background: #fff;
+        border: 1px solid var(--ab-border);
+        border-radius: 12px;
+        margin-bottom: 20px;
+        padding: 20px;
+        transition: all 0.3s;
+        position: relative;
+        overflow: hidden;
+      }
+      .listing-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 30px rgba(0,46,91,0.08);
+        border-color: var(--ab-primary);
+      }
+      .listing-card.premium::before {
+        content: '★ PREMIUM';
+        position: absolute;
+        top: 15px;
+        right: -30px;
+        background: var(--ab-accent);
+        color: #fff;
+        padding: 5px 30px;
+        font-size: 11px;
+        font-weight: 700;
+        transform: rotate(45deg);
+        z-index: 1;
+      }
+      .listing-card .featured-badge {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        background: var(--ab-accent);
+        color: #fff;
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 11px;
+        font-weight: 700;
+        z-index: 2;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      }
+      .biz-name {
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--ab-primary);
+        text-decoration: none;
+        margin-bottom: 8px;
+        display: block;
+        transition: color 0.2s;
+      }
+      .biz-name:hover {
+        color: var(--ab-secondary);
+      }
+      .biz-meta {
+        color: var(--ab-gray);
+        font-size: 13px;
+        margin-bottom: 12px;
+      }
+      .biz-meta i {
+        width: 20px;
+        color: var(--ab-secondary);
+      }
+      .biz-tags {
+        margin: 10px 0;
+      }
+      .biz-tag {
+        background: var(--ab-light);
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--ab-primary);
+        margin-right: 8px;
+        display: inline-block;
+        margin-bottom: 5px;
+        transition: all 0.2s;
+        cursor: pointer;
+      }
+      .biz-tag:hover {
+        background: var(--ab-secondary);
+        color: #fff;
+      }
+      .biz-contact {
+        background: #f8f9fc;
+        padding: 12px 15px;
+        border-radius: 8px;
+        margin: 15px 0 0;
+      }
+      .biz-contact-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 8px;
+        font-size: 13px;
+      }
+      .biz-contact-item i {
+        width: 25px;
+        color: var(--ab-secondary);
+      }
+      .btn-details {
+        background: var(--ab-primary);
+        color: #fff !important;
+        padding: 8px 20px;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 13px;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s;
+        border: none;
+        cursor: pointer;
+      }
+      .btn-details:hover {
+        background: var(--ab-secondary);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 10px rgba(204,0,0,0.2);
+      }
+
+      /* Profile Page Enhanced - Exact Original */
+      .profile-header {
+        background: #fff;
+        padding: 35px;
+        border: 1px solid var(--ab-border);
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+      }
+      .profile-cover {
+        height: 200px;
+        background: linear-gradient(135deg, var(--ab-primary), var(--ab-secondary));
+        border-radius: 12px;
+        margin-bottom: 30px;
+        position: relative;
+        overflow: hidden;
+      }
+      .profile-avatar {
+        width: 120px;
+        height: 120px;
+        background: #fff;
+        border-radius: 50%;
+        position: absolute;
+        bottom: -40px;
+        left: 30px;
+        border: 4px solid #fff;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 48px;
+        color: var(--ab-primary);
+        transition: transform 0.3s;
+      }
+      .profile-avatar:hover {
+        transform: scale(1.05);
+      }
+      .profile-info-table {
+        width: 100%;
+        margin-top: 20px;
+        border-collapse: separate;
+        border-spacing: 0 8px;
+      }
+      .profile-info-table td {
+        padding: 12px 15px;
+        background: #f8f9fc;
+        border-radius: 8px;
+        transition: background 0.3s;
+      }
+      .profile-info-table .label-cell {
+        background: var(--ab-primary);
+        color: #fff;
+        font-weight: 600;
+        width: 25%;
+      }
+
+      /* Business Hours - Exact Original */
+      .business-hours {
+        background: #fff;
+        border: 1px solid var(--ab-border);
+        border-radius: 12px;
+        padding: 20px;
+        margin-top: 25px;
+      }
+      .hours-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+        border-bottom: 1px dashed #eee;
+        transition: background 0.2s;
+      }
+      .hours-row .day {
+        font-weight: 600;
+      }
+      .hours-row .time {
+        color: var(--ab-primary);
+      }
+      .open-now {
+        background: var(--ab-success);
+        color: #fff;
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+        display: inline-block;
+      }
+
+      /* Review Section - Exact Original */
+      .reviews-section {
+        background: #fff;
+        border: 1px solid var(--ab-border);
+        border-radius: 12px;
+        padding: 25px;
+        margin-top: 25px;
+      }
+      .review-item {
+        border-bottom: 1px solid #eee;
+        padding: 20px 0;
+      }
+      .review-item:last-child {
+        border-bottom: none;
+      }
+      .reviewer-name {
+        font-weight: 700;
+        color: var(--ab-primary);
+      }
+      .review-rating {
+        color: #ffc107;
+        margin: 5px 0;
+      }
+      .rating-stars i {
+        color: #ffc107;
+        margin-right: 2px;
+      }
+
+      /* Featured Slider - Exact Original */
+      .featured-slider {
+        background: #fff;
+        border-radius: 12px;
+        padding: 25px;
+        margin: 25px 0;
+        border: 1px solid var(--ab-border);
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* Quick Actions - Exact Original */
+      .quick-actions {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        z-index: 999;
+      }
+      .quick-action-btn {
+        width: 50px;
+        height: 50px;
+        background: var(--ab-secondary);
+        color: #fff;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 10px;
+        cursor: pointer;
+        box-shadow: 0 5px 15px rgba(204,0,0,0.3);
+        transition: all 0.3s;
+        border: none;
+        text-decoration: none;
+      }
+      .quick-action-btn:hover {
+        transform: scale(1.1);
+        background: var(--ab-primary);
+      }
+
+      /* Newsletter Section - Exact Original */
+      .newsletter-section {
+        background: linear-gradient(135deg, var(--ab-primary), #1a4b7a);
+        border-radius: 16px;
+        padding: 40px;
+        margin: 40px 0;
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+      }
+      .newsletter-form .form-control {
+        height: 54px;
+        border: none;
+        border-radius: 8px 0 0 8px;
+        padding: 0 20px;
+        transition: all 0.3s;
+      }
+      .newsletter-form .btn {
+        height: 54px;
+        border-radius: 0 8px 8px 0;
+        background: var(--ab-secondary);
+        color: #fff;
+        font-weight: 700;
+        padding: 0 30px;
+        border: none;
+        transition: all 0.3s;
+      }
+      .newsletter-form .btn:hover {
+        background: var(--ab-accent);
+      }
+
+      /* Loading Spinner */
+      .loading-spinner {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        border: 3px solid var(--ab-light);
+        border-radius: 50%;
+        border-top-color: var(--ab-secondary);
+        animation: spin 1s ease-in-out infinite;
+        margin: 20px auto;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+
+      /* No Results */
+      .no-results {
+        text-align: center;
+        padding: 50px;
+        background: #fff;
+        border-radius: 12px;
+        border: 1px dashed var(--ab-border);
+      }
+
+      /* Filter Tags */
+      .filter-tags {
+        background: #fff;
+        padding: 15px 20px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        border: 1px solid var(--ab-border);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+      }
+      .filter-tag {
+        background: var(--ab-light);
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ab-primary);
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        cursor: pointer;
+        transition: all 0.2s;
+      }
+      .filter-tag:hover {
+        background: var(--ab-secondary);
+        color: #fff;
+      }
+      .clear-filters {
+        color: var(--ab-secondary);
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        margin-left: auto;
+        transition: color 0.2s;
+      }
+      .clear-filters:hover {
+        color: var(--ab-accent);
+      }
+
+      /* Footer Enhanced - Exact Original */
+      footer {
+        background: #1a2634;
+        color: #a0aec0;
+        padding: 60px 0 20px;
+        margin-top: 60px;
+        border-top: 4px solid var(--ab-secondary);
+        position: relative;
+      }
+      .footer-widget {
+        margin-bottom: 30px;
+      }
+      .footer-title {
+        color: #fff;
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        position: relative;
+        padding-bottom: 10px;
+      }
+      .footer-title::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 40px;
+        height: 3px;
+        background: var(--ab-secondary);
+        transition: width 0.3s;
+      }
+      .footer-title:hover::after {
+        width: 60px;
+      }
+      .footer-links a {
+        color: #a0aec0;
+        text-decoration: none;
+        display: block;
+        margin-bottom: 10px;
+        transition: all 0.3s;
+        font-size: 14px;
+        position: relative;
+        padding-left: 0;
+      }
+      .footer-links a:hover {
+        color: var(--ab-secondary);
+        padding-left: 5px;
+      }
+      .footer-bottom {
+        border-top: 1px solid #2d3748;
+        margin-top: 40px;
+        padding-top: 20px;
+        text-align: center;
+        font-size: 13px;
+      }
+
+      /* Responsive - Exact Original */
+      @media (max-width: 768px) {
+        .stat-item {
+          border-right: none;
+          border-bottom: 1px solid var(--ab-border);
+          padding: 15px 0;
+        }
+        .stat-item:last-child {
+          border-bottom: none;
+        }
+        .az-bar a {
+          width: 32px;
+          height: 32px;
+          font-size: 12px;
+        }
+        .category-grid {
+          grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+        }
+        .quick-actions {
+          bottom: 15px;
+          right: 15px;
+        }
+        .quick-action-btn {
+          width: 40px;
+          height: 40px;
+        }
+        .search-wrapper .btn-search {
+          padding: 0 15px;
+        }
+        .search-wrapper .btn-search span {
+          display: none;
+        }
+        .profile-avatar {
+          width: 80px;
+          height: 80px;
+          font-size: 32px;
+          bottom: -30px;
+          left: 15px;
+        }
+      }
+    ]]></b:skin>
+  </head>
+
+  <body>
+    <b:section id='top-strip' showaddelement='yes'>
+      <b:widget id='HTML1' locked='false' title='Top Bar' type='HTML' version='2' visible='true'>
+        <b:widget-settings>
+          <b:widget-setting name='content'><![CDATA[<div class='container d-flex justify-content-between align-items-center'><div><a href='#'><i class='fa fa-globe'></i> Global Directory</a><a href='#'><i class='fa fa-newspaper'></i> Business News</a><a href='#'><i class='fa fa-check-circle'></i> Verify Business</a><a href='#'><i class='fa fa-star'></i> Premium Listings</a></div><div><a href='#'><i class='fa fa-user-plus'></i> Add Business</a><a href='#' style='color: var(--ab-accent)'><i class='fa fa-user-lock'></i> Admin</a></div></div>]]></b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+          <div class='top-strip'>
+            <data:content/>
+          </div>
+        </b:includable>
+      </b:widget>
+    </b:section>
+
+    <!-- Main Header - Exact Original UI -->
+    <header class='main-header' id='main-header'>
+      <div class='container'>
+        <div class='row align-items-center g-4'>
+          <div class='col-lg-3'>
+            <a class='navbar-brand' expr:href='data:blog.homepageUrl'>ADDRESS<span class='brand-red'>BAZAR</span></a>
+            <span class='d-block text-muted small'>Bangladesh&#39;s #1 Business Directory</span>
+          </div>
+          <div class='col-lg-6'>
+            <div class='search-wrapper'>
+              <form class='w-100' expr:action='data:blog.homepageUrl + &quot;search&quot;' id='search-form' method='get'>
+                <div class='input-group'>
+                  <input class='form-control' expr:value='data:view.search.query' id='search-input' name='q' placeholder='Search for businesses, categories, locations...' type='text'/>
+                  <select class='form-select' id='max-results' name='max-results'>
+                    <option value='10'>10 Results</option>
+                    <option value='20'>20 Results</option>
+                    <option value='30'>30 Results</option>
+                    <option value='50'>50 Results</option>
+                  </select>
+                  <button class='btn btn-search' type='submit'><i class='fa fa-search me-2'/><span>SEARCH</span></button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class='col-lg-3 text-end'>
+            <a class='btn btn-outline-primary me-2' expr:href='data:blog.homepageUrl + &quot;p/contact.html&quot;'><i class='fa fa-phone-alt'/> Help</a>
+            <a class='btn btn-danger' expr:href='data:blog.homepageUrl + &quot;p/add-listing.html&quot;'><i class='fa fa-plus-circle'/> Add Listing</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Quick Actions Floating - Exact Original -->
+    <div class='quick-actions'>
+      <button class='quick-action-btn' onclick='window.scrollTo({top: 0, behavior: &quot;smooth&quot;})' title='Back to Top'>
+        <i class='fa fa-arrow-up'/>
+      </button>
+      <button class='quick-action-btn' data-bs-target='#contactModal' data-bs-toggle='modal' title='Quick Contact'>
+        <i class='fa fa-headset'/>
+      </button>
+      <a class='quick-action-btn' expr:href='data:blog.homepageUrl + &quot;p/add-listing.html&quot;' title='Add Business'>
+        <i class='fa fa-store'/>
+      </a>
+    </div>
+
+    <!-- Main Container -->
+    <div class='container'>
+      <!-- Stats Bar - Exact Original with Dynamic Stats -->
+      <b:section id='stats-bar' showaddelement='yes'>
+        <b:widget id='HTML2' locked='false' title='Statistics' type='HTML' version='2' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='content'><![CDATA[<div class='stats-bar' id='stats-bar'><div class='row'><div class='col-md-3 stat-item'><div class='stat-number' id='stat-businesses'>0</div><div class='stat-label'>Verified Businesses</div></div><div class='col-md-3 stat-item'><div class='stat-number' id='stat-categories'>0</div><div class='stat-label'>Categories</div></div><div class='col-md-3 stat-item'><div class='stat-number' id='stat-districts'>0</div><div class='stat-label'>Districts Covered</div></div><div class='col-md-3 stat-item'><div class='stat-number' id='stat-visitors'>0</div><div class='stat-label'>Monthly Visitors</div></div></div></div>]]></b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main'>
+            <data:content/>
+          </b:includable>
+        </b:widget>
+      </b:section>
+
+      <!-- Filter Tags (Dynamic - Shows Active Filters) -->
+      <div class='filter-tags' id='filter-tags' style='display: none;'>
+        <span class='filter-tag' id='current-filter'><span id='filter-label'/> <i class='fa fa-times' onclick='clearFilter()'/></span>
+        <span class='clear-filters' onclick='clearAllFilters()'>Clear All Filters</span>
+      </div>
+
+      <!-- A-Z Navigation - Fully Functional -->
+      <div class='az-bar'>
+        <span class='me-3 fw-bold'><i class='fa fa-sort-alpha-down me-2'/>Browse A-Z:</span>
+        <b:loop values='[&quot;A&quot;,&quot;B&quot;,&quot;C&quot;,&quot;D&quot;,&quot;E&quot;,&quot;F&quot;,&quot;G&quot;,&quot;H&quot;,&quot;I&quot;,&quot;J&quot;,&quot;K&quot;,&quot;L&quot;,&quot;M&quot;,&quot;N&quot;,&quot;O&quot;,&quot;P&quot;,&quot;Q&quot;,&quot;R&quot;,&quot;S&quot;,&quot;T&quot;,&quot;U&quot;,&quot;V&quot;,&quot;W&quot;,&quot;X&quot;,&quot;Y&quot;,&quot;Z&quot;,&quot;0-9&quot;]' var='letter'>
+          <a expr:class='&quot;az-letter&quot;' expr:href='&quot;javascript:void(0)&quot;' expr:onclick='&quot;filterByLetter(&apos;&quot; + data:letter + &quot;&apos;); return false;&quot;'><data:letter/><span class='badge-count' expr:id='&quot;count-&quot; + data:letter' style='display: none;'>0</span></a>
+        </b:loop>
+      </div>
+
+      <!-- Featured Categories - Dynamic from Labels -->
+      <b:section id='featured-categories' showaddelement='yes'>
+        <b:widget id='HTML3' locked='false' title='Popular Categories' type='HTML' version='2' visible='true'>
+          <b:widget-settings>
+            <b:widget-setting name='content'><![CDATA[<div class='featured-slider'><h4 class='mb-4'><i class='fa fa-th-large me-2' style='color: var(--ab-secondary)'></i>Popular Categories</h4><div class='category-grid' id='popular-categories'></div></div>]]></b:widget-setting>
+          </b:widget-settings>
+          <b:includable id='main'>
+            <data:content/>
+          </b:includable>
+        </b:widget>
+      </b:section>
+
+      <!-- Main Content Row -->
+      <div class='row'>
+        <!-- Sidebar - Exact Original -->
+        <aside class='col-lg-3'>
+          <!-- Categories Widget - Dynamic from Blog Labels -->
+          <div class='ab-sidebar-box'>
+            <div class='ab-sidebar-head'><i class='fa fa-folder me-2'/>All Categories</div>
+            <ul class='ab-sidebar-list' id='categories-list'>
+              <b:section id='sidebar-labels' showaddelement='yes'>
+                <b:widget id='Label1' locked='false' title='Categories' type='Label' version='2' visible='true'>
+                  <b:widget-settings>
+                    <b:widget-setting name='sorting'>ALPHA</b:widget-setting>
+                    <b:widget-setting name='display'>LIST</b:widget-setting>
+                    <b:widget-setting name='selectedLabelsList'/>
+                    <b:widget-setting name='showType'>ALL</b:widget-setting>
+                    <b:widget-setting name='showFreqNumbers'>true</b:widget-setting>
+                  </b:widget-settings>
+                  <b:includable id='main'>
+                    <b:loop values='data:labels' var='label'>
+                      <li>
+                        <a expr:data-count='data:label.count' expr:href='&quot;javascript:void(0)&quot;' expr:onclick='&quot;filterByCategory(&apos;&quot; + data:label.name + &quot;&apos;); return false;&quot;'>
+                          <i class='fa fa-angle-right'/>
+                          <span class='flex-grow-1'><data:label.name/></span>
+                          <span class='badge bg-light text-dark'><data:label.count/></span>
+                        </a>
+                      </li>
+                    </b:loop>
+                  </b:includable>
+                  <b:includable id='cloud'>
+  <b:loop values='data:labels' var='label'>
+    <span class='label-size'>
+      <b:class expr:name='&quot;label-size-&quot; + data:label.cssSize'/>
+      <a class='label-name' expr:href='data:label.url'>
+        <data:label.name/>
+        <b:if cond='data:this.showFreqNumbers'>
+          <span class='label-count'><data:label.count/></span>
+        </b:if>
+      </a>
+    </span>
+  </b:loop>
+</b:includable>
+                  <b:includable id='content'>
+  <div class='widget-content'>
+    <b:class expr:name='data:this.display + &quot;-label-widget-content&quot;'/>
+    <b:include cond='data:this.display == &quot;list&quot;' name='list'/>
+    <b:include cond='data:this.display == &quot;cloud&quot;' name='cloud'/>
+  </div>
+</b:includable>
+                  <b:includable id='list'>
+  <ul>
+    <b:loop values='data:labels' var='label'>
+      <li>
+        <a class='label-name' expr:href='data:label.url'>
+          <data:label.name/>
+          <b:if cond='data:this.showFreqNumbers'>
+            <span class='label-count'><data:label.count/></span>
+          </b:if>
+        </a>
+      </li>
+    </b:loop>
+  </ul>
+</b:includable>
+                </b:widget>
+              </b:section>
+            </ul>
+          </div>
+
+          <!-- Top Districts - Static but Functional -->
+          <div class='ab-sidebar-box'>
+            <div class='ab-sidebar-head' style='background: var(--ab-secondary)'><i class='fa fa-map-marker-alt me-2'/>Popular Districts</div>
+            <ul class='ab-sidebar-list' id='districts-list'>
+              <li><a href='javascript:void(0)' onclick='filterByDistrict(&quot;Dhaka&quot;)'><i class='fa fa-map-pin'/> Dhaka <span class='badge bg-light text-dark ms-2'>8,234</span></a></li>
+              <li><a href='javascript:void(0)' onclick='filterByDistrict(&quot;Chittagong&quot;)'><i class='fa fa-map-pin'/> Chittagong <span class='badge bg-light text-dark ms-2'>5,678</span></a></li>
+              <li><a href='javascript:void(0)' onclick='filterByDistrict(&quot;Sylhet&quot;)'><i class='fa fa-map-pin'/> Sylhet <span class='badge bg-light text-dark ms-2'>3,456</span></a></li>
+              <li><a href='javascript:void(0)' onclick='filterByDistrict(&quot;Rajshahi&quot;)'><i class='fa fa-map-pin'/> Rajshahi <span class='badge bg-light text-dark ms-2'>2,345</span></a></li>
+              <li><a href='javascript:void(0)' onclick='filterByDistrict(&quot;Khulna&quot;)'><i class='fa fa-map-pin'/> Khulna <span class='badge bg-light text-dark ms-2'>2,123</span></a></li>
+            </ul>
+          </div>
+
+          <!-- Premium Listings Widget - Dynamic from Posts -->
+          <div class='ab-sidebar-box'>
+            <div class='ab-sidebar-head' style='background: var(--ab-accent)'><i class='fa fa-crown me-2'/>Premium Listings</div>
+            <div class='p-3' id='premium-listings'>
+              <div class='text-center'><i class='fa fa-spinner fa-spin fa-2x text-muted'/></div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Content - Fully Dynamic -->
+        <main class='col-lg-9'>
+          <b:section id='main' showaddelement='yes'>
+            <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
+              <b:widget-settings>
+                <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+                <b:widget-setting name='commentLabel'>মত&#2494;মত</b:widget-setting>
+                <b:widget-setting name='style.textcolor'>#ffffff</b:widget-setting>
+                <b:widget-setting name='showShareButtons'>true</b:widget-setting>
+                <b:widget-setting name='authorLabel'>ল&#2503;খক</b:widget-setting>
+                <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+                <b:widget-setting name='style.urlcolor'>#ffffff</b:widget-setting>
+                <b:widget-setting name='showAuthor'>true</b:widget-setting>
+                <b:widget-setting name='style.linkcolor'>#ffffff</b:widget-setting>
+                <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+                <b:widget-setting name='style.bgcolor'>#ffffff</b:widget-setting>
+                <b:widget-setting name='timestampLabel'/>
+                <b:widget-setting name='reactionsLabel'/>
+                <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+                <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+                <b:widget-setting name='showLabels'>true</b:widget-setting>
+                <b:widget-setting name='showLocation'>false</b:widget-setting>
+                <b:widget-setting name='postLabelsLabel'>ক&#2509;য&#2494;ট&#2494;গর&#2495;</b:widget-setting>
+                <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+                <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+                <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+                <b:widget-setting name='style.bordercolor'>#ffffff</b:widget-setting>
+                <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+                <b:widget-setting name='showReactions'>false</b:widget-setting>
+              </b:widget-settings>
+              <b:includable id='main'>
+                <!-- Loading Spinner -->
+                <div class='text-center' id='loading-spinner' style='display: none;'>
+                  <div class='loading-spinner'/>
+                  <p class='mt-2 text-muted'>Loading listings...</p>
+                </div>
+
+                <!-- Listings Container -->
+                <div class='fade-in' id='listings-container'>
+                  <b:if cond='data:view.isPost'>
+                    <!-- Single Post View (Business Detail Page) -->
+                    <b:loop values='data:posts' var='post'>
+                      <div class='profile-header'>
+                        <div class='profile-cover'>
+                          <div class='profile-avatar'>
+                            <i class='fa fa-building'/>
+                          </div>
+                        </div>
+                        
+                        <div class='ms-5 ps-5 mt-4'>
+                          <div class='d-flex justify-content-between align-items-start'>
+                            <div>
+                              <h1 class='mb-2' style='color: var(--ab-primary); font-weight: 800;'><data:post.title/></h1>
+                              <div class='rating-stars mb-2'>
+                                <i class='fa fa-star'/><i class='fa fa-star'/><i class='fa fa-star'/><i class='fa fa-star'/><i class='fa fa-star-half-alt'/>
+                                <span class='ms-2 text-muted'>(4.5) 128 reviews</span>
+                              </div>
+                            </div>
+                            <div>
+                              <span class='open-now me-2'><i class='fa fa-clock me-1'/>Open Now</span>
+                              <span class='badge bg-success px-3 py-2'><i class='fa fa-check-circle'/> VERIFIED</span>
+                            </div>
+                          </div>
+
+                          <div class='row mt-4'>
+                            <div class='col-md-6'>
+                              <div class='biz-contact-item'><i class='fa fa-map-marker-alt'/> Narsingdi, Bangladesh</div>
+                              <div class='biz-contact-item'><i class='fa fa-phone-alt'/> <strong>+880 1712 345678</strong></div>
+                            </div>
+                            <div class='col-md-6'>
+                              <div class='biz-contact-item'><i class='fa fa-envelope'/> info@<data:post.title/>.com</div>
+                              <div class='biz-contact-item'><i class='fa fa-globe'/> www.<data:post.title/>.com</div>
+                            </div>
+                          </div>
+
+                          <div class='business-hours mt-4'>
+                            <h5 class='mb-3'><i class='fa fa-clock me-2' style='color: var(--ab-secondary)'/>Business Hours</h5>
+                            <div class='hours-row'><span class='day'>Monday - Friday</span> <span class='time'>9:00 AM - 8:00 PM</span></div>
+                            <div class='hours-row'><span class='day'>Saturday</span> <span class='time'>10:00 AM - 6:00 PM</span></div>
+                            <div class='hours-row'><span class='day'>Sunday</span> <span class='time text-danger'>Closed</span></div>
+                          </div>
+
+                          <table class='profile-info-table mt-4'>
+                            <tr>
+                              <td class='label-cell'>Categories</td>
+                              <td>
+                                <b:loop values='data:post.labels' var='label'>
+                                  <span class='biz-tag' expr:onclick='&quot;filterByCategory(&apos;&quot; + data:label.name + &quot;&apos;)&quot;'>
+                                    <data:label.name/>
+                                  </span>
+                                </b:loop>
+                              </td>
+                            </tr>
+                          </table>
+
+                          <div class='mt-4'>
+                            <h5 class='border-bottom pb-2 mb-3'><i class='fa fa-info-circle me-2' style='color: var(--ab-secondary)'/>About Business</h5>
+                            <div style='line-height: 1.8;'>
+                              <data:post.body/>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </b:loop>
+                  <b:else/>
+                    <!-- Multiple Posts View (Homepage/Category/Label) -->
+                    
+                    <!-- Featured Businesses - First 3 Posts -->
+                    <div class='featured-slider'>
+                      <h4 class='mb-4'>
+                        <i class='fa fa-crown me-2' style='color: var(--ab-accent)'/>Featured Businesses
+                      </h4>
+                      <div class='row' id='featured-listings'>
+                        <b:loop index='i' values='data:posts' var='post'>
+                          <b:if cond='data:i &lt; 3'>
+                            <div class='col-md-4'>
+                              <div class='listing-card premium'>
+                                <span class='featured-badge'>Sponsored</span>
+                                <a class='biz-name' expr:href='data:post.url'><data:post.title/></a>
+                                <div class='biz-meta'><i class='fa fa-map-marker-alt'/> Narsingdi</div>
+                                <div class='biz-tags'>
+                                  <b:loop index='j' values='data:post.labels' var='label'>
+                                    <b:if cond='data:j &lt; 2'>
+                                      <span class='biz-tag' expr:onclick='&quot;filterByCategory(&apos;&quot; + data:label.name + &quot;&apos;)&quot;'>
+                                        <data:label.name/>
+                                      </span>
+                                    </b:if>
+                                  </b:loop>
+                                </div>
+                                <a class='btn-details mt-2' expr:href='data:post.url'>
+                                  <i class='fa fa-eye me-1'/>View Details
+                                </a>
+                              </div>
+                            </div>
+                          </b:if>
+                        </b:loop>
+                      </div>
+                    </div>
+
+                    <!-- View Toggle -->
+                    <div class='d-flex justify-content-between align-items-center mb-3'>
+                      <h4 class='mb-0' id='listings-title'><i class='fa fa-list me-2' style='color: var(--ab-secondary)'/>All Business Listings</h4>
+                      <div class='btn-group' role='group'>
+                        <button class='btn btn-sm btn-outline-primary active' onclick='changeView(&quot;grid&quot;)' type='button'><i class='fa fa-th-large'/></button>
+                        <button class='btn btn-sm btn-outline-primary' onclick='changeView(&quot;list&quot;)' type='button'><i class='fa fa-list'/></button>
+                      </div>
+                    </div>
+
+                    <!-- Regular Listings - All Posts -->
+                    <div id='regular-listings'>
+                      <b:loop values='data:posts' var='post'>
+                        <div class='listing-card' expr:data-labels='data:post.labels' expr:data-title='data:post.title'>
+                          <div class='row'>
+                            <div class='col-md-2'>
+                              <b:if cond='data:post.thumbnailUrl'>
+                                <img class='img-fluid rounded' expr:src='data:post.thumbnailUrl' style='width: 100%; height: 100px; object-fit: cover;'/>
+                              <b:else/>
+                                <div style='height: 100px; background: #f0f0f0; border-radius: 8px; display: flex; align-items: center; justify-content: center;'>
+                                  <i class='fa fa-building fa-2x text-muted'/>
+                                </div>
+                              </b:if>
+                            </div>
+
+                            <div class='col-md-7'>
+                              <a class='biz-name' expr:href='data:post.url'><data:post.title/></a>
+                              <div class='biz-meta'>
+                                <i class='fa fa-map-marker-alt'/> Narsingdi, Bangladesh | 
+                                <i class='fa fa-tag'/> 
+                                <b:loop values='data:post.labels' var='label'>
+                                  <span class='biz-tag' expr:onclick='&quot;filterByCategory(&apos;&quot; + data:label.name + &quot;&apos;)&quot;'>
+                                    <data:label.name/>
+                                  </span> 
+                                </b:loop>
+                              </div>
+
+                              <div class='biz-tags'>
+                                <span class='biz-tag'><i class='fa fa-check-circle text-success'/> Verified</span>
+                                <span class='biz-tag'><i class='fa fa-clock'/> Open Now</span>
+                              </div>
+
+                              <div class='rating-stars'>
+                                <i class='fa fa-star'/><i class='fa fa-star'/><i class='fa fa-star'/><i class='fa fa-star'/><i class='fa fa-star-half-alt'/>
+                                <span class='ms-2'>(24 reviews)</span>
+                              </div>
+                            </div>
+
+                            <div class='col-md-3 text-end'>
+                              <div class='biz-contact-item'><i class='fa fa-phone-alt'/> <strong>017XXXXXXXX</strong></div>
+                              <div class='biz-contact-item'><i class='fa fa-envelope'/> info@domain.com</div>
+                              <a class='btn-details mt-2' expr:href='data:post.url'>
+                                <i class='fa fa-eye me-1'/>View Details
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </b:loop>
+                    </div>
+
+                    <!-- No Results Message -->
+                    <div class='no-results' id='no-results' style='display: none;'>
+                      <i class='fa fa-search'/>
+                      <h5 class='mt-3'>No Listings Found</h5>
+                      <p class='text-muted'>Try adjusting your filters or search criteria</p>
+                      <button class='btn btn-primary mt-2' onclick='clearAllFilters()'>Clear All Filters</button>
+                    </div>
+
+                    <!-- Pagination -->
+                    <b:include name='nextprev'/>
+                  </b:if>
+                </div>
+              </b:includable>
+              <b:includable id='aboutPostAuthor'>
+  <div class='author-name'>
+    <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+      <span>
+        <data:post.author.name/>
+      </span>
+    </a>
+  </div>
+  <div>
+    <span class='author-desc'>
+      <data:post.author.aboutMe/>
+    </span>
+  </div>
+</b:includable>
+              <b:includable id='addComments'>
+  <a expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:message name='messages.postAComment'/>
+  </a>
+</b:includable>
+              <b:includable id='blogThisShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=270,width=475\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+              <b:includable id='bylineByName' var='byline'>
+  <b:switch var='data:byline.name'>
+  <b:case value='share'/>
+    <b:include cond='data:post.shareUrl' name='postShareButtons'/>
+  <b:case value='comments'/>
+    <b:include cond='data:post.allowComments' name='postCommentsLink'/>
+  <b:case value='location'/>
+    <b:include cond='data:post.location' name='postLocation'/>
+  <b:case value='timestamp'/>
+    <b:include cond='not data:view.isPage' name='postTimestamp'/>
+  <b:case value='author'/>
+    <b:include name='postAuthor'/>
+  <b:case value='labels'/>
+    <b:include cond='data:post.labels' name='postLabels'/>
+  <b:case value='icons'/>
+    <b:include cond='data:post.emailPostUrl' name='emailPostIcon'/>
+  </b:switch>
+</b:includable>
+              <b:includable id='bylineRegion' var='regionItems'>
+  <b:loop values='data:regionItems' var='byline'>
+    <b:include data='byline' name='bylineByName'/>
+  </b:loop>
+</b:includable>
+              <b:includable id='commentAuthorAvatar'>
+  <div class='avatar-image-container'>
+    <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+  </div>
+</b:includable>
+              <b:includable id='commentDeleteIcon' var='comment'>
+  <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+    <b:if cond='data:showCmtPopup'>
+      <div class='goog-toggle-button'>
+        <div class='goog-inline-block comment-action-icon'/>
+      </div>
+    <b:else/>
+      <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
+        <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+              <b:includable id='commentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+              <b:includable id='commentFormIframeSrc' var='post'>
+  <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+</b:includable>
+              <b:includable id='commentItem' var='comment'>
+  <div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+    <b:include cond='data:blog.enabledCommentProfileImages' name='commentAuthorAvatar'/>
+
+    <div class='comment-block'>
+      <div class='comment-author'>
+        <b:if cond='data:comment.authorUrl'>
+          <b:message name='messages.authorSaidWithLink'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+            <b:param expr:value='data:comment.authorUrl' name='authorUrl'/>
+          </b:message>
+        <b:else/>
+          <b:message name='messages.authorSaid'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+          </b:message>
+        </b:if>
+      </div>
+      <div expr:class='&quot;comment-body&quot; + (data:comment.isDeleted ? &quot; deleted&quot; : &quot;&quot;)'>
+        <data:comment.body/>
+      </div>
+      <div class='comment-footer'>
+        <span class='comment-timestamp'>
+          <a expr:href='data:comment.url' title='comment permalink'>
+            <data:comment.timestamp/>
+          </a>
+          <b:include data='comment' name='commentDeleteIcon'/>
+        </span>
+      </div>
+    </div>
+  </div>
+</b:includable>
+              <b:includable id='commentList' var='comments'>
+  <div id='comments-block'>
+    <b:loop values='data:comments' var='comment'>
+      <b:include data='comment' name='commentItem'/>
+    </b:loop>
+  </div>
+</b:includable>
+              <b:includable id='commentPicker' var='post'>
+  <b:if cond='data:post.showThreadedComments'>
+    <b:include data='post' name='threadedComments'/>
+  <b:else/>
+    <b:include data='post' name='comments'/>
+  </b:if>
+</b:includable>
+              <b:includable id='comments' var='post'>
+  <section expr:class='&quot;comments&quot; + (data:post.embedCommentForm ? &quot; embed&quot; : &quot;&quot;)' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+    <b:if cond='data:post.allowComments'>
+
+      <b:include name='commentsTitle'/>
+
+      <div expr:id='data:widget.instanceId + &quot;_comments-block-wrapper&quot;'>
+        <b:include cond='data:post.comments' data='post.comments' name='commentList'/>
+      </div>
+
+      <b:if cond='data:post.commentPagingRequired'>
+        <div class='paging-control-container'>
+          <b:if cond='data:post.hasOlderLinks'>
+            <a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'>
+              <data:messages.oldest/>
+            </a>
+            <a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'>
+              <data:messages.older/>
+            </a>
+          </b:if>
+
+          <span class='comment-range-text'>
+            <data:post.commentRangeText/>
+          </span>
+
+          <b:if cond='data:post.hasNewerLinks'>
+            <a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'>
+              <data:messages.newer/>
+            </a>
+            <a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'>
+              <data:messages.newest/>
+            </a>
+          </b:if>
+        </div>
+      </b:if>
+
+      <div class='footer'>
+        <b:if cond='data:post.embedCommentForm'>
+          <b:if cond='data:post.allowNewComments'>
+            <b:include data='post' name='commentForm'/>
+          <b:else/>
+            <data:post.noNewCommentsText/>
+          </b:if>
+        <b:else/>
+          <b:if cond='data:post.allowComments'>
+            <b:include data='post' name='addComments'/>
+          </b:if>
+        </b:if>
+      </div>
+    </b:if>
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+              <b:includable id='commentsLink'>
+  <a class='comment-link' expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:if cond='data:post.numberOfComments &gt; 0'>
+      <b:message name='messages.numberOfComments'>
+        <b:param expr:value='data:post.numberOfComments' name='numComments'/>
+      </b:message>
+    <b:else/>
+      <data:messages.postAComment/>
+    </b:if>
+  </a>
+</b:includable>
+              <b:includable id='commentsLinkIframe'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+              <b:includable id='commentsTitle'>
+  <h3 class='title'><data:messages.comments/></h3>
+</b:includable>
+              <b:includable id='defaultAdUnit'>
+  <ins class='adsbygoogle' data-ad-format='auto' expr:data-ad-client='data:adClientId ?: data:blog.adsenseClientId' expr:data-ad-host='data:blog.adsenseHostId' expr:style='data:style ?: &quot;display: block;&quot;'>
+    <b:attr cond='not data:blog.analytics4' expr:value='data:blog.analyticsAccountNumber' name='data-analytics-uacct'/>
+  </ins>
+  <script>
+   (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</b:includable>
+              <b:includable id='emailPostIcon'>
+  <span class='byline post-icons'>
+    <!-- email post links -->
+    <span class='item-action'>
+      <a expr:href='data:post.emailPostUrl' expr:title='data:messages.emailPost'>
+        <b:include data='{ iconClass: &quot;touch-icon sharing-icon&quot; }' name='emailIcon'/>
+      </a>
+    </span>
+  </span>
+</b:includable>
+              <b:includable id='facebookShare'>
+  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=430,width=640\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+              <b:includable id='feedLinks'>
+  <b:if cond='!data:view.isPost'> <!-- Blog feed links -->
+    <b:if cond='data:feedLinks'>
+      <div class='blog-feeds'>
+        <b:include data='feedLinks' name='feedLinksBody'/>
+      </div>
+    </b:if>
+  <b:else/> <!--Post feed links -->
+    <div class='post-feeds'>
+      <b:loop values='data:posts' var='post'>
+        <b:if cond='data:post.allowComments and data:post.feedLinks'>
+          <b:include data='post.feedLinks' name='feedLinksBody'/>
+        </b:if>
+      </b:loop>
+    </div>
+  </b:if>
+</b:includable>
+              <b:includable id='feedLinksBody' var='links'>
+  <div class='feed-links'>
+  <data:messages.subscribeTo/>
+  <b:loop values='data:links' var='f'>
+     <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
+  </b:loop>
+  </div>
+</b:includable>
+              <b:includable id='footerBylines'>
+  <b:if cond='data:widgets.Blog.first.footerBylines'>
+    <b:loop index='i' values='data:widgets.Blog.first.footerBylines' var='region'>
+      <b:if cond='not data:region.items.empty'>
+        <div expr:class='&quot;post-footer-line post-footer-line-&quot; + (data:i + 1)'>
+          <b:with value='&quot;footer-&quot; + (data:i + 1)' var='regionName'>
+            <b:include data='region.items' name='bylineRegion'/>
+          </b:with>
+        </div>
+      </b:if>
+    </b:loop>
+  </b:if>
+</b:includable>
+              <b:includable id='googlePlusShare'>
+</b:includable>
+              <b:includable id='headerByline'>
+  <b:if cond='data:widgets.Blog.first.headerByline'>
+    <div class='post-header'>
+      <div class='post-header-line-1'>
+        <b:with value='&quot;header-1&quot;' var='regionName'>
+          <b:include data='data:widgets.Blog.first.headerByline.items' name='bylineRegion'/>
+        </b:with>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+              <b:includable id='homePageLink'>
+  <a class='home-link' expr:href='data:blog.homepageUrl'>
+    <data:messages.home/>
+  </a>
+</b:includable>
+              <b:includable id='iframeComments' var='post'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+              <b:includable id='inlineAd' var='post'>
+  <b:if cond='!data:view.isPreview'>
+    <b:if cond='data:this.adCode or data:this.adClientId or data:blog.adsenseClientId'>
+      <!-- Ad -->
+      <div class='inline-ad'>
+        <b:if cond='data:this.adCode != &quot;&quot;'>
+          <data:this.adCode/>
+        <b:else/>
+          <b:include cond='data:this.adClientId or data:blog.adsenseClientId' name='defaultAdUnit'/>
+        </b:if>
+      </div>
+    </b:if>
+  <b:else/>
+    <div class='inline-ad'>
+      <div class='inline-ad-placeholder'>
+        <span><b:message name='messages.adsGoHere'/></span>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+              <b:includable id='linkShare'>
+  <b:with value='&quot;window.prompt(\&quot;Copy to clipboard: Ctrl+C, Enter\&quot;, \&quot;&quot; + data:originalUrl + &quot;\&quot;); return false;&quot;' var='onclick'>
+    <b:include name='platformShare'/>
+  </b:with>
+</b:includable>
+              <b:includable id='nextPageLink'>
+  <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:messages.olderPosts'>
+    <data:messages.olderPosts/>
+  </a>
+</b:includable>
+              <b:includable id='otherSharingButton'>
+  <span class='sharing-platform-button sharing-element-other' expr:aria-label='data:messages.shareToOtherApps.escaped' expr:data-url='data:originalUrl' expr:title='data:messages.shareToOtherApps.escaped' role='menuitem' tabindex='-1'>
+    <b:with value='{key: &quot;sharingOther&quot;}' var='platform'>
+      <b:include name='sharingPlatformIcon'/>
+    </b:with>
+    <span class='platform-sharing-text'><data:messages.shareOtherApps.escaped/></span>
+  </span>
+</b:includable>
+              <b:includable id='platformShare'>
+  <a expr:class='&quot;goog-inline-block sharing-&quot; + data:platform.key' expr:data-url='data:originalUrl' expr:href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:onclick='data:onclick ? data:onclick : &quot;&quot;' expr:title='data:platform.shareMessage' target='_blank'>
+    <span class='share-button-link-text'>
+      <data:platform.shareMessage/>
+    </span>
+  </a>
+</b:includable>
+              <b:includable id='post' var='post'>
+  <div class='post'>
+    <b:include data='post' name='postMeta'/>
+    <b:include data='post' name='postTitle'/>
+    <b:include name='headerByline'/>
+    <b:if cond='data:view.isSingleItem'>
+      <b:include data='post' name='postBody'/>
+    <b:else/>
+      <b:include data='post' name='postBodySnippet'/>
+      <b:include data='post' name='postJumpLink'/>
+    </b:if>
+    <b:include data='post' name='postFooter'/>
+  </div>
+</b:includable>
+              <b:includable id='postAuthor'>
+  <span class='byline post-author vcard'>
+    <span class='post-author-label'>
+      <data:byline.label/>
+    </span>
+    <span class='fn'>
+      <b:if cond='data:post.author.profileUrl'>
+        <meta expr:content='data:post.author.profileUrl'/>
+        <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+          <span><data:post.author.name/></span>
+        </a>
+      <b:else/>
+        <span><data:post.author.name/></span>
+      </b:if>
+    </span>
+  </span>
+</b:includable>
+              <b:includable id='postBody' var='post'>
+  <!-- If metaDescription is empty, use the post body as the schema.org description too, for G+/FB snippeting. -->
+  <div class='post-body entry-content float-container' expr:id='&quot;post-body-&quot; + data:post.id'>
+    <data:post.body/>
+  </div>
+</b:includable>
+              <b:includable id='postBodySnippet' var='post'>
+  <b:include data='post' name='postBody'/>
+</b:includable>
+              <b:includable id='postCommentsAndAd' var='post'>
+  <article class='post-outer-container'>
+    <!-- Post title and body -->
+    <div class='post-outer'>
+      <b:include data='post' name='post'/>
+    </div>
+
+    <!-- Comments -->
+    <b:include cond='data:view.isSingleItem' data='post' name='commentPicker'/>
+
+    <!-- Show ad inside post container, after comments, if single item. -->
+    <b:include cond='data:view.isSingleItem and data:post.includeAd' data='post' name='inlineAd'/>
+  </article>
+
+  <!-- Show ad outside post container (between posts) for feed pages. -->
+  <b:include cond='data:view.isMultipleItems and data:post.includeAd' data='post' name='inlineAd'/>
+</b:includable>
+              <b:includable id='postCommentsLink'>
+  <b:if cond='data:view.isMultipleItems'>
+    <span class='byline post-comment-link container'>
+      <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+    </span>
+  </b:if>
+</b:includable>
+              <b:includable id='postFooter' var='post'>
+  <div class='post-footer'>
+    <b:include name='footerBylines'/>
+    <b:include data='post' name='postFooterAuthorProfile'/>
+  </div>
+</b:includable>
+              <b:includable id='postFooterAuthorProfile' var='post'>
+  <b:if cond='data:post.author.aboutMe and data:view.isPost'>
+    <div class='author-profile'>
+      <b:if cond='data:post.author.authorPhoto.url'>
+        <img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+        <div class='author-about'>
+          <b:include data='post' name='aboutPostAuthor'/>
+        </div>
+      <b:else/>
+        <b:include data='post' name='aboutPostAuthor'/>
+      </b:if>
+    </div>
+  </b:if>
+</b:includable>
+              <b:includable id='postHeader' var='post'>
+  <b:include name='headerByline'/>
+</b:includable>
+              <b:includable id='postJumpLink' var='post'>
+  <div class='jump-link flat-button'>
+    <a expr:href='data:post.url fragment &quot;more&quot;' expr:title='data:post.title'>
+      <b:eval expr='data:blog.jumpLinkMessage'/>
+    </a>
+  </div>
+</b:includable>
+              <b:includable id='postLabels'>
+  <span class='byline post-labels'>
+    <span class='byline-label'><data:byline.label/></span>
+    <b:loop index='i' values='data:post.labels' var='label'>
+      <a expr:href='data:label.url' rel='tag'>
+        <data:label.name/>
+      </a>
+    </b:loop>
+  </span>
+</b:includable>
+              <b:includable id='postLocation'>
+  <span class='byline post-location'>
+    <data:byline.label/>
+    <a expr:href='data:post.location.mapsUrl' target='_blank'><data:post.location.name/></a>
+  </span>
+</b:includable>
+              <b:includable id='postMeta' var='post'>
+  <b:include data='post' name='postMetadataJSON'/>
+</b:includable>
+              <b:includable id='postMetadataJSONImage'>
+  &quot;image&quot;: {
+    &quot;@type&quot;: &quot;ImageObject&quot;,
+    <b:if cond='data:post.featuredImage.isResizable'>
+    &quot;url&quot;: &quot;<b:eval expr='resizeImage(data:post.featuredImage, 1200, &quot;1200:630&quot;)'/>&quot;,
+    &quot;height&quot;: 630,
+    &quot;width&quot;: 1200
+    <b:else/>
+    &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/w1200/&quot;,
+    &quot;height&quot;: 348,
+    &quot;width&quot;: 1200
+    </b:if>
+  },
+</b:includable>
+              <b:includable id='postMetadataJSONPublisher'>
+ &quot;publisher&quot;: {
+    &quot;@type&quot;: &quot;Organization&quot;,
+    &quot;name&quot;: &quot;Blogger&quot;,
+    &quot;logo&quot;: {
+      &quot;@type&quot;: &quot;ImageObject&quot;,
+      &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/h60/&quot;,
+      &quot;width&quot;: 206,
+      &quot;height&quot;: 60
+    }
+  },
+</b:includable>
+              <b:includable id='postPagination'>
+  <div class='blog-pager container' id='blog-pager'>
+    <b:include cond='data:newerPageUrl' name='previousPageLink'/>
+    <b:include cond='data:olderPageUrl' name='nextPageLink'/>
+    <b:include cond='data:view.url != data:blog.homepageUrl' name='homePageLink'/>
+  </div>
+</b:includable>
+              <b:includable id='postReactions'>
+  <!-- Reaction feature no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+              <b:includable id='postShareButtons'>
+  <div class='byline post-share-buttons goog-inline-block'>
+    <b:with value='data:sharingId ?: ((data:widget.instanceId ?: &quot;sharing&quot;) + &quot;-&quot; + (data:regionName ?: &quot;byline&quot;) + &quot;-&quot; + data:post.id)' var='sharingId'>
+      <!-- Note: 'sharingButtons' includable is from the default Sharing widget markup. -->
+      <b:include data='{                                                sharingId: data:sharingId,                                                originalUrl: data:post.url,                                                platforms: data:this.sharing.platforms,                                                shareUrl: data:post.shareUrl,                                                shareTitle: data:post.title,                                              }' name='sharingButtons'/>
+    </b:with>
+  </div>
+</b:includable>
+              <b:includable id='postTimestamp'>
+  <span class='byline post-timestamp'>
+    <data:byline.label/>
+    <b:if cond='data:post.url'>
+      <meta expr:content='data:post.url.canonical'/>
+      <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'>
+        <time class='published' expr:datetime='data:post.date.iso8601' expr:title='data:post.date.iso8601'>
+          <data:post.date/>
+        </time>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+              <b:includable id='postTitle' var='post'>
+  <a expr:name='data:post.id'/>
+  <b:if cond='data:post.title != &quot;&quot;'>
+    <h3 class='post-title entry-title'>
+      <b:if cond='data:post.link or (data:post.url and data:view.url != data:post.url)'>
+        <a expr:href='data:post.link ?: data:post.url'><data:post.title/></a>
+      <b:else/>
+        <data:post.title/>
+      </b:if>
+    </h3>
+  </b:if>
+</b:includable>
+              <b:includable id='previousPageLink'>
+  <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:messages.newerPosts'>
+    <data:messages.newerPosts/>
+  </a>
+</b:includable>
+              <b:includable id='sharingButton'>
+  <span expr:aria-label='data:platform.shareMessage' expr:class='&quot;sharing-platform-button sharing-element-&quot; + data:platform.key' expr:data-href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:data-url='data:originalUrl' expr:title='data:platform.shareMessage' role='menuitem' tabindex='-1'>
+    <b:include name='sharingPlatformIcon'/>
+    <span class='platform-sharing-text'><data:platform.name/></span>
+  </span>
+</b:includable>
+              <b:includable id='sharingButtonContent'>
+  <div class='flat-icon-button ripple'>
+    <b:include name='shareIcon'/>
+  </div>
+</b:includable>
+              <b:includable id='sharingButtons'>
+  <div class='sharing' expr:aria-owns='&quot;sharing-popup-&quot; + data:sharingId' expr:data-title='data:shareTitle'>
+    <button class='sharing-button touch-icon-button' expr:aria-controls='&quot;sharing-popup-&quot; + data:sharingId' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-button-&quot; + data:sharingId' role='button'>
+      <b:include name='sharingButtonContent'/>
+    </button>
+    <b:include name='sharingButtonsMenu'/>
+  </div>
+</b:includable>
+              <b:includable id='sharingButtonsMenu'>
+  <div class='share-buttons-container'>
+    <ul aria-hidden='true' class='share-buttons hidden' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-popup-&quot; + data:sharingId' role='menu'>
+      <b:loop values='(data:platforms ?: data:blog.sharing.platforms) filter (p =&gt; p.key not in {&quot;blogThis&quot;})' var='platform'>
+        <li>
+          <b:include name='sharingButton'/>
+        </li>
+      </b:loop>
+      <li aria-hidden='true' class='hidden'>
+        <b:include name='otherSharingButton'/>
+      </li>
+    </ul>
+  </div>
+</b:includable>
+              <b:includable id='sharingPlatformIcon'>
+  <b:include data='{ iconClass: (&quot;touch-icon sharing-&quot; + data:platform.key) }' expr:name='data:platform.key + &quot;Icon&quot;'/>
+</b:includable>
+              <b:includable id='threadedCommentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+              <b:includable id='threadedCommentJs' var='post'>
+  <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+  <b:template-script inline='true' name='threaded_comments'/>
+  <script type='text/javascript'>
+    blogger.widgets.blog.initThreadedComments(
+        <data:post.commentJso/>,
+        <data:post.commentMsgs/>,
+        <data:post.commentConfig/>);
+  </script>
+</b:includable>
+              <b:includable id='threadedComments' var='post'>
+  <section class='comments threaded' expr:data-embed='data:post.embedCommentForm' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+
+    <b:include name='commentsTitle'/>
+
+    <div class='comments-content'>
+      <b:if cond='data:post.embedCommentForm'>
+        <b:include data='post' name='threadedCommentJs'/>
+      </b:if>
+      <div id='comment-holder'>
+         <data:post.commentHtml/>
+      </div>
+    </div>
+
+    <p class='comment-footer'>
+      <b:if cond='data:post.allowNewComments'>
+        <b:include data='post' name='threadedCommentForm'/>
+      <b:else/>
+        <data:post.noNewCommentsText/>
+      </b:if>
+      <b:if cond='data:post.showManageComments'>
+        <b:include data='post' name='manageComments'/>
+      </b:if>
+    </p>
+
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+              <b:includable id='tooltipCss'>
+  <!-- LINT.IfChange -->
+  <style>
+    .post-body a.b-tooltip-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip {
+      display: block !important;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-20%, 1px);
+      visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip iframe {
+      width: 200px;
+      height: 198px;
+      max-width: none;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (hover: hover) {
+      .post-body a.b-tooltip-container:hover .b-tooltip {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+  </style>
+  <!-- LINT.ThenChange(//depot/google3/java/com/google/blogger/b2/layouts/widgets/v2-style.css) -->
+</b:includable>
+            </b:widget>
+          </b:section>
+        </main>
+      </div>
+
+      <!-- Newsletter Section - Exact Original -->
+      <div class='newsletter-section'>
+        <div class='row align-items-center'>
+          <div class='col-md-6'>
+            <h3 class='text-white mb-2'>Stay Updated with Latest Businesses</h3>
+            <p class='text-white-50 mb-0'>Subscribe to get weekly updates about new listings and offers</p>
+          </div>
+          <div class='col-md-6'>
+            <form class='newsletter-form' onsubmit='return false;'>
+              <div class='input-group'>
+                <input class='form-control' id='newsletter-email' placeholder='Enter your email address' type='email'/>
+                <button class='btn' onclick='subscribeNewsletter()' type='button'>Subscribe <i class='fa fa-paper-plane ms-2'/></button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Popular Searches - Exact Original -->
+      <div class='bg-white p-4 rounded-3 mb-4 border'>
+        <h5 class='mb-3'><i class='fa fa-search me-2' style='color: var(--ab-secondary)'/>Popular Searches</h5>
+        <div class='d-flex flex-wrap gap-2'>
+          <a class='btn btn-light btn-sm' href='javascript:void(0)' onclick='searchQuery(&quot;Restaurants in Dhaka&quot;)'>Restaurants in Dhaka</a>
+          <a class='btn btn-light btn-sm' href='javascript:void(0)' onclick='searchQuery(&quot;Hospitals in Chittagong&quot;)'>Hospitals in Chittagong</a>
+          <a class='btn btn-light btn-sm' href='javascript:void(0)' onclick='searchQuery(&quot;Schools in Sylhet&quot;)'>Schools in Sylhet</a>
+          <a class='btn btn-light btn-sm' href='javascript:void(0)' onclick='searchQuery(&quot;IT Companies in Uttara&quot;)'>IT Companies in Uttara</a>
+          <a class='btn btn-light btn-sm' href='javascript:void(0)' onclick='searchQuery(&quot;Pharmacies near me&quot;)'>Pharmacies near me</a>
+          <a class='btn btn-light btn-sm' href='javascript:void(0)' onclick='searchQuery(&quot;Hotels in Cox&apos;s Bazar&quot;)'>Hotels in Cox&#39;s Bazar</a>
+          <a class='btn btn-light btn-sm' href='javascript:void(0)' onclick='searchQuery(&quot;Car Rental Services&quot;)'>Car Rental Services</a>
+          <a class='btn btn-light btn-sm' href='javascript:void(0)' onclick='searchQuery(&quot;Wedding Photographers&quot;)'>Wedding Photographers</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Modal - Exact Original -->
+    <div class='modal fade' id='contactModal' tabindex='-1'>
+      <div class='modal-dialog'>
+        <div class='modal-content'>
+          <div class='modal-header' style='background: var(--ab-primary); color: #fff;'>
+            <h5 class='modal-title'>Quick Contact</h5>
+            <button class='btn-close btn-close-white' data-bs-dismiss='modal' type='button'/>
+          </div>
+          <div class='modal-body'>
+            <form id='contactForm' onsubmit='return sendContactForm()'>
+              <div class='mb-3'>
+                <label class='form-label'>Your Name</label>
+                <input class='form-control' id='contact-name' required='required' type='text'/>
+              </div>
+              <div class='mb-3'>
+                <label class='form-label'>Your Email</label>
+                <input class='form-control' id='contact-email' required='required' type='email'/>
+              </div>
+              <div class='mb-3'>
+                <label class='form-label'>Message</label>
+                <textarea class='form-control' id='contact-message' required='required' rows='3'/>
+              </div>
+              <button class='btn btn-danger w-100' type='submit'>Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer - Exact Original -->
+    <footer>
+      <div class='container'>
+        <div class='row'>
+          <div class='col-md-4 footer-widget'>
+            <h4 class='footer-title'>ADDRESSBAZAR</h4>
+            <p class='mb-3'>Bangladesh&#39;s most comprehensive business directory with over 25,000 verified listings across 64 districts. Find trusted businesses, read reviews, and connect with local services.</p>
+            <div class='social-links mt-3'>
+              <a class='me-2 text-white' href='#'><i class='fab fa-facebook-f'/></a>
+              <a class='me-2 text-white' href='#'><i class='fab fa-twitter'/></a>
+              <a class='me-2 text-white' href='#'><i class='fab fa-linkedin-in'/></a>
+              <a class='me-2 text-white' href='#'><i class='fab fa-instagram'/></a>
+              <a class='me-2 text-white' href='#'><i class='fab fa-youtube'/></a>
+            </div>
+          </div>
+          
+          <div class='col-md-2 footer-widget footer-links'>
+            <h5 class='footer-title'>Quick Links</h5>
+            <a href='#'>About Us</a>
+            <a href='#'>Contact Us</a>
+            <a href='#'>Add Your Business</a>
+            <a href='#'>Premium Listings</a>
+            <a href='#'>Blog</a>
+            <a href='#'>Sitemap</a>
+          </div>
+          
+          <div class='col-md-2 footer-widget footer-links'>
+            <h5 class='footer-title'>Categories</h5>
+            <a href='javascript:void(0)' onclick='filterByCategory(&quot;Restaurants&quot;)'>Restaurants &amp; Cafes</a>
+            <a href='javascript:void(0)' onclick='filterByCategory(&quot;Healthcare&quot;)'>Healthcare</a>
+            <a href='javascript:void(0)' onclick='filterByCategory(&quot;Education&quot;)'>Education</a>
+            <a href='javascript:void(0)' onclick='filterByCategory(&quot;IT&quot;)'>IT &amp; Technology</a>
+            <a href='javascript:void(0)' onclick='filterByCategory(&quot;Real Estate&quot;)'>Real Estate</a>
+            <a href='javascript:void(0)' onclick='filterByCategory(&quot;Automotive&quot;)'>Automotive</a>
+          </div>
+          
+          <div class='col-md-4 footer-widget'>
+            <h5 class='footer-title'>Support</h5>
+            <div class='mb-2'><i class='fa fa-phone-alt me-2' style='color: var(--ab-secondary)'/> +880 1712 345678</div>
+            <div class='mb-2'><i class='fa fa-envelope me-2' style='color: var(--ab-secondary)'/> support@addressbazar.com</div>
+            <div class='mb-3'><i class='fa fa-map-marker-alt me-2' style='color: var(--ab-secondary)'/> 123 Business Avenue, Dhaka, Bangladesh</div>
+            
+            <div class='mt-4'>
+              <h6 class='text-white mb-2'>Download Our App</h6>
+              <a class='btn btn-dark btn-sm me-2' href='#'><i class='fab fa-google-play me-1'/>Google Play</a>
+              <a class='btn btn-dark btn-sm' href='#'><i class='fab fa-apple me-1'/>App Store</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class='footer-bottom'>
+          <div class='row'>
+            <div class='col-md-6 text-md-start'>
+              &amp;copy; 2026 ADDRESSBAZAR - Bangladesh Business Directory. All rights reserved.
+            </div>
+            <div class='col-md-6 text-md-end'>
+              <a class='text-white-50 me-3' href='#'>Privacy Policy</a>
+              <a class='text-white-50 me-3' href='#'>Terms of Use</a>
+              <a class='text-white-50' href='#'>Cookie Policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src='https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js'/>
+    
+    <!-- Custom JavaScript - All Functions -->
+    <script type='text/javascript'>
+      //<![CDATA[
+      // Global filter state
+      let currentFilter = {
+        type: null,
+        value: null,
+        label: null
+      };
+
+      // Initialize on page load
+      document.addEventListener('DOMContentLoaded', function() {
+        initStickyHeader();
+        initSmoothScroll();
+        initStatsCounter();
+        initPopularCategories();
+        initPremiumListings();
+        updateAZCounts();
+      });
+
+      // Sticky header
+      function initStickyHeader() {
+        window.addEventListener('scroll', function() {
+          var header = document.querySelector('.main-header');
+          if (window.scrollY > 100) {
+            header.classList.add('scrolled');
+          } else {
+            header.classList.remove('scrolled');
+          }
+        });
+      }
+
+      // Smooth scroll
+      function initSmoothScroll() {
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+          anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if(target) {
+              target.scrollIntoView({
+                behavior: 'smooth'
+              });
+            }
+          });
+        });
+      }
+
+      // Stats counter animation
+      function initStatsCounter() {
+        const posts = document.querySelectorAll('#regular-listings .listing-card').length;
+        const categories = document.querySelectorAll('#categories-list li').length;
+        
+        document.getElementById('stat-businesses').innerHTML = posts + '+';
+        document.getElementById('stat-categories').innerHTML = categories + '+';
+        document.getElementById('stat-districts').innerHTML = '64';
+        document.getElementById('stat-visitors').innerHTML = '50K+';
+      }
+
+      // Initialize popular categories from labels
+      function initPopularCategories() {
+        const categories = document.querySelectorAll('#categories-list li a');
+        const grid = document.getElementById('popular-categories');
+        if (!grid || categories.length === 0) return;
+
+        const icons = ['fa-hospital', 'fa-utensils', 'fa-laptop', 'fa-school', 'fa-store', 'fa-truck'];
+        let html = '';
+        
+        categories.forEach((cat, index) => {
+          if (index < 6) {
+            const name = cat.querySelector('span').innerText;
+            const count = cat.querySelector('.badge').innerText;
+            html += `
+              <a href='javascript:void(0)' class='category-card' onclick='filterByCategory("${name}")'>
+                <div class='category-icon'><i class='fa ${icons[index % icons.length]}'></i></div>
+                <div class='category-name'>${name}</div>
+                <div class='category-count'>${count} listings</div>
+              </a>
+            `;
+          }
+        });
+        
+        grid.innerHTML = html;
+      }
+
+      // Initialize premium listings
+      function initPremiumListings() {
+        const container = document.getElementById('premium-listings');
+        if (!container) return;
+
+        const posts = document.querySelectorAll('#regular-listings .listing-card');
+        let html = '';
+        
+        posts.forEach((post, index) => {
+          if (index < 3) {
+            const title = post.querySelector('.biz-name').innerText;
+            const url = post.querySelector('.biz-name').getAttribute('href');
+            html += `
+              <div class='d-flex align-items-center mb-3'>
+                <div class='me-3 bg-light rounded-circle d-flex align-items-center justify-content-center' style='width: 40px; height: 40px;'>
+                  <i class='fa fa-building text-primary'></i>
+                </div>
+                <div>
+                  <h6 class='mb-1'><a href='${url}' style='color: var(--ab-primary); text-decoration: none;'>${title}</a></h6>
+                  <small class='text-muted'><i class='fa fa-star text-warning'></i> 4.8 (234 reviews)</small>
+                </div>
+              </div>
+            `;
+          }
+        });
+
+        html += `<a class='btn btn-outline-primary btn-sm w-100' href='#'>View All Premium</a>`;
+        container.innerHTML = html;
+      }
+
+      // Update A-Z counts
+      function updateAZCounts() {
+        const letters = document.querySelectorAll('.az-letter');
+        const posts = document.querySelectorAll('#regular-listings .listing-card');
+        
+        let counts = {};
+        letters.forEach(letter => counts[letter.innerText] = 0);
+
+        posts.forEach(post => {
+          const title = post.getAttribute('data-title') || '';
+          const firstChar = title.charAt(0).toUpperCase();
+          if (firstChar.match(/[A-Z]/)) {
+            counts[firstChar] = (counts[firstChar] || 0) + 1;
+          } else {
+            counts['0-9'] = (counts['0-9'] || 0) + 1;
+          }
+        });
+
+        letters.forEach(letter => {
+          const letterText = letter.innerText;
+          const count = counts[letterText] || 0;
+          const badge = document.getElementById(`count-${letterText}`);
+          if (badge) {
+            if (count > 0) {
+              badge.style.display = 'inline';
+              badge.innerText = count;
+            } else {
+              badge.style.display = 'none';
+            }
+          }
+        });
+      }
+
+      // Filter by letter
+      function filterByLetter(letter) {
+        currentFilter = { type: 'letter', value: letter, label: `Letter: ${letter}` };
+        applyFilters();
+        showFilterTag('letter', `Letter: ${letter}`);
+        
+        document.querySelectorAll('.az-letter').forEach(el => {
+          el.classList.remove('active');
+          if (el.innerText === letter) {
+            el.classList.add('active');
+          }
+        });
+      }
+
+      // Filter by category
+      function filterByCategory(category) {
+        currentFilter = { type: 'category', value: category, label: `Category: ${category}` };
+        applyFilters();
+        showFilterTag('category', category);
+        
+        document.querySelectorAll('#categories-list a').forEach(link => {
+          const name = link.querySelector('span').innerText;
+          if (name === category) {
+            link.classList.add('active');
+          } else {
+            link.classList.remove('active');
+          }
+        });
+      }
+
+      // Filter by district
+      function filterByDistrict(district) {
+        currentFilter = { type: 'district', value: district, label: `District: ${district}` };
+        applyFilters();
+        showFilterTag('district', district);
+      }
+
+      // Search query
+      function searchQuery(query) {
+        document.getElementById('search-input').value = query;
+        document.getElementById('search-form').submit();
+      }
+
+      // Apply all filters
+      function applyFilters() {
+        const posts = document.querySelectorAll('#regular-listings .listing-card');
+        const noResults = document.getElementById('no-results');
+        let visibleCount = 0;
+
+        posts.forEach(post => {
+          let show = true;
+          
+          if (currentFilter.type === 'letter') {
+            const title = post.getAttribute('data-title') || '';
+            const firstChar = title.charAt(0).toUpperCase();
+            if (currentFilter.value === '0-9') {
+              show = !firstChar.match(/[A-Z]/);
+            } else {
+              show = firstChar === currentFilter.value;
+            }
+          }
+          
+          if (currentFilter.type === 'category') {
+            const labels = post.getAttribute('data-labels') || '';
+            show = labels.includes(currentFilter.value);
+          }
+
+          if (show) {
+            post.style.display = 'block';
+            visibleCount++;
+          } else {
+            post.style.display = 'none';
+          }
+        });
+
+        if (visibleCount === 0) {
+          noResults.style.display = 'block';
+        } else {
+          noResults.style.display = 'none';
+        }
+      }
+
+      // Show filter tag
+      function showFilterTag(type, label) {
+        const filterTags = document.getElementById('filter-tags');
+        const filterLabel = document.getElementById('filter-label');
+        
+        filterTags.style.display = 'flex';
+        filterLabel.innerText = label;
+      }
+
+      // Clear current filter
+      function clearFilter() {
+        currentFilter = { type: null, value: null, label: null };
+        document.getElementById('filter-tags').style.display = 'none';
+        
+        document.querySelectorAll('#regular-listings .listing-card').forEach(post => {
+          post.style.display = 'block';
+        });
+        
+        document.getElementById('no-results').style.display = 'none';
+        
+        document.querySelectorAll('.az-letter, #categories-list a').forEach(el => {
+          el.classList.remove('active');
+        });
+      }
+
+      // Clear all filters
+      function clearAllFilters() {
+        clearFilter();
+      }
+
+      // Change view (grid/list)
+      function changeView(view) {
+        const container = document.getElementById('regular-listings');
+        const cards = document.querySelectorAll('#regular-listings .listing-card');
+        const buttons = document.querySelectorAll('.btn-group .btn');
+        
+        buttons.forEach(btn => btn.classList.remove('active'));
+        event.target.classList.add('active');
+        
+        if (view === 'grid') {
+          container.classList.add('row');
+          cards.forEach(card => {
+            card.classList.add('col-md-6', 'col-lg-4');
+          });
+        } else {
+          container.classList.remove('row');
+          cards.forEach(card => {
+            card.classList.remove('col-md-6', 'col-lg-4');
+          });
+        }
+      }
+
+      // Newsletter subscription
+      function subscribeNewsletter() {
+        var email = document.getElementById('newsletter-email')?.value;
+        if(email && email.includes('@')) {
+          alert('Thank you for subscribing! You will receive updates at: ' + email);
+          document.getElementById('newsletter-email').value = '';
+        } else {
+          alert('Please enter a valid email address');
+        }
+      }
+
+      // Contact form
+      function sendContactForm() {
+        var name = document.getElementById('contact-name')?.value;
+        var email = document.getElementById('contact-email')?.value;
+        var message = document.getElementById('contact-message')?.value;
+        
+        if(name && email && message) {
+          alert('Thank you for contacting us, ' + name + '! We will respond shortly.');
+          var modal = bootstrap.Modal.getInstance(document.getElementById('contactModal'));
+          modal.hide();
+          document.getElementById('contactForm').reset();
+        } else {
+          alert('Please fill in all fields');
+        }
+        return false;
+      }
+
+      // Export functions
+      window.filterByLetter = filterByLetter;
+      window.filterByCategory = filterByCategory;
+      window.filterByDistrict = filterByDistrict;
+      window.searchQuery = searchQuery;
+      window.clearFilter = clearFilter;
+      window.clearAllFilters = clearAllFilters;
+      window.changeView = changeView;
+      window.subscribeNewsletter = subscribeNewsletter;
+      window.sendContactForm = sendContactForm;
+      //]]>
+    </script>
+  </body>
+</html>
