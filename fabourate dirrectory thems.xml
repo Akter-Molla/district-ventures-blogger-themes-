@@ -1,0 +1,1549 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:layouts='2' b:responsive='yes' b:version='2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='utf-8'/>
+  <meta content='width=device-width, initial-scale=1, maximum-scale=5' name='viewport'/>
+  <title><data:blog.pageTitle/></title>
+  
+  <b:include data='blog' name='all-head-content'/>
+  
+  <!-- Font Awesome -->
+  <link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css' rel='stylesheet'/>
+  
+  <!-- Google Fonts -->
+  <link href='https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&amp;display=swap' rel='stylesheet'/>
+
+  <b:skin><![CDATA[
+    /* CSS Variables */
+    :root {
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --secondary: #10b981;
+      --accent: #f59e0b;
+      --dark: #0f172a;
+      --light: #f8fafc;
+      --gray: #64748b;
+      --white: #ffffff;
+      --danger: #ef4444;
+      --warning: #f59e0b;
+      --info: #3b82f6;
+      --radius: 12px;
+      --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+      --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Global Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body { 
+      font-family: 'Hind Siliguri', sans-serif; 
+      background-color: var(--light); 
+      color: var(--dark); 
+      margin: 0; 
+      line-height: 1.6; 
+    }
+    
+    .container { 
+      max-width: 1280px; 
+      margin: 0 auto; 
+      padding: 0 24px; 
+    }
+    
+    a { 
+      text-decoration: none; 
+      transition: all 0.3s ease; 
+    }
+    
+    img { max-width: 100%; height: auto; }
+
+    /* Header */
+    #header-wrapper { 
+      background: var(--white);
+      box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+      position: sticky; 
+      top: 0; 
+      z-index: 1000; 
+    }
+    
+    .header-content { 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      height: 80px; 
+    }
+    
+    .logo-area img { 
+      max-height: 50px; 
+      width: auto; 
+    }
+    
+    .nav-links { 
+      display: flex; 
+      list-style: none; 
+      gap: 30px; 
+      align-items: center; 
+      margin: 0; 
+      padding: 0; 
+    }
+    
+    .nav-links a { 
+      color: var(--dark); 
+      font-weight: 500; 
+      font-size: 1rem; 
+    }
+    
+    .nav-links a:hover { 
+      color: var(--primary); 
+    }
+    
+    .btn-submit { 
+      background: var(--primary); 
+      color: white !important; 
+      padding: 10px 24px; 
+      border-radius: 50px; 
+      font-weight: 600;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+    }
+    
+    .btn-submit:hover {
+      background: var(--primary-hover);
+      transform: translateY(-2px);
+    }
+
+    /* Hero Section - Enhanced UI */
+    .hero-section { 
+      position: relative;
+      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+      padding: 120px 0; 
+      color: white; 
+      text-align: center;
+      overflow: hidden;
+    }
+    
+    /* Animated Background Elements */
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 0 L100 100 M100 0 L0 100" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></svg>');
+      background-size: 30px 30px;
+      opacity: 0.3;
+      animation: moveBackground 20s linear infinite;
+    }
+    
+    .hero-section::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 60%);
+      animation: rotate 30s linear infinite;
+    }
+    
+    @keyframes moveBackground {
+      0% { background-position: 0 0; }
+      100% { background-position: 30px 30px; }
+    }
+    
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+      padding: 8px 20px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      margin-bottom: 30px;
+      border: 1px solid rgba(255,255,255,0.3);
+      animation: fadeInDown 1s ease;
+    }
+    
+    .hero-badge i {
+      color: var(--accent);
+      margin-right: 8px;
+    }
+    
+    .hero-content h1 { 
+      font-size: 3.5rem; 
+      font-weight: 800; 
+      margin-bottom: 20px; 
+      line-height: 1.2;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+      animation: fadeInUp 1s ease;
+    }
+    
+    .hero-content h1 span {
+      color: var(--accent);
+      display: inline-block;
+      position: relative;
+    }
+    
+    .hero-content h1 span::after {
+      content: '';
+      position: absolute;
+      bottom: 5px;
+      left: 0;
+      width: 100%;
+      height: 10px;
+      background: rgba(245, 158, 11, 0.3);
+      z-index: -1;
+    }
+    
+    .hero-content p { 
+      font-size: 1.3rem; 
+      margin-bottom: 40px; 
+      opacity: 0.95; 
+      max-width: 700px; 
+      margin-inline: auto;
+      animation: fadeInUp 1s ease 0.2s both;
+    }
+    
+    /* Search Box Enhancement */
+    .hero-search-wrapper {
+      animation: fadeInUp 1s ease 0.4s both;
+      margin-bottom: 30px;
+    }
+    
+    .hero-search {
+      background: white; 
+      padding: 8px; 
+      border-radius: 100px;
+      display: flex; 
+      max-width: 800px; 
+      margin: 0 auto; 
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+      border: 2px solid rgba(255,255,255,0.5);
+    }
+    
+    .hero-search .search-field { 
+      display: flex; 
+      align-items: center; 
+      flex: 1; 
+      padding: 0 15px; 
+      border-right: 2px solid #e2e8f0; 
+    }
+    
+    .hero-search .search-field:last-of-type { 
+      border-right: none; 
+    }
+    
+    .hero-search i {
+      color: var(--primary);
+      font-size: 1.2rem;
+      margin-right: 10px;
+    }
+    
+    .hero-search input,
+    .hero-search select { 
+      border: none; 
+      width: 100%; 
+      padding: 15px 5px; 
+      outline: none; 
+      font-size: 1rem; 
+      background: transparent;
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+    
+    .hero-search select {
+      cursor: pointer;
+      color: var(--dark);
+    }
+    
+    .hero-search button { 
+      background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+      border: none; 
+      color: white;
+      padding: 15px 40px; 
+      border-radius: 50px; 
+      cursor: pointer; 
+      font-weight: 600; 
+      white-space: nowrap;
+      transition: all 0.3s ease;
+      font-size: 1.1rem;
+      box-shadow: 0 10px 20px rgba(37, 99, 235, 0.4);
+    }
+    
+    .hero-search button:hover {
+      transform: translateY(-2px) scale(1.05);
+      box-shadow: 0 15px 30px rgba(37, 99, 235, 0.6);
+    }
+    
+    .hero-search button i {
+      color: white;
+      margin-left: 8px;
+    }
+    
+    /* Popular Search Tags */
+    .popular-tags {
+      animation: fadeInUp 1s ease 0.6s both;
+    }
+    
+    .popular-tags span {
+      color: rgba(255,255,255,0.8);
+      margin-right: 15px;
+      font-size: 0.95rem;
+    }
+    
+    .popular-tags a {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(5px);
+      color: white;
+      padding: 8px 18px;
+      border-radius: 50px;
+      margin: 0 5px;
+      font-size: 0.9rem;
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: all 0.3s ease;
+    }
+    
+    .popular-tags a:hover {
+      background: var(--accent);
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+    
+    .popular-tags a i {
+      margin-right: 5px;
+      font-size: 0.8rem;
+    }
+    
+    /* Floating Elements */
+    .floating-element {
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+      z-index: 1;
+    }
+    
+    .floating-1 {
+      top: -100px;
+      left: -100px;
+      animation: float 6s ease-in-out infinite;
+    }
+    
+    .floating-2 {
+      bottom: -150px;
+      right: -100px;
+      width: 400px;
+      height: 400px;
+      animation: float 8s ease-in-out infinite reverse;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-20px) rotate(5deg); }
+    }
+    
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Section Styles */
+    .section-padding { padding: 70px 0; }
+    .section-header { text-align: center; margin-bottom: 50px; }
+    .section-header h2 { font-size: 2.2rem; font-weight: 700; margin-bottom: 15px; color: var(--dark); }
+    .section-header p { color: var(--gray); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+    .section-header i { color: var(--primary); margin-right: 10px; }
+
+    /* Grid Layouts */
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 25px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; }
+
+    /* Cards */
+    .card {
+      background: white;
+      border-radius: var(--radius);
+      padding: 25px;
+      box-shadow: var(--shadow);
+      transition: 0.3s;
+      text-align: center;
+    }
+    
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .card i { 
+      font-size: 2.5rem; 
+      color: var(--primary); 
+      margin-bottom: 15px; 
+    }
+    
+    .card h3 { margin-bottom: 10px; }
+    .card p { color: var(--gray); }
+
+    /* Listing Cards */
+    .listing-card { 
+      background: white; 
+      border-radius: var(--radius); 
+      overflow: hidden; 
+      box-shadow: var(--shadow); 
+      margin-bottom: 25px; 
+    }
+    
+    .listing-thumb { 
+      height: 200px; 
+      width: 100%; 
+      object-fit: cover; 
+    }
+    
+    .listing-body { padding: 20px; }
+    
+    .listing-badge { 
+      background: var(--secondary); 
+      color: white; 
+      font-size: 12px; 
+      font-weight: 600; 
+      padding: 4px 12px; 
+      border-radius: 20px; 
+      display: inline-block;
+    }
+    
+    .listing-title { 
+      font-size: 1.3rem; 
+      font-weight: 700; 
+      margin: 15px 0 10px; 
+    }
+    
+    .listing-title a { color: var(--dark); }
+    .listing-title a:hover { color: var(--primary); }
+    
+    .listing-meta { 
+      display: flex; 
+      gap: 20px; 
+      color: var(--gray); 
+      font-size: 0.9rem; 
+      margin: 10px 0;
+      flex-wrap: wrap;
+    }
+    
+    .listing-meta i { color: var(--primary); width: 16px; }
+
+    /* Comment Section */
+    .comment-section {
+      margin-top: 50px;
+      padding: 30px;
+      background: white;
+      border-radius: var(--radius);
+    }
+    
+    .comment-tabs {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 30px;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 15px;
+    }
+    
+    .comment-tab {
+      padding: 10px 25px;
+      background: var(--light);
+      border: 1px solid #e2e8f0;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--gray);
+    }
+    
+    .comment-tab.active {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+    }
+    
+    .comment-panel { display: none; }
+    .comment-panel.active { display: block; }
+
+    /* Contact Info */
+    .contact-info {
+      background: var(--light);
+      padding: 15px;
+      border-radius: 8px;
+      margin: 15px 0;
+    }
+    
+    .contact-info div {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    
+    .contact-info i { color: var(--primary); width: 20px; }
+
+    /* Sidebar */
+    .sidebar-widget { 
+      background: white; 
+      padding: 25px; 
+      border-radius: var(--radius); 
+      margin-bottom: 25px; 
+    }
+    
+    .widget-title { 
+      font-size: 1.2rem; 
+      font-weight: 700; 
+      margin-bottom: 20px; 
+      border-left: 4px solid var(--primary); 
+      padding-left: 15px; 
+    }
+
+    /* Stats */
+    .stats-section { 
+      background: linear-gradient(135deg, var(--dark), #1e293b);
+      color: white; 
+      padding: 60px 0; 
+    }
+    
+    .stat-item { text-align: center; }
+    .stat-number { font-size: 2.5rem; font-weight: 700; color: var(--primary); display: block; }
+    .stat-label { font-size: 1rem; opacity: 0.9; }
+
+    /* Label/Archive Page Header */
+    .label-header {
+      background: var(--light);
+      padding: 40px;
+      border-radius: var(--radius);
+      margin-bottom: 40px;
+      text-align: center;
+      border-bottom: 4px solid var(--primary);
+    }
+    
+    .label-header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: var(--dark);
+    }
+    
+    .label-header .post-count {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 1.2rem;
+    }
+
+    /* Newsletter */
+    .newsletter-box { 
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      padding: 50px; 
+      border-radius: 20px; 
+      color: white; 
+      display: flex; 
+      align-items: center; 
+      justify-content: space-between; 
+      margin: 50px 0;
+    }
+    
+    .newsletter-form { 
+      display: flex; 
+      gap: 10px; 
+      background: white; 
+      padding: 8px; 
+      border-radius: 50px; 
+      width: 400px; 
+    }
+    
+    .newsletter-form input { 
+      border: none; 
+      flex: 1; 
+      padding: 0 20px; 
+      outline: none; 
+      border-radius: 50px; 
+    }
+    
+    .newsletter-form button { 
+      background: var(--dark); 
+      color: white; 
+      border: none; 
+      padding: 10px 25px; 
+      border-radius: 50px; 
+      font-weight: 600; 
+      cursor: pointer;
+    }
+
+    /* Footer */
+    footer { 
+      background: var(--dark); 
+      color: #94a3b8; 
+      padding: 70px 0 30px; 
+    }
+    
+    .footer-grid { 
+      display: grid; 
+      grid-template-columns: 2fr 1fr 1fr 1fr; 
+      gap: 40px; 
+      margin-bottom: 40px;
+    }
+    
+    .footer-title { 
+      color: white; 
+      font-weight: 600; 
+      margin-bottom: 20px; 
+    }
+    
+    .footer-links { 
+      list-style: none; 
+      padding: 0; 
+    }
+    
+    .footer-links li { margin-bottom: 10px; }
+    .footer-links a { color: #94a3b8; }
+    .footer-links a:hover { color: white; padding-left: 5px; }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .newsletter-box { flex-direction: column; text-align: center; gap: 20px; }
+      .newsletter-form { width: 100%; }
+      .hero-content h1 { font-size: 2.2rem; }
+      .hero-search { flex-direction: column; border-radius: 20px; }
+      .hero-search .search-field { border-right: none; border-bottom: 2px solid #e2e8f0; padding: 5px; }
+      .popular-tags span { display: block; margin-bottom: 10px; }
+    }
+  ]]></b:skin>
+</head>
+
+<body>
+  <!-- Header -->
+  <header id='header-wrapper'>
+    <div class='container header-content'>
+      <div class='logo-area'>
+        <b:section id='header-logo' maxwidgets='1' showaddelement='no'>
+          <b:widget id='Header1' locked='true' title='নরসিংদী ডিরেক্টরি (Header)' type='Header' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='displayUrl'/>
+              <b:widget-setting name='displayHeight'>0</b:widget-setting>
+              <b:widget-setting name='sectionWidth'>-1</b:widget-setting>
+              <b:widget-setting name='useImage'>false</b:widget-setting>
+              <b:widget-setting name='shrinkToFit'>false</b:widget-setting>
+              <b:widget-setting name='imagePlacement'>BEHIND</b:widget-setting>
+              <b:widget-setting name='displayWidth'>0</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <a expr:href='data:blog.homepageUrl' style='font-size:24px; font-weight:700; color:var(--dark);'>
+                <i class='fas fa-map-marked-alt' style='color: var(--primary); margin-right: 8px;'/>
+                <data:title/>
+              </a>
+            </b:includable>
+            <b:includable id='behindImageStyle'>
+    <b:if cond='data:sourceUrl'>
+      <b:include cond='data:this.image' data='{                    image: data:this.image,                    selector: &quot;.header-widget&quot;                  }' name='responsiveImageStyle'/>
+      <style type='text/css'>
+        .header-widget {
+          background-position: <data:blog.locale.languageAlignment/>;
+          background-repeat: no-repeat;
+          background-size: cover;
+        }
+      </style>
+    </b:if>
+  </b:includable>
+            <b:includable id='description'>
+    <p>
+      <data:this.description/>
+    </p>
+  </b:includable>
+            <b:includable id='image'>
+    <a class='header-image-wrapper' expr:href='data:blog.homepageUrl'>
+      <b:include data='{                                                 image: data:image,                                                 altText: data:blog.title.escaped,                                                 originalWidth: data:width,                                                 originalHeight: data:height                                               }' name='responsiveImage'/>
+    </a>
+  </b:includable>
+            <b:includable id='title'>
+    <h1>
+      <b:tag cond='data:view.url != data:blog.homepageUrl' expr:href='data:blog.homepageUrl' name='a'>
+        <data:title/>
+      </b:tag>
+    </h1>
+  </b:includable>
+          </b:widget>
+        </b:section>
+      </div>
+      
+      <nav>
+        <ul class='nav-links'>
+          <li><a href='/'><i class='fas fa-home'/> হ&#2507;ম</a></li>
+          <li><a href='/search/label/প্রতিষ্ঠান'><i class='fas fa-list'/> সকল ত&#2494;ল&#2495;ক&#2494;</a></li>
+          <li><a href='/p/about.html'><i class='fas fa-info-circle'/> আম&#2494;দ&#2503;র সম&#2509;পর&#2509;ক&#2503;</a></li>
+          <li><a class='btn-submit' href='/p/submit.html'><i class='fas fa-plus-circle'/> তথ&#2509;য য&#2497;ক&#2509;ত কর&#2497;ন</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section (Only on Homepage) - Enhanced UI -->
+  <b:if cond='data:blog.url == data:blog.homepageUrl'>
+    <section class='hero-section'>
+      <div class='floating-element floating-1'/>
+      <div class='floating-element floating-2'/>
+      
+      <div class='container hero-content'>
+        <div class='hero-badge'>
+          <i class='fas fa-check-circle'/> ব&#2495;শ&#2509;বস&#2509;ত তথ&#2509;য&#2503;র উৎস
+        </div>
+        
+        <h1>
+          আপন&#2494;র জ&#2503;ল&#2494;র <span>সম&#2509;প&#2498;র&#2509;ণ তথ&#2509;য</span> ভ&#2494;ন&#2509;ড&#2494;র
+        </h1>
+        
+        <p>
+          <i class='fas fa-map-marker-alt' style='margin-right: 8px;'/>
+          হ&#2494;সপ&#2494;ত&#2494;ল, শ&#2495;ক&#2509;ষ&#2494;প&#2509;রত&#2495;ষ&#2509;ঠ&#2494;ন, সরক&#2494;র&#2495; অফ&#2495;স, ব&#2509;যবস&#2494; প&#2509;রত&#2495;ষ&#2509;ঠ&#2494;ন সহ ১০০০+ প&#2509;রত&#2495;ষ&#2509;ঠ&#2494;ন&#2503;র তথ&#2509;য
+        </p>
+        
+        <div class='hero-search-wrapper'>
+          <div class='hero-search'>
+            <div class='search-field'>
+              <i class='fas fa-search'/>
+              <input id='search-query' placeholder='কী খুঁজছেন? (যেমন: হাসপাতাল, স্কুল, ব্যাংক)' type='text'/>
+            </div>
+            <div class='search-field'>
+              <i class='fas fa-map-marker-alt'/>
+              <select id='location-filter'>
+                <option value=''>সব এল&#2494;ক&#2494;</option>
+                <option value='সদর'>সদর</option>
+                <option value='পলাশ'>পল&#2494;শ</option>
+                <option value='রায়পুরা'>র&#2494;য&#2492;প&#2497;র&#2494;</option>
+                <option value='বেলাবো'>ব&#2503;ল&#2494;ব&#2507;</option>
+                <option value='মনোহরদী'>মন&#2507;হরদ&#2496;</option>
+                <option value='শিবপুর'>শ&#2495;বপ&#2497;র</option>
+              </select>
+            </div>
+            <button onclick='searchListings()'>
+              খ&#2497;&#2433;জ&#2497;ন <i class='fas fa-arrow-right'/>
+            </button>
+          </div>
+        </div>
+        
+        <div class='popular-tags'>
+          <span><i class='fas fa-fire'/> জনপ&#2509;র&#2495;য&#2492; স&#2494;র&#2509;চ:</span>
+          <a href='/search/label/হাসপাতাল'><i class='fas fa-hospital'/> হ&#2494;সপ&#2494;ত&#2494;ল</a>
+          <a href='/search/label/স্কুল'><i class='fas fa-school'/> স&#2509;ক&#2497;ল</a>
+          <a href='/search/label/ব্যাংক'><i class='fas fa-university'/> ব&#2509;য&#2494;&#2434;ক</a>
+          <a href='/search/label/রেস্টুরেন্ট'><i class='fas fa-utensils'/> র&#2503;স&#2509;ট&#2497;র&#2503;ন&#2509;ট</a>
+          <a href='/search/label/পুলিশ'><i class='fas fa-shield-alt'/> প&#2497;ল&#2495;শ</a>
+        </div>
+      </div>
+    </section>
+  </b:if>
+
+  <!-- Label/Archive Page Header -->
+  <b:if cond='data:blog.searchLabel'>
+    <div class='container'>
+      <div class='label-header'>
+        <h1><i class='fas fa-tag'/> <data:blog.pageName/></h1>
+        <b:loop values='data:posts' var='post'>
+          <b:if cond='data:post.isFirst'>
+            <p class='post-count'>ম&#2507;ট <data:post.numPosts/>ট&#2495; প&#2509;রত&#2495;ষ&#2509;ঠ&#2494;ন প&#2494;ওয&#2492;&#2494; গ&#2503;ছ&#2503;</p>
+          </b:if>
+        </b:loop>
+      </div>
+    </div>
+  </b:if>
+
+  <!-- Main Content -->
+  <div class='container'>
+    <div id='main-content-layout' style='display: grid; grid-template-columns: 1fr 350px; gap: 40px; margin: 50px 0;'>
+      <!-- Main Content Area -->
+      <main>
+        <b:section id='main' showaddelement='no'>
+          <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+              <b:widget-setting name='commentLabel'>মত&#2494;মত</b:widget-setting>
+              <b:widget-setting name='style.textcolor'>#ffffff</b:widget-setting>
+              <b:widget-setting name='showShareButtons'>true</b:widget-setting>
+              <b:widget-setting name='authorLabel'>ল&#2503;খক</b:widget-setting>
+              <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+              <b:widget-setting name='style.urlcolor'>#ffffff</b:widget-setting>
+              <b:widget-setting name='showAuthor'>true</b:widget-setting>
+              <b:widget-setting name='style.linkcolor'>#ffffff</b:widget-setting>
+              <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+              <b:widget-setting name='style.bgcolor'>#ffffff</b:widget-setting>
+              <b:widget-setting name='timestampLabel'/>
+              <b:widget-setting name='reactionsLabel'/>
+              <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+              <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+              <b:widget-setting name='showLabels'>true</b:widget-setting>
+              <b:widget-setting name='showLocation'>false</b:widget-setting>
+              <b:widget-setting name='postLabelsLabel'>ক&#2509;য&#2494;ট&#2494;গর&#2495;</b:widget-setting>
+              <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+              <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+              <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+              <b:widget-setting name='style.bordercolor'>#ffffff</b:widget-setting>
+              <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+              <b:widget-setting name='showReactions'>false</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <b:loop values='data:posts' var='post'>
+                <b:if cond='data:blog.pageType == &quot;item&quot;'>
+                  <!-- Single Post Page with Blogger Comments -->
+                  <article class='listing-card'>
+                    <b:if cond='data:post.firstImageUrl'>
+                      <img class='listing-thumb' expr:src='data:post.firstImageUrl'/>
+                    </b:if>
+                    
+                    <div class='listing-body'>
+                      <h1 class='listing-title'><data:post.title/></h1>
+                      
+                      <div class='listing-meta'>
+                        <span><i class='fas fa-folder'/> 
+                          <b:loop values='data:post.labels' var='label'>
+                            <a expr:href='data:label.url'><data:label.name/></a>
+                            <b:if cond='not data:label.isLast'>, </b:if>
+                          </b:loop>
+                        </span>
+                        <span><i class='fas fa-clock'/> <data:post.date/></span>
+                        <span><i class='fas fa-user'/> <data:post.author/></span>
+                      </div>
+                      
+                      <div class='contact-info'>
+                        <div><i class='fas fa-phone'/> ০১৭১২-৩৪৫৬৭৮</div>
+                        <div><i class='fas fa-map-marker-alt'/> সদর, নরস&#2495;&#2434;দ&#2496;</div>
+                        <div><i class='fas fa-globe'/> www.example.com</div>
+                        <div><i class='fas fa-clock'/> সক&#2494;ল ৯ট&#2494; - র&#2494;ত ৯ট&#2494;</div>
+                      </div>
+                      
+                      <div class='post-body' style='margin: 30px 0;'>
+                        <data:post.body/>
+                      </div>
+                      
+                      <!-- Blogger Comments Section -->
+                      <div class='comment-section'>
+                        <h3 style='margin-bottom: 20px;'><i class='fas fa-comments'/> মত&#2494;মত ও র&#2495;ভ&#2495;উ</h3>
+                        
+                        <b:include cond='data:post.allowComments' data='post' name='comments'/>
+                      </div>
+                    </div>
+                  </article>
+                <b:else/>
+                  <!-- Homepage/Archive/Label Posts -->
+                  <article class='listing-card'>
+                    <b:if cond='data:post.firstImageUrl'>
+                      <a expr:href='data:post.url'><img class='listing-thumb' expr:src='data:post.firstImageUrl'/></a>
+                    <b:else/>
+                      <a expr:href='data:post.url'><img class='listing-thumb' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYFmQK3CkK2P8T8Yp0PqQqQqQqQqQqQqQqQqQqQqQqQqQqQqQqQqQqQqQqQqQ/s1600/default.jpg'/></a>
+                    </b:if>
+                    <div class='listing-body'>
+                      <span class='listing-badge'><i class='fas fa-check-circle'/> য&#2494;চ&#2494;ইক&#2499;ত</span>
+                      <h2 class='listing-title'><a expr:href='data:post.url'><data:post.title/></a></h2>
+                      <div class='listing-meta'>
+                        <span><i class='fas fa-folder'/> 
+                          <b:loop values='data:post.labels' var='label'>
+                            <a expr:href='data:label.url'><data:label.name/></a>
+                            <b:if cond='not data:label.isLast'>, </b:if>
+                          </b:loop>
+                        </span>
+                        <span><i class='fas fa-clock'/> <data:post.date/></span>
+                        <span><i class='fas fa-comment'/> <data:post.commentCount/>ট&#2495; মত&#2494;মত</span>
+                      </div>
+                      <p><data:post.snippet/></p>
+                      <a expr:href='data:post.url' style='color:var(--primary); font-weight:600;'>ব&#2495;স&#2509;ত&#2494;র&#2495;ত দ&#2503;খ&#2497;ন <i class='fas fa-arrow-right'/></a>
+                    </div>
+                  </article>
+                </b:if>
+              </b:loop>
+              
+              <b:include name='nextprev'/>
+            </b:includable>
+            <b:includable id='aboutPostAuthor'>
+  <div class='author-name'>
+    <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+      <span>
+        <data:post.author.name/>
+      </span>
+    </a>
+  </div>
+  <div>
+    <span class='author-desc'>
+      <data:post.author.aboutMe/>
+    </span>
+  </div>
+</b:includable>
+            <b:includable id='addComments'>
+  <a expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:message name='messages.postAComment'/>
+  </a>
+</b:includable>
+            <b:includable id='commentAuthorAvatar'>
+  <div class='avatar-image-container'>
+    <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+  </div>
+</b:includable>
+            <b:includable id='commentDeleteIcon' var='comment'>
+  <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+    <b:if cond='data:showCmtPopup'>
+      <div class='goog-toggle-button'>
+        <div class='goog-inline-block comment-action-icon'/>
+      </div>
+    <b:else/>
+      <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
+        <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+            <b:includable id='commentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+            <b:includable id='commentFormIframeSrc' var='post'>
+  <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+</b:includable>
+            <b:includable id='commentItem' var='comment'>
+  <div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+    <b:include cond='data:blog.enabledCommentProfileImages' name='commentAuthorAvatar'/>
+
+    <div class='comment-block'>
+      <div class='comment-author'>
+        <b:if cond='data:comment.authorUrl'>
+          <b:message name='messages.authorSaidWithLink'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+            <b:param expr:value='data:comment.authorUrl' name='authorUrl'/>
+          </b:message>
+        <b:else/>
+          <b:message name='messages.authorSaid'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+          </b:message>
+        </b:if>
+      </div>
+      <div expr:class='&quot;comment-body&quot; + (data:comment.isDeleted ? &quot; deleted&quot; : &quot;&quot;)'>
+        <data:comment.body/>
+      </div>
+      <div class='comment-footer'>
+        <span class='comment-timestamp'>
+          <a expr:href='data:comment.url' title='comment permalink'>
+            <data:comment.timestamp/>
+          </a>
+          <b:include data='comment' name='commentDeleteIcon'/>
+        </span>
+      </div>
+    </div>
+  </div>
+</b:includable>
+            <b:includable id='commentList' var='comments'>
+  <div id='comments-block'>
+    <b:loop values='data:comments' var='comment'>
+      <b:include data='comment' name='commentItem'/>
+    </b:loop>
+  </div>
+</b:includable>
+            <b:includable id='commentPicker' var='post'>
+  <b:if cond='data:post.showThreadedComments'>
+    <b:include data='post' name='threadedComments'/>
+  <b:else/>
+    <b:include data='post' name='comments'/>
+  </b:if>
+</b:includable>
+            <b:includable id='comments' var='post'>
+              <div class='comments' id='comments'>
+                <a name='comments'/>
+                
+                <b:if cond='data:post.allowComments'>
+                  <div class='comments-content'>
+                    <!-- Existing Comments -->
+                    <b:if cond='data:post.comments'>
+                      <div style='margin-bottom: 30px;'>
+                        <h4 style='margin-bottom: 20px; color: var(--dark);'><data:post.commentLabelFull/>:</h4>
+                        <b:loop values='data:post.comments' var='comment'>
+                          <div style='background: var(--light); padding: 20px; border-radius: 12px; margin-bottom: 15px;'>
+                            <div style='display: flex; justify-content: space-between; margin-bottom: 10px;'>
+                              <div style='font-weight: 700; color: var(--primary);'>
+                                <b:if cond='data:comment.authorUrl'>
+                                  <a expr:href='data:comment.authorUrl' style='color: var(--primary);'><data:comment.author/></a>
+                                <b:else/>
+                                  <data:comment.author/>
+                                </b:if>
+                              </div>
+                              <div style='font-size: 12px; color: var(--gray);'>
+                                <i class='fas fa-clock'/> <data:comment.timestamp/>
+                              </div>
+                            </div>
+                            <div style='padding-left: 10px; border-left: 3px solid var(--primary);'>
+                              <data:comment.body/>
+                            </div>
+                          </div>
+                        </b:loop>
+                      </div>
+                    <b:else/>
+                      <div style='text-align: center; padding: 40px; background: var(--light); border-radius: 12px; margin-bottom: 30px;'>
+                        <i class='fas fa-comment-slash' style='font-size: 48px; color: var(--gray); margin-bottom: 15px;'/>
+                        <p style='color: var(--gray);'>এখন&#2507; ক&#2507;ন&#2507; মত&#2494;মত দ&#2503;ওয&#2492;&#2494; হয&#2492;ন&#2495;&#2404; প&#2509;রথম মত&#2494;মত দ&#2495;ন!</p>
+                      </div>
+                    </b:if>
+                    
+                    <!-- Comment Form -->
+                    <div class='comment-form' style='margin-top: 30px;'>
+                      <h4 style='margin-bottom: 15px;'>আপন&#2494;র মত&#2494;মত ল&#2495;খ&#2497;ন:</h4>
+                      <a expr:href='data:post.addCommentUrl' expr:onclick='data:post.addCommentOnclick' style='display: inline-block; background: var(--primary); color: white; padding: 12px 30px; border-radius: 30px; font-weight: 600;'>
+                        <i class='fas fa-pencil-alt'/> মত&#2494;মত ল&#2495;খ&#2497;ন
+                      </a>
+                      <p style='margin-top: 10px; font-size: 14px; color: var(--gray);'>
+                        <i class='fas fa-info-circle'/> মত&#2494;মত দ&#2495;ত&#2503; ব&#2509;লগ&#2494;র অ&#2509;য&#2494;ক&#2494;উন&#2509;ট প&#2509;রয&#2492;&#2507;জন
+                      </p>
+                    </div>
+                  </div>
+                </b:if>
+              </div>
+            </b:includable>
+            <b:includable id='commentsTitle'>
+  <h3 class='title'><data:messages.comments/></h3>
+</b:includable>
+            <b:includable id='feedLinks'>
+  <b:if cond='!data:view.isPost'> <!-- Blog feed links -->
+    <b:if cond='data:feedLinks'>
+      <div class='blog-feeds'>
+        <b:include data='feedLinks' name='feedLinksBody'/>
+      </div>
+    </b:if>
+  <b:else/> <!--Post feed links -->
+    <div class='post-feeds'>
+      <b:loop values='data:posts' var='post'>
+        <b:if cond='data:post.allowComments and data:post.feedLinks'>
+          <b:include data='post.feedLinks' name='feedLinksBody'/>
+        </b:if>
+      </b:loop>
+    </div>
+  </b:if>
+</b:includable>
+            <b:includable id='feedLinksBody' var='links'>
+  <div class='feed-links'>
+  <data:messages.subscribeTo/>
+  <b:loop values='data:links' var='f'>
+     <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
+  </b:loop>
+  </div>
+</b:includable>
+            <b:includable id='homePageLink'>
+  <a class='home-link' expr:href='data:blog.homepageUrl'>
+    <data:messages.home/>
+  </a>
+</b:includable>
+            <b:includable id='iframeComments' var='post'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+            <b:includable id='inlineAd' var='post'>
+  <b:if cond='!data:view.isPreview'>
+    <b:if cond='data:this.adCode or data:this.adClientId or data:blog.adsenseClientId'>
+      <!-- Ad -->
+      <div class='inline-ad'>
+        <b:if cond='data:this.adCode != &quot;&quot;'>
+          <data:this.adCode/>
+        <b:else/>
+          <b:include cond='data:this.adClientId or data:blog.adsenseClientId' name='defaultAdUnit'/>
+        </b:if>
+      </div>
+    </b:if>
+  <b:else/>
+    <div class='inline-ad'>
+      <div class='inline-ad-placeholder'>
+        <span><b:message name='messages.adsGoHere'/></span>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+            <b:includable id='nextPageLink'>
+  <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:messages.olderPosts'>
+    <data:messages.olderPosts/>
+  </a>
+</b:includable>
+            <b:includable id='nextprev'>
+              <div style='display: flex; justify-content: space-between; margin-top: 40px;'>
+                <b:if cond='data:newerPageUrl'>
+                  <a class='btn-submit' expr:href='data:newerPageUrl' style='background: var(--dark);'><i class='fas fa-arrow-left'/> নত&#2497;ন প&#2507;স&#2509;ট</a>
+                <b:else/>
+                  <span/>
+                </b:if>
+                <b:if cond='data:olderPageUrl'>
+                  <a class='btn-submit' expr:href='data:olderPageUrl'>প&#2497;র&#2494;তন প&#2507;স&#2509;ট <i class='fas fa-arrow-right'/></a>
+                </b:if>
+              </div>
+            </b:includable>
+            <b:includable id='post' var='post'>
+  <div class='post'>
+    <b:include data='post' name='postMeta'/>
+    <b:include data='post' name='postTitle'/>
+    <b:include name='headerByline'/>
+    <b:if cond='data:view.isSingleItem'>
+      <b:include data='post' name='postBody'/>
+    <b:else/>
+      <b:include data='post' name='postBodySnippet'/>
+      <b:include data='post' name='postJumpLink'/>
+    </b:if>
+    <b:include data='post' name='postFooter'/>
+  </div>
+</b:includable>
+            <b:includable id='postBody' var='post'>
+  <!-- If metaDescription is empty, use the post body as the schema.org description too, for G+/FB snippeting. -->
+  <div class='post-body entry-content float-container' expr:id='&quot;post-body-&quot; + data:post.id'>
+    <data:post.body/>
+  </div>
+</b:includable>
+            <b:includable id='postBodySnippet' var='post'>
+  <b:include data='post' name='postBody'/>
+</b:includable>
+            <b:includable id='postCommentsAndAd' var='post'>
+  <article class='post-outer-container'>
+    <!-- Post title and body -->
+    <div class='post-outer'>
+      <b:include data='post' name='post'/>
+    </div>
+
+    <!-- Comments -->
+    <b:include cond='data:view.isSingleItem' data='post' name='commentPicker'/>
+
+    <!-- Show ad inside post container, after comments, if single item. -->
+    <b:include cond='data:view.isSingleItem and data:post.includeAd' data='post' name='inlineAd'/>
+  </article>
+
+  <!-- Show ad outside post container (between posts) for feed pages. -->
+  <b:include cond='data:view.isMultipleItems and data:post.includeAd' data='post' name='inlineAd'/>
+</b:includable>
+            <b:includable id='postCommentsLink'>
+  <b:if cond='data:view.isMultipleItems'>
+    <span class='byline post-comment-link container'>
+      <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+    </span>
+  </b:if>
+</b:includable>
+            <b:includable id='postFooter' var='post'>
+  <div class='post-footer'>
+    <b:include name='footerBylines'/>
+    <b:include data='post' name='postFooterAuthorProfile'/>
+  </div>
+</b:includable>
+            <b:includable id='postFooterAuthorProfile' var='post'>
+  <b:if cond='data:post.author.aboutMe and data:view.isPost'>
+    <div class='author-profile'>
+      <b:if cond='data:post.author.authorPhoto.url'>
+        <img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+        <div class='author-about'>
+          <b:include data='post' name='aboutPostAuthor'/>
+        </div>
+      <b:else/>
+        <b:include data='post' name='aboutPostAuthor'/>
+      </b:if>
+    </div>
+  </b:if>
+</b:includable>
+            <b:includable id='postHeader' var='post'>
+  <b:include name='headerByline'/>
+</b:includable>
+            <b:includable id='postMeta' var='post'>
+  <b:include data='post' name='postMetadataJSON'/>
+</b:includable>
+            <b:includable id='postPagination'>
+  <div class='blog-pager container' id='blog-pager'>
+    <b:include cond='data:newerPageUrl' name='previousPageLink'/>
+    <b:include cond='data:olderPageUrl' name='nextPageLink'/>
+    <b:include cond='data:view.url != data:blog.homepageUrl' name='homePageLink'/>
+  </div>
+</b:includable>
+            <b:includable id='postTitle' var='post'>
+  <a expr:name='data:post.id'/>
+  <b:if cond='data:post.title != &quot;&quot;'>
+    <h3 class='post-title entry-title'>
+      <b:if cond='data:post.link or (data:post.url and data:view.url != data:post.url)'>
+        <a expr:href='data:post.link ?: data:post.url'><data:post.title/></a>
+      <b:else/>
+        <data:post.title/>
+      </b:if>
+    </h3>
+  </b:if>
+</b:includable>
+            <b:includable id='previousPageLink'>
+  <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:messages.newerPosts'>
+    <data:messages.newerPosts/>
+  </a>
+</b:includable>
+            <b:includable id='threadedCommentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+            <b:includable id='threadedCommentJs' var='post'>
+  <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+  <b:template-script inline='true' name='threaded_comments'/>
+  <script type='text/javascript'>
+    blogger.widgets.blog.initThreadedComments(
+        <data:post.commentJso/>,
+        <data:post.commentMsgs/>,
+        <data:post.commentConfig/>);
+  </script>
+</b:includable>
+            <b:includable id='threadedComments' var='post'>
+  <section class='comments threaded' expr:data-embed='data:post.embedCommentForm' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+
+    <b:include name='commentsTitle'/>
+
+    <div class='comments-content'>
+      <b:if cond='data:post.embedCommentForm'>
+        <b:include data='post' name='threadedCommentJs'/>
+      </b:if>
+      <div id='comment-holder'>
+         <data:post.commentHtml/>
+      </div>
+    </div>
+
+    <p class='comment-footer'>
+      <b:if cond='data:post.allowNewComments'>
+        <b:include data='post' name='threadedCommentForm'/>
+      <b:else/>
+        <data:post.noNewCommentsText/>
+      </b:if>
+      <b:if cond='data:post.showManageComments'>
+        <b:include data='post' name='manageComments'/>
+      </b:if>
+    </p>
+
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+            <b:includable id='tooltipCss'>
+  <!-- LINT.IfChange -->
+  <style>
+    .post-body a.b-tooltip-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip {
+      display: block !important;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-20%, 1px);
+      visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip iframe {
+      width: 200px;
+      height: 198px;
+      max-width: none;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (hover: hover) {
+      .post-body a.b-tooltip-container:hover .b-tooltip {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+  </style>
+  <!-- LINT.ThenChange(//depot/google3/java/com/google/blogger/b2/layouts/widgets/v2-style.css) -->
+</b:includable>
+          </b:widget>
+        </b:section>
+      </main>
+
+      <!-- Sidebar with Label Navigation -->
+      <aside>
+        <b:section id='sidebar' showaddelement='yes'>
+          <b:widget id='Label1' locked='false' title='ক্যাটাগরি সমূহ' type='Label' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='sorting'>ALPHA</b:widget-setting>
+              <b:widget-setting name='display'>LIST</b:widget-setting>
+              <b:widget-setting name='selectedLabelsList'/>
+              <b:widget-setting name='showType'>ALL</b:widget-setting>
+              <b:widget-setting name='showFreqNumbers'>true</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <div class='sidebar-widget'>
+                <h3 class='widget-title'><i class='fas fa-tags'/> <data:title/></h3>
+                <ul class='footer-links'>
+                  <b:loop values='data:labels' var='label'>
+                    <li style='display: flex; justify-content: space-between; align-items: center;'>
+                      <a expr:href='data:label.url'>
+                        <b:if cond='data:label.name == &quot;হাসপাতাল&quot;'>
+                          <i class='fas fa-hospital'/>
+                        <b:elseif cond='data:label.name == &quot;স্কুল&quot;'/>
+                          <i class='fas fa-school'/>
+                        <b:elseif cond='data:label.name == &quot;ব্যাংক&quot;'/>
+                          <i class='fas fa-university'/>
+                        <b:elseif cond='data:label.name == &quot;রেস্টুরেন্ট&quot;'/>
+                          <i class='fas fa-utensils'/>
+                        <b:elseif cond='data:label.name == &quot;দোকান&quot;'/>
+                          <i class='fas fa-store'/>
+                        <b:elseif cond='data:label.name == &quot;পুলিশ&quot;'/>
+                          <i class='fas fa-shield-alt'/>
+                        <b:else/>
+                          <i class='fas fa-tag'/>
+                        </b:if>
+                        <data:label.name/>
+                      </a>
+                      <span style='background: var(--primary); color: white; padding: 2px 8px; border-radius: 20px; font-size: 12px;'>
+                        <data:label.count/>
+                      </span>
+                    </li>
+                  </b:loop>
+                </ul>
+              </div>
+            </b:includable>
+            <b:includable id='cloud'>
+  <b:loop values='data:labels' var='label'>
+    <span class='label-size'>
+      <b:class expr:name='&quot;label-size-&quot; + data:label.cssSize'/>
+      <a class='label-name' expr:href='data:label.url'>
+        <data:label.name/>
+        <b:if cond='data:this.showFreqNumbers'>
+          <span class='label-count'><data:label.count/></span>
+        </b:if>
+      </a>
+    </span>
+  </b:loop>
+</b:includable>
+            <b:includable id='content'>
+  <div class='widget-content'>
+    <b:class expr:name='data:this.display + &quot;-label-widget-content&quot;'/>
+    <b:include cond='data:this.display == &quot;list&quot;' name='list'/>
+    <b:include cond='data:this.display == &quot;cloud&quot;' name='cloud'/>
+  </div>
+</b:includable>
+            <b:includable id='list'>
+  <ul>
+    <b:loop values='data:labels' var='label'>
+      <li>
+        <a class='label-name' expr:href='data:label.url'>
+          <data:label.name/>
+          <b:if cond='data:this.showFreqNumbers'>
+            <span class='label-count'><data:label.count/></span>
+          </b:if>
+        </a>
+      </li>
+    </b:loop>
+  </ul>
+</b:includable>
+          </b:widget>
+          <b:widget id='PopularPosts1' locked='false' title='সর্বাধিক পঠিত' type='PopularPosts' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='numItemsToShow'>5</b:widget-setting>
+              <b:widget-setting name='showThumbnails'>true</b:widget-setting>
+              <b:widget-setting name='showSnippets'>true</b:widget-setting>
+              <b:widget-setting name='timeRange'>LAST_YEAR</b:widget-setting>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <div class='sidebar-widget'>
+                <h3 class='widget-title'><i class='fas fa-fire'/> <data:title/></h3>
+                <b:loop values='data:posts' var='post'>
+                  <div style='display: flex; gap: 10px; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #e2e8f0;'>
+                    <img expr:src='data:post.thumbnail' style='width: 60px; height: 60px; border-radius: 8px; object-fit: cover;'/>
+                    <div>
+                      <a expr:href='data:post.url' style='font-weight: 600; color: var(--dark);'><data:post.title/></a>
+                      <div style='font-size: 12px; color: var(--gray); margin-top: 5px;'>
+                        <i class='fas fa-comment'/> <data:post.commentCount/>ট&#2495; মত&#2494;মত
+                      </div>
+                    </div>
+                  </div>
+                </b:loop>
+              </div>
+            </b:includable>
+          </b:widget>
+          <b:widget id='HTML1' locked='false' title='সাম্প্রতিক যোগকৃত' type='HTML' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='content'/>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <div class='sidebar-widget'>
+                <h3 class='widget-title'><i class='fas fa-clock'/> <data:title/></h3>
+                <ul class='footer-links'>
+                  <b:loop from='1' to='5' values='data:posts' var='post'>
+                    <li><a expr:href='data:post.url'><i class='fas fa-angle-right'/> <data:post.title/></a></li>
+                  </b:loop>
+                </ul>
+              </div>
+            </b:includable>
+          </b:widget>
+          <b:widget id='HTML2' locked='false' title='জরুরি নম্বর' type='HTML' version='2' visible='true'>
+            <b:widget-settings>
+              <b:widget-setting name='content'/>
+            </b:widget-settings>
+            <b:includable id='main'>
+              <div class='sidebar-widget'>
+                <h3 class='widget-title'><i class='fas fa-phone-alt'/> <data:title/></h3>
+                <ul class='footer-links'>
+                  <li><i class='fas fa-ambulance' style='color: var(--danger);'/> অ&#2509;য&#2494;ম&#2509;ব&#2497;ল&#2503;ন&#2509;স: ০১৭১২-৩৪৫৬৭৮</li>
+                  <li><i class='fas fa-fire-extinguisher' style='color: var(--danger);'/> ফ&#2494;য&#2492;&#2494;র স&#2494;র&#2509;ভ&#2495;স: ০১৭১২-৩৪৫৬৭৯</li>
+                  <li><i class='fas fa-shield-alt' style='color: var(--primary);'/> প&#2497;ল&#2495;শ: ০১৭১২-৩৪৫৬৮০</li>
+                </ul>
+              </div>
+            </b:includable>
+          </b:widget>
+        </b:section>
+      </aside>
+    </div>
+
+    <!-- Stats Section (Homepage only) -->
+    <b:if cond='data:blog.url == data:blog.homepageUrl'>
+      <div class='stats-section' style='margin: 50px 0; border-radius: 20px;'>
+        <div class='container'>
+          <div class='grid-4'>
+            <div class='stat-item'><span class='stat-number'>১,২৫০+</span><span class='stat-label'>ন&#2495;বন&#2509;ধ&#2495;ত প&#2509;রত&#2495;ষ&#2509;ঠ&#2494;ন</span></div>
+            <div class='stat-item'><span class='stat-number'>৮৫+</span><span class='stat-label'>ক&#2509;য&#2494;ট&#2494;গর&#2495;</span></div>
+            <div class='stat-item'><span class='stat-number'>৫০০+</span><span class='stat-label'>দ&#2504;ন&#2495;ক দর&#2509;শক</span></div>
+            <div class='stat-item'><span class='stat-number'>১০০%</span><span class='stat-label'>স&#2509;থ&#2494;ন&#2496;য&#2492; তথ&#2509;য</span></div>
+          </div>
+        </div>
+      </div>
+    </b:if>
+
+    <!-- Newsletter -->
+    <div class='newsletter-box'>
+      <div>
+        <h2 style='font-size: 1.8rem;'>আপড&#2503;ট প&#2503;ত&#2503; স&#2494;বস&#2509;ক&#2509;র&#2494;ইব কর&#2497;ন</h2>
+        <p>নত&#2497;ন প&#2509;রত&#2495;ষ&#2509;ঠ&#2494;ন ও স&#2503;ব&#2494;র খবর ইম&#2503;ইল&#2503; প&#2494;ন</p>
+      </div>
+      <form class='newsletter-form' onsubmit='event.preventDefault(); alert(&quot;ধন্যবাদ! সাবস্ক্রিপশন সম্পন্ন হয়েছে।&quot;);'>
+        <input placeholder='আপনার ইমেইল' required='required' type='email'/>
+        <button type='submit'>স&#2494;বস&#2509;ক&#2509;র&#2494;ইব</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class='container footer-grid'>
+      <div>
+        <h3 class='footer-title'><data:blog.title/></h3>
+        <p>জ&#2503;ল&#2494;র ন&#2495;র&#2509;ভরয&#2507;গ&#2509;য তথ&#2509;য ভ&#2494;ন&#2509;ড&#2494;র&#2404; সকল তথ&#2509;য ও মত&#2494;মত জনস&#2494;ধ&#2494;রণ&#2503;র জন&#2509;য উন&#2509;ম&#2497;ক&#2509;ত&#2404;</p>
+      </div>
+      <div>
+        <h4 class='footer-title'>দ&#2509;র&#2497;ত ল&#2495;&#2434;ক</h4>
+        <ul class='footer-links'>
+          <li><a href='/'><i class='fas fa-angle-right'/> হ&#2507;ম</a></li>
+          <li><a href='/p/about.html'><i class='fas fa-angle-right'/> আম&#2494;দ&#2503;র সম&#2509;পর&#2509;ক&#2503;</a></li>
+          <li><a href='/p/contact.html'><i class='fas fa-angle-right'/> য&#2507;গ&#2494;য&#2507;গ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class='footer-title'>ক&#2509;য&#2494;ট&#2494;গর&#2495;</h4>
+        <ul class='footer-links'>
+          <li><a href='/search/label/হাসপাতাল'><i class='fas fa-angle-right'/> হ&#2494;সপ&#2494;ত&#2494;ল</a></li>
+          <li><a href='/search/label/স্কুল'><i class='fas fa-angle-right'/> শ&#2495;ক&#2509;ষ&#2494;প&#2509;রত&#2495;ষ&#2509;ঠ&#2494;ন</a></li>
+          <li><a href='/search/label/ব্যাংক'><i class='fas fa-angle-right'/> ব&#2509;য&#2494;&#2434;ক</a></li>
+          <li><a href='/search/label/রেস্টুরেন্ট'><i class='fas fa-angle-right'/> র&#2503;স&#2509;ট&#2497;র&#2503;ন&#2509;ট</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class='footer-title'>আইন&#2495; তথ&#2509;য</h4>
+        <ul class='footer-links'>
+          <li><a href='/p/privacy.html'><i class='fas fa-angle-right'/> গ&#2507;পন&#2496;য&#2492;ত&#2494;</a></li>
+          <li><a href='/p/terms.html'><i class='fas fa-angle-right'/> শর&#2509;ত&#2494;বল&#2496;</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class='container' style='text-align: center; padding-top: 30px; border-top: 1px solid #1e293b;'>
+      &amp;copy; <data:blog.currentYear/> <data:blog.title/> - সর&#2509;বস&#2509;বত&#2509;ব স&#2434;রক&#2509;ষ&#2495;ত
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Search function
+    function searchListings() {
+      var query = document.getElementById(&#39;search-query&#39;)?.value;
+      var location = document.getElementById(&#39;location-filter&#39;)?.value;
+      if (query &amp;&amp; query.trim() !== &#39;&#39;) {
+        var searchUrl = &#39;/search?q=&#39; + encodeURIComponent(query);
+        if (location) {
+          searchUrl += &#39; &#39; + encodeURIComponent(location);
+        }
+        window.location.href = searchUrl;
+      } else {
+        alert(&#39;অন&#2497;গ&#2509;রহ কর&#2503; ক&#2496; খ&#2497;&#2433;জছ&#2503;ন ত&#2494; ল&#2495;খ&#2497;ন&#39;);
+      }
+    }
+    
+    // Enter key for search
+    if (document.getElementById(&#39;search-query&#39;)) {
+      document.getElementById(&#39;search-query&#39;).addEventListener(&#39;keypress&#39;, function(e) {
+        if (e.key === &#39;Enter&#39;) {
+          searchListings();
+        }
+      });
+    }
+    
+    // Scroll effect for header
+    window.addEventListener(&#39;scroll&#39;, function() {
+      var header = document.getElementById(&#39;header-wrapper&#39;);
+      if (window.scrollY &gt; 50) {
+        header.style.boxShadow = &#39;0 2px 20px rgba(0,0,0,0.1)&#39;;
+      } else {
+        header.style.boxShadow = &#39;0 2px 10px rgba(0,0,0,0.05)&#39;;
+      }
+    });
+  </script>
+</body>
+</html>

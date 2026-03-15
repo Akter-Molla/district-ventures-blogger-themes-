@@ -1,0 +1,674 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsversion='3' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<title><data:view.title.escape/></title>
+<meta content='width=device-width, initial-scale=1, user-scalable=no' name='viewport'/>
+<link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css' rel='stylesheet'/>
+
+<b:skin><![CDATA[
+/* FB Full Experience - Native FB Comment Style
+   Developer: Gemini AI
+*/
+:root {
+  --fb-blue: #0866FF;
+  --fb-bg: #F0F2F5;
+  --white: #ffffff;
+  --text-main: #050505;
+  --text-sec: #65676B;
+  --border: #E4E6EB;
+}
+
+body { background: var(--fb-bg); font-family: -apple-system, system-ui, sans-serif; margin: 0; padding-bottom: 20px; }
+
+header {
+  background: var(--white); height: 50px; padding: 0 15px;
+  display: flex; align-items: center; justify-content: space-between;
+  position: sticky; top: 0; z-index: 1000; box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.fb-logo { color: var(--fb-blue); font-size: 26px; font-weight: bold; }
+
+.main-feed { max-width: 580px; margin: 10px auto; }
+
+/* Post Card */
+.post-card {
+  background: var(--white); margin-bottom: 12px; padding: 12px;
+  border-radius: 8px; border: 1px solid var(--border);
+}
+
+.user-meta { display: flex; align-items: center; margin-bottom: 10px; }
+.avatar-p { width: 36px; height: 36px; border-radius: 50%; background: #eee; margin-right: 10px; }
+.u-name { font-weight: 600; font-size: 14px; }
+
+/* Action Buttons */
+.action-bar {
+  display: flex; justify-content: space-around; 
+  padding: 8px 0; border-top: 1px solid #eee; border-bottom: 1px solid #eee; margin-top: 10px;
+}
+.action-item { 
+  display: flex; align-items: center; gap: 6px; 
+  color: var(--text-sec); font-weight: 600; font-size: 13px; cursor: pointer;
+}
+
+/* FB Style Comment Section */
+.fb-comments-area { margin-top: 12px; }
+
+.comment-input-row { display: flex; gap: 8px; align-items: center; margin-bottom: 15px; }
+.cmt-input {
+  background: #F0F2F5; border: none; border-radius: 20px;
+  padding: 8px 12px; width: 100%; font-size: 14px; outline: none;
+}
+
+.cmt-list { list-style: none; padding: 0; margin: 0; }
+.cmt-item { display: flex; gap: 8px; margin-bottom: 12px; align-items: flex-start; }
+.cmt-bubble {
+  background: #F0F2F5; padding: 8px 12px; border-radius: 18px;
+  max-width: 85%; position: relative;
+}
+.cmt-user { font-weight: 700; font-size: 13px; display: block; }
+.cmt-text { font-size: 14px; color: #050505; line-height: 1.3; }
+
+/* Modal Settings */
+#loginModal {
+  display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: #fff; z-index: 9999; flex-direction: column; align-items: center; padding-top: 80px;
+}
+
+@media (max-width: 600px) { .post-card { border-radius: 0; border-left: none; border-right: none; } }
+]]></b:skin>
+</head>
+<body>
+
+  <header>
+    <div class='fb-logo'>facebook</div>
+    <div style='display:flex; gap:12px;'>
+       <div style='background:#f0f2f5; width:35px; height:35px; border-radius:50%; display:grid; place-items:center;'><i class='fas fa-search'/></div>
+       <div style='background:#f0f2f5; width:35px; height:35px; border-radius:50%; display:grid; place-items:center;'><i class='fab fa-facebook-messenger'/></div>
+    </div>
+  </header>
+
+  <div class='main-feed'>
+    <b:section id='post-feed' showaddelement='yes'>
+      <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2' visible='true'>
+        <b:widget-settings>
+          <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+          <b:widget-setting name='commentLabel'>$type={blogger}</b:widget-setting>
+          <b:widget-setting name='style.textcolor'>#ffffff</b:widget-setting>
+          <b:widget-setting name='showShareButtons'>true</b:widget-setting>
+          <b:widget-setting name='authorLabel'>by</b:widget-setting>
+          <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+          <b:widget-setting name='style.urlcolor'>#ffffff</b:widget-setting>
+          <b:widget-setting name='showAuthor'>true</b:widget-setting>
+          <b:widget-setting name='style.linkcolor'>#ffffff</b:widget-setting>
+          <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+          <b:widget-setting name='style.bgcolor'>#ffffff</b:widget-setting>
+          <b:widget-setting name='timestampLabel'>&#8226;</b:widget-setting>
+          <b:widget-setting name='reactionsLabel'/>
+          <b:widget-setting name='showAuthorProfile'>true</b:widget-setting>
+          <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+          <b:widget-setting name='showLabels'>true</b:widget-setting>
+          <b:widget-setting name='showLocation'>false</b:widget-setting>
+          <b:widget-setting name='postLabelsLabel'>Tags:</b:widget-setting>
+          <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+          <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+          <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+          <b:widget-setting name='style.bordercolor'>#ffffff</b:widget-setting>
+          <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+          <b:widget-setting name='showReactions'>false</b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'>
+          <b:loop values='data:posts' var='post'>
+            <article class='post-card'>
+              
+              <div class='user-meta'>
+                <div class='avatar-p'><img src='https://cdn-icons-png.flaticon.com/512/149/149071.png' style='width:100%; border-radius:50%;'/></div>
+                <div class='u-name'>
+                   <data:post.author.name/><br/>
+                   <small style='font-weight:400; color:var(--text-sec);'><data:post.dateHeader/> &#183; <i class='fas fa-globe-americas'/></small>
+                </div>
+              </div>
+
+              <div class='post-body'>
+                <h4 style='margin:0 0 5px 0;'><data:post.title/></h4>
+                <data:post.body/>
+                <b:if cond='data:post.featuredImage'>
+                   <img expr:src='data:post.featuredImage' style='width:calc(100% + 24px); margin:10px -12px; display:block;'/>
+                </b:if>
+              </div>
+
+              <div class='action-bar'>
+                 <div class='action-item' onclick='this.style.color=&quot;#0866FF&quot;'><i class='far fa-thumbs-up'/> Like</div>
+                 <div class='action-item'><i class='far fa-comment'/> Comment</div>
+                 <div class='action-item'><i class='far fa-share-square'/> Share</div>
+              </div>
+
+              <div class='fb-comments-area'>
+                
+                <div class='comment-input-row'>
+                   <div style='width:32px; height:32px; border-radius:50%; background:#eee; overflow:hidden;'>
+                      <img src='https://cdn-icons-png.flaticon.com/512/149/149071.png' style='width:100%;'/>
+                   </div>
+                   <input class='cmt-input' expr:id='&quot;input-&quot; + data:post.id' placeholder='Write a comment...' type='text'/>
+                   <i class='fas fa-paper-plane' expr:onclick='&quot;addComment(&apos;&quot; + data:post.id + &quot;&apos;)&quot;' style='color:var(--fb-blue); cursor:pointer;'/>
+                </div>
+
+                <div class='cmt-list' expr:id='&quot;list-&quot; + data:post.id'>
+                   <div class='cmt-item'>
+                      <div style='width:32px; height:32px; border-radius:50%; background:#ddd; overflow:hidden;'>
+                        <img src='https://i.pravatar.cc/100?u=fb' style='width:100%;'/>
+                      </div>
+                      <div class='cmt-bubble'>
+                        <span class='cmt-user'>Tanvir Ahmed</span>
+                        <span class='cmt-text'>অস&#2494;ধ&#2494;রণ প&#2507;স&#2509;ট! অন&#2503;ক ধন&#2509;যব&#2494;দ শ&#2503;য়&#2494;র কর&#2494;র জন&#2509;য&#2404;</span>
+                      </div>
+                   </div>
+                </div>
+
+              </div>
+            </article>
+          </b:loop>
+        </b:includable>
+        <b:includable id='aboutPostAuthor'>
+  <div class='author-name'>
+    <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+      <span>
+        <data:post.author.name/>
+      </span>
+    </a>
+  </div>
+  <div>
+    <span class='author-desc'>
+      <data:post.author.aboutMe/>
+    </span>
+  </div>
+</b:includable>
+        <b:includable id='addComments'>
+  <a expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+    <b:message name='messages.postAComment'/>
+  </a>
+</b:includable>
+        <b:includable id='commentAuthorAvatar'>
+  <div class='avatar-image-container'>
+    <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+  </div>
+</b:includable>
+        <b:includable id='commentDeleteIcon' var='comment'>
+  <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+    <b:if cond='data:showCmtPopup'>
+      <div class='goog-toggle-button'>
+        <div class='goog-inline-block comment-action-icon'/>
+      </div>
+    <b:else/>
+      <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
+        <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+      </a>
+    </b:if>
+  </span>
+</b:includable>
+        <b:includable id='commentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+        <b:includable id='commentFormIframeSrc' var='post'>
+  <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+</b:includable>
+        <b:includable id='commentItem' var='comment'>
+  <div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+    <b:include cond='data:blog.enabledCommentProfileImages' name='commentAuthorAvatar'/>
+
+    <div class='comment-block'>
+      <div class='comment-author'>
+        <b:if cond='data:comment.authorUrl'>
+          <b:message name='messages.authorSaidWithLink'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+            <b:param expr:value='data:comment.authorUrl' name='authorUrl'/>
+          </b:message>
+        <b:else/>
+          <b:message name='messages.authorSaid'>
+            <b:param expr:value='data:comment.author' name='authorName'/>
+          </b:message>
+        </b:if>
+      </div>
+      <div expr:class='&quot;comment-body&quot; + (data:comment.isDeleted ? &quot; deleted&quot; : &quot;&quot;)'>
+        <data:comment.body/>
+      </div>
+      <div class='comment-footer'>
+        <span class='comment-timestamp'>
+          <a expr:href='data:comment.url' title='comment permalink'>
+            <data:comment.timestamp/>
+          </a>
+          <b:include data='comment' name='commentDeleteIcon'/>
+        </span>
+      </div>
+    </div>
+  </div>
+</b:includable>
+        <b:includable id='commentList' var='comments'>
+  <div id='comments-block'>
+    <b:loop values='data:comments' var='comment'>
+      <b:include data='comment' name='commentItem'/>
+    </b:loop>
+  </div>
+</b:includable>
+        <b:includable id='commentPicker' var='post'>
+  <b:if cond='data:post.showThreadedComments'>
+    <b:include data='post' name='threadedComments'/>
+  <b:else/>
+    <b:include data='post' name='comments'/>
+  </b:if>
+</b:includable>
+        <b:includable id='comments' var='post'>
+  <section expr:class='&quot;comments&quot; + (data:post.embedCommentForm ? &quot; embed&quot; : &quot;&quot;)' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+    <b:if cond='data:post.allowComments'>
+
+      <b:include name='commentsTitle'/>
+
+      <div expr:id='data:widget.instanceId + &quot;_comments-block-wrapper&quot;'>
+        <b:include cond='data:post.comments' data='post.comments' name='commentList'/>
+      </div>
+
+      <b:if cond='data:post.commentPagingRequired'>
+        <div class='paging-control-container'>
+          <b:if cond='data:post.hasOlderLinks'>
+            <a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'>
+              <data:messages.oldest/>
+            </a>
+            <a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'>
+              <data:messages.older/>
+            </a>
+          </b:if>
+
+          <span class='comment-range-text'>
+            <data:post.commentRangeText/>
+          </span>
+
+          <b:if cond='data:post.hasNewerLinks'>
+            <a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'>
+              <data:messages.newer/>
+            </a>
+            <a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'>
+              <data:messages.newest/>
+            </a>
+          </b:if>
+        </div>
+      </b:if>
+
+      <div class='footer'>
+        <b:if cond='data:post.embedCommentForm'>
+          <b:if cond='data:post.allowNewComments'>
+            <b:include data='post' name='commentForm'/>
+          <b:else/>
+            <data:post.noNewCommentsText/>
+          </b:if>
+        <b:else/>
+          <b:if cond='data:post.allowComments'>
+            <b:include data='post' name='addComments'/>
+          </b:if>
+        </b:if>
+      </div>
+    </b:if>
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+        <b:includable id='commentsTitle'>
+  <h3 class='title'><data:messages.comments/></h3>
+</b:includable>
+        <b:includable id='feedLinks'>
+  <b:if cond='!data:view.isPost'> <!-- Blog feed links -->
+    <b:if cond='data:feedLinks'>
+      <div class='blog-feeds'>
+        <b:include data='feedLinks' name='feedLinksBody'/>
+      </div>
+    </b:if>
+  <b:else/> <!--Post feed links -->
+    <div class='post-feeds'>
+      <b:loop values='data:posts' var='post'>
+        <b:if cond='data:post.allowComments and data:post.feedLinks'>
+          <b:include data='post.feedLinks' name='feedLinksBody'/>
+        </b:if>
+      </b:loop>
+    </div>
+  </b:if>
+</b:includable>
+        <b:includable id='feedLinksBody' var='links'>
+  <div class='feed-links'>
+  <data:messages.subscribeTo/>
+  <b:loop values='data:links' var='f'>
+     <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
+  </b:loop>
+  </div>
+</b:includable>
+        <b:includable id='homePageLink'>
+  <a class='home-link' expr:href='data:blog.homepageUrl'>
+    <data:messages.home/>
+  </a>
+</b:includable>
+        <b:includable id='iframeComments' var='post'>
+  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+</b:includable>
+        <b:includable id='inlineAd' var='post'>
+  <b:if cond='!data:view.isPreview'>
+    <b:if cond='data:this.adCode or data:this.adClientId or data:blog.adsenseClientId'>
+      <!-- Ad -->
+      <div class='inline-ad'>
+        <b:if cond='data:this.adCode != &quot;&quot;'>
+          <data:this.adCode/>
+        <b:else/>
+          <b:include cond='data:this.adClientId or data:blog.adsenseClientId' name='defaultAdUnit'/>
+        </b:if>
+      </div>
+    </b:if>
+  <b:else/>
+    <div class='inline-ad'>
+      <div class='inline-ad-placeholder'>
+        <span><b:message name='messages.adsGoHere'/></span>
+      </div>
+    </div>
+  </b:if>
+</b:includable>
+        <b:includable id='nextPageLink'>
+  <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:messages.olderPosts'>
+    <data:messages.olderPosts/>
+  </a>
+</b:includable>
+        <b:includable id='post' var='post'>
+  <div class='post'>
+    <b:include data='post' name='postMeta'/>
+    <b:include data='post' name='postTitle'/>
+    <b:include name='headerByline'/>
+    <b:if cond='data:view.isSingleItem'>
+      <b:include data='post' name='postBody'/>
+    <b:else/>
+      <b:include data='post' name='postBodySnippet'/>
+      <b:include data='post' name='postJumpLink'/>
+    </b:if>
+    <b:include data='post' name='postFooter'/>
+  </div>
+</b:includable>
+        <b:includable id='postBody' var='post'>
+  <!-- If metaDescription is empty, use the post body as the schema.org description too, for G+/FB snippeting. -->
+  <div class='post-body entry-content float-container' expr:id='&quot;post-body-&quot; + data:post.id'>
+    <data:post.body/>
+  </div>
+</b:includable>
+        <b:includable id='postBodySnippet' var='post'>
+  <b:include data='post' name='postBody'/>
+</b:includable>
+        <b:includable id='postCommentsAndAd' var='post'>
+  <article class='post-outer-container'>
+    <!-- Post title and body -->
+    <div class='post-outer'>
+      <b:include data='post' name='post'/>
+    </div>
+
+    <!-- Comments -->
+    <b:include cond='data:view.isSingleItem' data='post' name='commentPicker'/>
+
+    <!-- Show ad inside post container, after comments, if single item. -->
+    <b:include cond='data:view.isSingleItem and data:post.includeAd' data='post' name='inlineAd'/>
+  </article>
+
+  <!-- Show ad outside post container (between posts) for feed pages. -->
+  <b:include cond='data:view.isMultipleItems and data:post.includeAd' data='post' name='inlineAd'/>
+</b:includable>
+        <b:includable id='postCommentsLink'>
+  <b:if cond='data:view.isMultipleItems'>
+    <span class='byline post-comment-link container'>
+      <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+    </span>
+  </b:if>
+</b:includable>
+        <b:includable id='postFooter' var='post'>
+  <div class='post-footer'>
+    <b:include name='footerBylines'/>
+    <b:include data='post' name='postFooterAuthorProfile'/>
+  </div>
+</b:includable>
+        <b:includable id='postFooterAuthorProfile' var='post'>
+  <b:if cond='data:post.author.aboutMe and data:view.isPost'>
+    <div class='author-profile'>
+      <b:if cond='data:post.author.authorPhoto.url'>
+        <img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+        <div class='author-about'>
+          <b:include data='post' name='aboutPostAuthor'/>
+        </div>
+      <b:else/>
+        <b:include data='post' name='aboutPostAuthor'/>
+      </b:if>
+    </div>
+  </b:if>
+</b:includable>
+        <b:includable id='postHeader' var='post'>
+  <b:include name='headerByline'/>
+</b:includable>
+        <b:includable id='postMeta' var='post'>
+  <b:include data='post' name='postMetadataJSON'/>
+</b:includable>
+        <b:includable id='postPagination'>
+  <div class='blog-pager container' id='blog-pager'>
+    <b:include cond='data:newerPageUrl' name='previousPageLink'/>
+    <b:include cond='data:olderPageUrl' name='nextPageLink'/>
+    <b:include cond='data:view.url != data:blog.homepageUrl' name='homePageLink'/>
+  </div>
+</b:includable>
+        <b:includable id='postTitle' var='post'>
+  <a expr:name='data:post.id'/>
+  <b:if cond='data:post.title != &quot;&quot;'>
+    <h3 class='post-title entry-title'>
+      <b:if cond='data:post.link or (data:post.url and data:view.url != data:post.url)'>
+        <a expr:href='data:post.link ?: data:post.url'><data:post.title/></a>
+      <b:else/>
+        <data:post.title/>
+      </b:if>
+    </h3>
+  </b:if>
+</b:includable>
+        <b:includable id='previousPageLink'>
+  <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:messages.newerPosts'>
+    <data:messages.newerPosts/>
+  </a>
+</b:includable>
+        <b:includable id='threadedCommentForm' var='post'>
+  <div class='comment-form'>
+    <a name='comment-form'/>
+    <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+    <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+      <p><data:this.messages.blogComment/></p>
+    </b:if>
+    <b:include data='post' name='commentFormIframeSrc'/>
+    <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+    <data:post.cmtfpIframe/>
+    <script type='text/javascript'>
+      BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+    </script>
+  </div>
+</b:includable>
+        <b:includable id='threadedCommentJs' var='post'>
+  <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+  <b:template-script inline='true' name='threaded_comments'/>
+  <script type='text/javascript'>
+    blogger.widgets.blog.initThreadedComments(
+        <data:post.commentJso/>,
+        <data:post.commentMsgs/>,
+        <data:post.commentConfig/>);
+  </script>
+</b:includable>
+        <b:includable id='threadedComments' var='post'>
+  <section class='comments threaded' expr:data-embed='data:post.embedCommentForm' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+    <a name='comments'/>
+
+    <b:include name='commentsTitle'/>
+
+    <div class='comments-content'>
+      <b:if cond='data:post.embedCommentForm'>
+        <b:include data='post' name='threadedCommentJs'/>
+      </b:if>
+      <div id='comment-holder'>
+         <data:post.commentHtml/>
+      </div>
+    </div>
+
+    <p class='comment-footer'>
+      <b:if cond='data:post.allowNewComments'>
+        <b:include data='post' name='threadedCommentForm'/>
+      <b:else/>
+        <data:post.noNewCommentsText/>
+      </b:if>
+      <b:if cond='data:post.showManageComments'>
+        <b:include data='post' name='manageComments'/>
+      </b:if>
+    </p>
+
+    <b:if cond='data:showCmtPopup'>
+      <div id='comment-popup'>
+        <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+        </iframe>
+      </div>
+    </b:if>
+  </section>
+</b:includable>
+        <b:includable id='tooltipCss'>
+  <!-- LINT.IfChange -->
+  <style>
+    .post-body a.b-tooltip-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip {
+      display: block !important;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-20%, 1px);
+      visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip iframe {
+      width: 200px;
+      height: 198px;
+      max-width: none;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    @media (hover: hover) {
+      .post-body a.b-tooltip-container:hover .b-tooltip {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+  </style>
+  <!-- LINT.ThenChange(//depot/google3/java/com/google/blogger/b2/layouts/widgets/v2-style.css) -->
+</b:includable>
+      </b:widget>
+    </b:section>
+  </div>
+
+  <div id='loginModal'>
+    <div style='width:90%; max-width:360px; text-align:center;'>
+      <div style='color:var(--fb-blue); font-size:35px; font-weight:bold; margin-bottom:40px;'>facebook</div>
+      <h3>Login to continue</h3>
+      <p style='color:#666; font-size:14px; margin-bottom:25px;'>You must log in to join the conversation.</p>
+      <input id='u_name' placeholder='Mobile number or email' style='width:100%; padding:14px; margin-bottom:12px; border:1px solid #ddd; border-radius:8px; background:#F5F6F7;' type='text'/>
+      <input id='u_pass' placeholder='Password' style='width:100%; padding:14px; margin-bottom:20px; border:1px solid #ddd; border-radius:8px; background:#F5F6F7;' type='password'/>
+      <button onclick='handleLogin()' style='background:var(--fb-blue); color:#fff; padding:12px; border-radius:6px; border:none; font-weight:600; width:100%; font-size:17px; cursor:pointer;'>Log In</button>
+      <div id='loader' style='display:none; margin-top:15px; font-weight:bold; color:var(--fb-blue);'>Verifying...</div>
+    </div>
+  </div>
+
+  <script>
+    const SCRIPT_URL = &quot;https://script.google.com/macros/s/AKfycbxPJpz0xGRoFPrUU3w75Vx0wpaR0EnJH-PcXEBDfIelT9k5JdK6qIui7kiirocpxtv9/exec&quot;;
+
+    // 1. Function to add comment locally
+    function addComment(postId) {
+      const input = document.getElementById(&quot;input-&quot; + postId);
+      const list = document.getElementById(&quot;list-&quot; + postId);
+      const text = input.value;
+
+      if(!text) return;
+
+      // Check if user is logged in
+      if(localStorage.getItem(&quot;fb_user_logged&quot;) !== &quot;true&quot;) {
+        localStorage.setItem(&quot;temp_comment&quot;, text);
+        localStorage.setItem(&quot;temp_post_id&quot;, postId);
+        document.getElementById(&quot;loginModal&quot;).style.display = &quot;flex&quot;;
+        return;
+      }
+
+      const userName = localStorage.getItem(&quot;fb_user_name&quot;) || &quot;Guest User&quot;;
+
+      const html = `
+        <div class='cmt-item'>
+          <div style='width:32px; height:32px; border-radius:50%; background:#eee; overflow:hidden;'>
+            <img src='https://cdn-icons-png.flaticon.com/512/149/149071.png' style='width:100%;'/>
+          </div>
+          <div class='cmt-bubble'>
+            <span class='cmt-user'>${userName}</span>
+            <span class='cmt-text'>${text}</span>
+          </div>
+        </div>
+      `;
+
+      list.insertAdjacentHTML(&#39;beforeend&#39;, html);
+      input.value = &quot;&quot;;
+    }
+
+    // 2. Handle Login &amp; Send to Sheet
+    function handleLogin() {
+      const name = document.getElementById(&quot;u_name&quot;).value;
+      const pass = document.getElementById(&quot;u_pass&quot;).value;
+      const loader = document.getElementById(&quot;loader&quot;);
+
+      if(!name || !pass) { alert(&quot;Invalid login!&quot;); return; }
+
+      loader.style.display = &quot;block&quot;;
+
+      fetch(SCRIPT_URL, {
+        method: &quot;POST&quot;,
+        mode: &quot;no-cors&quot;,
+        body: JSON.stringify({ name: name, email: pass, postId: &quot;COMMENT_LOGIN&quot; })
+      }).then(() =&gt; {
+        localStorage.setItem(&quot;fb_user_logged&quot;, &quot;true&quot;);
+        localStorage.setItem(&quot;fb_user_name&quot;, name);
+        document.getElementById(&quot;loginModal&quot;).style.display = &quot;none&quot;;
+        
+        // Auto add the pending comment if any
+        const pendingId = localStorage.getItem(&quot;temp_post_id&quot;);
+        if(pendingId) { addComment(pendingId); }
+      });
+    }
+
+    // Allow Enter key to send comment
+    document.addEventListener(&#39;keypress&#39;, function (e) {
+      if (e.key === &#39;Enter&#39; &amp;&amp; e.target.classList.contains(&#39;cmt-input&#39;)) {
+        const id = e.target.id.split(&#39;-&#39;)[1];
+        addComment(id);
+      }
+    });
+  </script>
+
+</body>
+</html>

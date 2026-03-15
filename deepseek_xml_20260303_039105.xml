@@ -1,0 +1,1917 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsversion='3' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/schemas/b/2005' xmlns:data='http://www.google.com/schemas/b/2005/data' xmlns:expr='http://www.google.com/schemas/b/2005/expr'>
+<head>
+    <meta charset='UTF-8'/>
+    <meta content='width=device-width, initial-scale=1, shrink-to-fit=no' name='viewport'/>
+    <meta content='Narsingdi Pro Directory - Your complete guide to businesses, emergency services, and local information in Narsingdi District' name='description'/>
+    <meta content='Narsingdi, directory, police stations, hospitals, business listings, Bangladesh' name='keywords'/>
+    <title><data:view.title.escaped/> | Narsingdi Pro</title>
+    <b:include data='blog' name='all-head-content'/>
+    
+    <!-- Font Awesome Icons -->
+    <link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css' rel='stylesheet'/>
+    
+    <!-- Google Fonts -->
+    <link href='https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap' rel='stylesheet'/>
+    
+    <!-- AOS Animation Library -->
+    <link href='https://unpkg.com/aos@2.3.1/dist/aos.css' rel='stylesheet'/>
+
+    <b:skin><![CDATA[
+    :root {
+        --primary: #2563EB;
+        --primary-dark: #1D4ED8;
+        --primary-light: #3B82F6;
+        --accent: #10B981;
+        --accent-dark: #059669;
+        --dark: #0F172A;
+        --darker: #020617;
+        --bg: #F1F5F9;
+        --white: #FFFFFF;
+        --text-h: #1E293B;
+        --text-p: #475569;
+        --gray-light: #E2E8F0;
+        --gray-soft: #F8FAFC;
+        --success: #10B981;
+        --warning: #F59E0B;
+        --danger: #EF4444;
+        --info: #3B82F6;
+        --radius-sm: 8px;
+        --radius-md: 12px;
+        --radius-lg: 20px;
+        --radius-xl: 32px;
+        --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+        --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        --shadow-md: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        --shadow-lg: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        --shadow-xl: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body { 
+        background: var(--bg); 
+        color: var(--text-p); 
+        font-family: 'Inter', sans-serif; 
+        margin: 0; 
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+
+    .container { 
+        max-width: 1280px; 
+        margin: 0 auto; 
+        padding: 0 24px; 
+    }
+
+    /* Typography */
+    h1, h2, h3, h4, h5, h6 {
+        color: var(--text-h);
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+    /* Premium Header */
+    header { 
+        background: rgba(255,255,255,0.95); 
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(226, 232, 240, 0.6);
+        position: sticky; 
+        top: 0; 
+        z-index: 1000; 
+        padding: 16px 0;
+    }
+
+    .nav-flex { 
+        display: flex; 
+        justify-content: space-between; 
+        align-items: center; 
+    }
+
+    .logo { 
+        font-size: 24px; 
+        font-weight: 800; 
+        color: var(--dark); 
+        text-decoration: none; 
+        display: flex; 
+        align-items: center; 
+        gap: 8px;
+        letter-spacing: -0.5px;
+        transition: var(--transition);
+    }
+
+    .logo:hover {
+        transform: scale(1.02);
+    }
+
+    .logo i { 
+        color: var(--primary); 
+        font-size: 28px;
+    }
+
+    .logo span { 
+        background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+
+    /* Navigation */
+    .nav-menu {
+        display: flex;
+        gap: 32px;
+        align-items: center;
+    }
+
+    .nav-link {
+        text-decoration: none;
+        color: var(--text-h);
+        font-weight: 600;
+        font-size: 15px;
+        position: relative;
+        padding: 8px 0;
+        transition: var(--transition);
+    }
+
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(90deg, var(--primary), var(--accent));
+        transition: var(--transition);
+    }
+
+    .nav-link:hover {
+        color: var(--primary);
+    }
+
+    .nav-link:hover::after {
+        width: 100%;
+    }
+
+    .btn-primary {
+        background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+        color: white;
+        padding: 12px 24px;
+        border-radius: var(--radius-md);
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+        border: none;
+        cursor: pointer;
+        transition: var(--transition);
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        box-shadow: var(--shadow);
+    }
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+        background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+    }
+
+    .btn-outline {
+        background: transparent;
+        color: var(--primary);
+        border: 2px solid var(--primary);
+        padding: 10px 22px;
+        border-radius: var(--radius-md);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+        cursor: pointer;
+        transition: var(--transition);
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .btn-outline:hover {
+        background: var(--primary);
+        color: white;
+        transform: translateY(-2px);
+    }
+
+    /* Hero Section */
+    .hero {
+        background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+        padding: 100px 0 140px;
+        text-align: center;
+        color: white;
+        border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .hero::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><path d="M30 0 L60 30 L30 60 L0 30 Z" fill="rgba(255,255,255,0.02)"/></svg>');
+        opacity: 0.1;
+        animation: slide 20s linear infinite;
+    }
+
+    @keyframes slide {
+        from { transform: translateX(0); }
+        to { transform: translateX(100px); }
+    }
+
+    .hero h1 { 
+        font-size: 52px; 
+        font-weight: 800; 
+        margin: 0 0 16px;
+        letter-spacing: -1px;
+        animation: fadeInUp 0.8s ease;
+    }
+
+    .hero p {
+        font-size: 18px;
+        opacity: 0.9;
+        margin-bottom: 32px;
+        animation: fadeInUp 0.8s ease 0.1s both;
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Advanced Search */
+    .search-wrap {
+        max-width: 800px;
+        margin: -60px auto 0;
+        background: white;
+        padding: 16px;
+        border-radius: var(--radius-lg);
+        display: flex;
+        gap: 12px;
+        box-shadow: var(--shadow-xl);
+        border: 1px solid var(--gray-light);
+        position: relative;
+        z-index: 10;
+    }
+
+    .search-input-group {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        background: var(--gray-soft);
+        border-radius: var(--radius-md);
+        padding: 0 16px;
+        border: 2px solid transparent;
+        transition: var(--transition);
+    }
+
+    .search-input-group:focus-within {
+        border-color: var(--primary);
+        background: white;
+    }
+
+    .search-input-group i {
+        color: var(--text-p);
+        font-size: 18px;
+    }
+
+    .search-wrap input { 
+        flex: 1;
+        border: none; 
+        outline: none; 
+        padding: 16px;
+        font-size: 16px;
+        background: transparent;
+        font-weight: 500;
+    }
+
+    .search-filter {
+        display: flex;
+        gap: 8px;
+    }
+
+    .filter-select {
+        border: 2px solid var(--gray-light);
+        border-radius: var(--radius-md);
+        padding: 0 16px;
+        font-weight: 600;
+        color: var(--text-h);
+        background: white;
+        cursor: pointer;
+        transition: var(--transition);
+    }
+
+    .filter-select:hover {
+        border-color: var(--primary);
+    }
+
+    /* Stats Section */
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+        margin: 60px 0;
+    }
+
+    .stat-card {
+        background: white;
+        padding: 30px;
+        border-radius: var(--radius-lg);
+        text-align: center;
+        box-shadow: var(--shadow);
+        border: 1px solid var(--gray-light);
+        transition: var(--transition);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .stat-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, var(--primary), var(--accent));
+    }
+
+    .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .stat-number {
+        font-size: 42px;
+        font-weight: 800;
+        color: var(--primary);
+        margin-bottom: 8px;
+        line-height: 1;
+    }
+
+    .stat-label {
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: var(--text-p);
+        font-weight: 600;
+    }
+
+    /* Category Grid */
+    .section-title {
+        font-size: 32px;
+        font-weight: 800;
+        color: var(--text-h);
+        margin: 60px 0 30px;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .section-title i {
+        color: var(--primary);
+        font-size: 32px;
+    }
+
+    .section-title::after { 
+        content: ''; 
+        flex: 1; 
+        height: 2px; 
+        background: linear-gradient(90deg, var(--gray-light), transparent);
+    }
+
+    .category-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 20px;
+    }
+
+    .category-card {
+        background: white;
+        padding: 32px 20px;
+        border-radius: var(--radius-lg);
+        text-align: center;
+        text-decoration: none;
+        border: 1px solid var(--gray-light);
+        transition: var(--transition);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .category-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 0;
+        background: linear-gradient(135deg, var(--primary), var(--accent));
+        transition: var(--transition);
+        opacity: 0;
+    }
+
+    .category-card:hover {
+        transform: translateY(-5px) scale(1.02);
+        border-color: var(--primary);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .category-card:hover::before {
+        height: 4px;
+        opacity: 1;
+    }
+
+    .category-icon {
+        font-size: 48px;
+        margin-bottom: 16px;
+        display: block;
+        transition: var(--transition);
+    }
+
+    .category-card:hover .category-icon {
+        transform: scale(1.1);
+    }
+
+    .category-label {
+        font-weight: 700;
+        color: var(--text-h);
+        font-size: 16px;
+    }
+
+    .category-count {
+        font-size: 12px;
+        color: var(--text-p);
+        margin-top: 8px;
+        font-weight: 600;
+    }
+
+    /* Table Styling */
+    .table-container {
+        background: white;
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        margin-bottom: 40px;
+    }
+
+    .table-header {
+        padding: 20px 24px;
+        background: var(--gray-soft);
+        border-bottom: 1px solid var(--gray-light);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .table-header h3 {
+        font-size: 18px;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .table-actions {
+        display: flex;
+        gap: 8px;
+    }
+
+    .table-actions button {
+        background: white;
+        border: 1px solid var(--gray-light);
+        padding: 8px 16px;
+        border-radius: var(--radius-sm);
+        cursor: pointer;
+        font-weight: 600;
+        transition: var(--transition);
+    }
+
+    .table-actions button:hover {
+        background: var(--primary);
+        color: white;
+        border-color: var(--primary);
+    }
+
+    table { 
+        width: 100%; 
+        border-collapse: collapse; 
+        text-align: left; 
+    }
+
+    th { 
+        background: var(--gray-soft); 
+        padding: 16px 24px; 
+        font-size: 13px; 
+        text-transform: uppercase; 
+        color: var(--text-p); 
+        font-weight: 700;
+        letter-spacing: 0.5px;
+    }
+
+    td { 
+        padding: 16px 24px; 
+        border-bottom: 1px solid var(--gray-light); 
+        color: var(--text-h); 
+        font-weight: 500;
+    }
+
+    tr:last-child td {
+        border-bottom: none;
+    }
+
+    tr:hover td {
+        background: var(--gray-soft);
+    }
+
+    .badge {
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .badge-success {
+        background: #D1FAE5;
+        color: var(--accent-dark);
+    }
+
+    .badge-warning {
+        background: #FEF3C7;
+        color: var(--warning);
+    }
+
+    .btn-call { 
+        background: #D1FAE5; 
+        color: var(--accent-dark); 
+        padding: 6px 16px; 
+        border-radius: 20px; 
+        text-decoration: none; 
+        font-size: 12px; 
+        font-weight: 700;
+        transition: var(--transition);
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .btn-call:hover {
+        background: var(--accent-dark);
+        color: white;
+        transform: scale(1.05);
+    }
+
+    /* Listing Cards */
+    .listing-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+        gap: 30px;
+        margin-top: 40px;
+    }
+
+    .listing-card {
+        background: white;
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        transition: var(--transition);
+        position: relative;
+    }
+
+    .listing-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-xl);
+    }
+
+    .listing-badge {
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        background: var(--accent);
+        color: white;
+        padding: 6px 16px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 700;
+        z-index: 1;
+    }
+
+    .listing-image {
+        height: 200px;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+    }
+
+    .listing-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(to top, rgba(0,0,0,0.5), transparent);
+    }
+
+    .listing-content {
+        padding: 24px;
+    }
+
+    .listing-category {
+        color: var(--primary);
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin-bottom: 8px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .listing-title {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 12px;
+        color: var(--text-h);
+    }
+
+    .listing-title a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .listing-meta {
+        display: flex;
+        gap: 16px;
+        margin-bottom: 16px;
+        font-size: 13px;
+        color: var(--text-p);
+    }
+
+    .listing-meta i {
+        color: var(--primary);
+        margin-right: 4px;
+    }
+
+    .listing-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 16px;
+        border-top: 1px solid var(--gray-light);
+    }
+
+    .rating {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        color: var(--warning);
+    }
+
+    .rating span {
+        color: var(--text-p);
+        margin-left: 4px;
+        font-weight: 600;
+    }
+
+    /* Post & Page Layouts */
+    .post-main { 
+        display: grid; 
+        grid-template-columns: 1fr 360px; 
+        gap: 40px; 
+        margin: 40px 0; 
+    }
+
+    .post-content { 
+        background: white; 
+        padding: 48px; 
+        border-radius: var(--radius-lg); 
+        box-shadow: var(--shadow); 
+    }
+
+    .post-meta {
+        display: flex;
+        gap: 24px;
+        margin: 24px 0;
+        padding: 16px 0;
+        border-top: 1px solid var(--gray-light);
+        border-bottom: 1px solid var(--gray-light);
+    }
+
+    .post-meta-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+    }
+
+    .post-meta-item i {
+        color: var(--primary);
+    }
+
+    .static-page { 
+        background: white; 
+        padding: 60px; 
+        border-radius: var(--radius-lg); 
+        box-shadow: var(--shadow); 
+        max-width: 1000px; 
+        margin: 40px auto; 
+    }
+
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        margin: 30px 0;
+    }
+
+    .info-card {
+        background: var(--gray-soft);
+        border-radius: var(--radius-md);
+        padding: 24px;
+        border: 1px solid var(--gray-light);
+    }
+
+    .info-card h4 {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 16px;
+        font-size: 16px;
+    }
+
+    .info-card h4 i {
+        color: var(--primary);
+    }
+
+    .info-list {
+        list-style: none;
+    }
+
+    .info-list li {
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .info-list li i {
+        color: var(--success);
+        font-size: 14px;
+    }
+
+    /* Sidebar */
+    .sidebar-widget { 
+        background: white; 
+        padding: 28px; 
+        border-radius: var(--radius-lg); 
+        margin-bottom: 30px; 
+        border: 1px solid var(--gray-light); 
+        box-shadow: var(--shadow);
+    }
+
+    .sidebar-widget h3 { 
+        font-size: 18px; 
+        margin: 0 0 20px; 
+        color: var(--text-h);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .sidebar-widget h3 i {
+        color: var(--primary);
+    }
+
+    .tag-cloud { 
+        display: flex; 
+        flex-wrap: wrap; 
+        gap: 8px; 
+    }
+
+    .tag-cloud a { 
+        background: var(--gray-soft); 
+        padding: 8px 16px; 
+        border-radius: 20px; 
+        font-size: 13px; 
+        text-decoration: none; 
+        color: var(--text-p); 
+        font-weight: 600;
+        transition: var(--transition);
+        border: 1px solid transparent;
+    }
+
+    .tag-cloud a:hover {
+        background: var(--primary);
+        color: white;
+        transform: translateY(-2px);
+    }
+
+    /* Contact List */
+    .contact-list {
+        list-style: none;
+    }
+
+    .contact-list li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--gray-light);
+    }
+
+    .contact-list li:last-child {
+        border-bottom: none;
+    }
+
+    .contact-list i {
+        width: 32px;
+        height: 32px;
+        background: var(--gray-soft);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--primary);
+    }
+
+    /* Newsletter */
+    .newsletter-box { 
+        background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+        border-radius: var(--radius-xl); 
+        padding: 60px; 
+        text-align: center; 
+        color: white; 
+        margin: 60px 0;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .newsletter-box::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+        animation: rotate 20s linear infinite;
+    }
+
+    @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+
+    .newsletter-box h2 {
+        color: white;
+        font-size: 32px;
+        margin-bottom: 16px;
+    }
+
+    .newsletter-form {
+        display: flex;
+        gap: 12px;
+        max-width: 500px;
+        margin: 30px auto 0;
+        position: relative;
+    }
+
+    .newsletter-form input {
+        flex: 1;
+        border-radius: var(--radius-md);
+        border: 2px solid transparent;
+        padding: 16px 20px;
+        outline: none;
+        font-size: 16px;
+        transition: var(--transition);
+    }
+
+    .newsletter-form input:focus {
+        border-color: var(--primary);
+    }
+
+    .newsletter-form button {
+        background: var(--primary);
+        color: white;
+        border: none;
+        padding: 0 32px;
+        border-radius: var(--radius-md);
+        font-weight: 700;
+        cursor: pointer;
+        transition: var(--transition);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .newsletter-form button:hover {
+        background: var(--primary-dark);
+        transform: translateX(2px);
+    }
+
+    /* Map Container */
+    .map-container {
+        height: 450px;
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        box-shadow: var(--shadow-lg);
+        margin: 40px 0;
+        position: relative;
+    }
+
+    .map-overlay {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        background: white;
+        padding: 16px;
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow);
+        z-index: 1;
+    }
+
+    /* Footer */
+    footer { 
+        background: linear-gradient(135deg, #020617 0%, #0F172A 100%);
+        color: #94A3B8; 
+        padding: 80px 0 30px; 
+        margin-top: 100px;
+        position: relative;
+    }
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1.5fr;
+        gap: 50px;
+        margin-bottom: 50px;
+    }
+
+    .footer-about h3 {
+        color: white;
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .footer-about p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+    }
+
+    .social-links {
+        display: flex;
+        gap: 12px;
+    }
+
+    .social-links a {
+        width: 40px;
+        height: 40px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-decoration: none;
+        transition: var(--transition);
+    }
+
+    .social-links a:hover {
+        background: var(--primary);
+        transform: translateY(-3px);
+    }
+
+    .footer-links h4 {
+        color: white;
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .footer-links ul {
+        list-style: none;
+    }
+
+    .footer-links li {
+        margin-bottom: 12px;
+    }
+
+    .footer-links a {
+        color: #94A3B8;
+        text-decoration: none;
+        font-size: 14px;
+        transition: var(--transition);
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .footer-links a:hover {
+        color: white;
+        transform: translateX(5px);
+    }
+
+    .footer-contact p {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 15px;
+        font-size: 14px;
+    }
+
+    .footer-contact i {
+        color: var(--primary);
+        width: 20px;
+    }
+
+    .footer-bottom {
+        border-top: 1px solid rgba(255,255,255,0.1);
+        padding-top: 30px;
+        text-align: center;
+        font-size: 13px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+        .footer-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 900px) {
+        .post-main { 
+            grid-template-columns: 1fr; 
+        }
+        
+        .hero h1 { 
+            font-size: 36px; 
+        }
+        
+        .search-wrap {
+            flex-direction: column;
+        }
+        
+        .search-filter {
+            width: 100%;
+        }
+        
+        .filter-select {
+            width: 100%;
+            padding: 16px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .nav-menu {
+            display: none;
+        }
+        
+        .footer-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .newsletter-form {
+            flex-direction: column;
+        }
+        
+        .stats-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        
+        .info-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* Animations */
+    .fade-in {
+        animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .slide-in-left {
+        animation: slideInLeft 0.8s ease;
+    }
+
+    @keyframes slideInLeft {
+        from { opacity: 0; transform: translateX(-30px); }
+        to { opacity: 1; transform: translateX(0); }
+    }
+
+    .slide-in-right {
+        animation: slideInRight 0.8s ease;
+    }
+
+    @keyframes slideInRight {
+        from { opacity: 0; transform: translateX(30px); }
+        to { opacity: 1; transform: translateX(0); }
+    }
+
+    /* Loading Spinner */
+    .spinner {
+        width: 40px;
+        height: 40px;
+        border: 4px solid var(--gray-light);
+        border-top-color: var(--primary);
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+        to { transform: rotate(360deg); }
+    }
+
+    /* Scroll to Top */
+    .scroll-top {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        width: 50px;
+        height: 50px;
+        background: var(--primary);
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+        border: none;
+        box-shadow: var(--shadow-lg);
+        z-index: 99;
+    }
+
+    .scroll-top.visible {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .scroll-top:hover {
+        background: var(--primary-dark);
+        transform: translateY(-5px);
+    }
+
+    /* Tooltips */
+    [data-tooltip] {
+        position: relative;
+        cursor: help;
+    }
+
+    [data-tooltip]:before {
+        content: attr(data-tooltip);
+        position: absolute;
+        bottom: 100%;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 8px 12px;
+        background: var(--dark);
+        color: white;
+        font-size: 12px;
+        border-radius: var(--radius-sm);
+        white-space: nowrap;
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+        pointer-events: none;
+        z-index: 100;
+    }
+
+    [data-tooltip]:hover:before {
+        opacity: 1;
+        visibility: visible;
+        transform: translateX(-50%) translateY(-10px);
+    }
+    ]]></b:skin>
+</head>
+<body>
+
+<!-- Scroll to Top Button -->
+<button class='scroll-top' id='scrollTop' onclick='window.scrollTo({top: 0, behavior: "smooth"})'>
+    <i class='fas fa-arrow-up'></i>
+</button>
+
+<!-- Header -->
+<header>
+    <div class='container nav-flex'>
+        <a class='logo' expr:href='data:blog.homepageUrl'>
+            <i class='fas fa-compass'></i> NARSINGDI<span>PRO</span>
+        </a>
+        
+        <div class='nav-menu'>
+            <a class='nav-link' expr:href='data:blog.homepageUrl'><i class='fas fa-home'></i> Home</a>
+            <a class='nav-link' href='/search/label/Emergency'><i class='fas fa-ambulance'></i> Emergency</a>
+            <a class='nav-link' href='/search/label/Business'><i class='fas fa-building'></i> Businesses</a>
+            <a class='nav-link' href='/search/label/Service'><i class='fas fa-concierge-bell'></i> Services</a>
+            <a class='btn-primary' href='/p/add-listing.html'>
+                <i class='fas fa-plus-circle'></i> Add Listing
+            </a>
+        </div>
+        
+        <!-- Mobile menu button would go here -->
+    </div>
+</header>
+
+<b:if cond='data:view.isHomepage'>
+    <!-- Hero Section -->
+    <div class='hero'>
+        <div class='container'>
+            <h1 data-aos='fade-up'>Discover Narsingdi District</h1>
+            <p data-aos='fade-up' data-aos-delay='100'>Your comprehensive guide to local businesses, emergency services, and community resources</p>
+        </div>
+    </div>
+    
+    <div class='container'>
+        <!-- Advanced Search -->
+        <form action='/search' class='search-wrap' data-aos='fade-up' data-aos-delay='200' method='get'>
+            <div class='search-input-group'>
+                <i class='fas fa-search'></i>
+                <input name='q' placeholder='Search for hospitals, police stations, restaurants...' type='text'/>
+            </div>
+            <div class='search-filter'>
+                <select class='filter-select' name='category'>
+                    <option value=''>All Categories</option>
+                    <option value='Hospitals'>Hospitals</option>
+                    <option value='Police'>Police Stations</option>
+                    <option value='Education'>Education</option>
+                    <option value='Banks'>Banks</option>
+                    <option value='Hotels'>Hotels</option>
+                    <option value='Restaurants'>Restaurants</option>
+                </select>
+                <button class='btn-primary' type='submit'>
+                    <i class='fas fa-arrow-right'></i> Search
+                </button>
+            </div>
+        </form>
+        
+        <!-- Stats Section -->
+        <div class='stats-grid'>
+            <div class='stat-card' data-aos='fade-up'>
+                <div class='stat-number'>50+</div>
+                <div class='stat-label'>Police Stations</div>
+            </div>
+            <div class='stat-card' data-aos='fade-up' data-aos-delay='100'>
+                <div class='stat-number'>120+</div>
+                <div class='stat-label'>Hospitals</div>
+            </div>
+            <div class='stat-card' data-aos='fade-up' data-aos-delay='200'>
+                <div class='stat-number'>200+</div>
+                <div class='stat-label'>Businesses</div>
+            </div>
+            <div class='stat-card' data-aos='fade-up' data-aos-delay='300'>
+                <div class='stat-number'>24/7</div>
+                <div class='stat-label'>Emergency Support</div>
+            </div>
+        </div>
+        
+        <!-- Categories -->
+        <h2 class='section-title' data-aos='fade-right'>
+            <i class='fas fa-th-large'></i> Browse by Category
+        </h2>
+        <div class='category-grid'>
+            <a class='category-card' href='/search/label/Hospitals' data-aos='zoom-in'>
+                <span class='category-icon'>🏥</span>
+                <span class='category-label'>Hospitals</span>
+                <span class='category-count'>24 listings</span>
+            </a>
+            <a class='category-card' href='/search/label/Police' data-aos='zoom-in' data-aos-delay='50'>
+                <span class='category-icon'>🚔</span>
+                <span class='category-label'>Police</span>
+                <span class='category-count'>12 stations</span>
+            </a>
+            <a class='category-card' href='/search/label/Education' data-aos='zoom-in' data-aos-delay='100'>
+                <span class='category-icon'>🎓</span>
+                <span class='category-label'>Education</span>
+                <span class='category-count'>45 schools</span>
+            </a>
+            <a class='category-card' href='/search/label/Banks' data-aos='zoom-in' data-aos-delay='150'>
+                <span class='category-icon'>🏦</span>
+                <span class='category-label'>Banks</span>
+                <span class='category-count'>18 branches</span>
+            </a>
+            <a class='category-card' href='/search/label/Hotels' data-aos='zoom-in' data-aos-delay='200'>
+                <span class='category-icon'>🏨</span>
+                <span class='category-label'>Hotels</span>
+                <span class='category-count'>15 hotels</span>
+            </a>
+            <a class='category-card' href='/search/label/Restaurants' data-aos='zoom-in' data-aos-delay='250'>
+                <span class='category-icon'>🍽️</span>
+                <span class='category-label'>Restaurants</span>
+                <span class='category-count'>32 places</span>
+            </a>
+        </div>
+        
+        <!-- Police Stations Table -->
+        <h2 class='section-title' data-aos='fade-right'>
+            <i class='fas fa-shield-alt'></i> Emergency Contacts
+        </h2>
+        <div class='table-container' data-aos='fade-up'>
+            <div class='table-header'>
+                <h3><i class='fas fa-map-marker-alt' style='color: var(--primary);'></i> Police Stations in Narsingdi</h3>
+                <div class='table-actions'>
+                    <button onclick="window.print()"><i class='fas fa-print'></i> Print</button>
+                    <button><i class='fas fa-download'></i> Export</button>
+                </div>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th><i class='fas fa-building'></i> Police Station</th>
+                        <th><i class='fas fa-phone'></i> OC Contact</th>
+                        <th><i class='fas fa-map-pin'></i> Location</th>
+                        <th><i class='fas fa-clock'></i> Status</th>
+                        <th><i class='fas fa-bolt'></i> Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Narsingdi Sadar</strong></td>
+                        <td><i class='fas fa-phone-alt' style='color: var(--primary);'></i> 01713-XXXXXX</td>
+                        <td><i class='fas fa-location-dot'></i> Sadar Road</td>
+                        <td><span class='badge badge-success'><i class='fas fa-check-circle'></i> Open 24/7</span></td>
+                        <td><a class='btn-call' href='tel:01713000000'><i class='fas fa-phone'></i> Call Now</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Madhabdi Thana</strong></td>
+                        <td><i class='fas fa-phone-alt' style='color: var(--primary);'></i> 01713-XXXXXX</td>
+                        <td><i class='fas fa-location-dot'></i> Madhabdi Bazar</td>
+                        <td><span class='badge badge-success'><i class='fas fa-check-circle'></i> Open 24/7</span></td>
+                        <td><a class='btn-call' href='tel:01713000000'><i class='fas fa-phone'></i> Call Now</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Palash Thana</strong></td>
+                        <td><i class='fas fa-phone-alt' style='color: var(--primary);'></i> 01713-XXXXXX</td>
+                        <td><i class='fas fa-location-dot'></i> Ghorashal</td>
+                        <td><span class='badge badge-success'><i class='fas fa-check-circle'></i> Open 24/7</span></td>
+                        <td><a class='btn-call' href='tel:01713000000'><i class='fas fa-phone'></i> Call Now</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Raipura Thana</strong></td>
+                        <td><i class='fas fa-phone-alt' style='color: var(--primary);'></i> 01713-XXXXXX</td>
+                        <td><i class='fas fa-location-dot'></i> Raipura</td>
+                        <td><span class='badge badge-success'><i class='fas fa-check-circle'></i> Open 24/7</span></td>
+                        <td><a class='btn-call' href='tel:01713000000'><i class='fas fa-phone'></i> Call Now</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</b:if>
+
+<!-- Main Content Area -->
+<div class='container'>
+    <b:section id='main-area' showaddelement='yes'>
+        <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog'>
+            <b:includable id='main'>
+                
+                <b:if cond='data:view.isPost'>
+                    <!-- Single Post View -->
+                    <div class='post-main'>
+                        <article class='post-content' data-aos='fade-up'>
+                            <b:loop values='data:posts' var='post'>
+                                <h1 style='font-size: 42px; margin-bottom: 16px;'><data:post.title/></h1>
+                                
+                                <div class='post-meta'>
+                                    <span class='post-meta-item'>
+                                        <i class='fas fa-calendar'></i> <data:post.date/>
+                                    </span>
+                                    <span class='post-meta-item'>
+                                        <i class='fas fa-user'></i> <data:post.author/>
+                                    </span>
+                                    <span class='post-meta-item'>
+                                        <i class='fas fa-folder'></i> <data:post.labels/>
+                                    </span>
+                                </div>
+                                
+                                <b:if cond='data:post.featuredImage'>
+                                    <img expr:src='data:post.featuredImage' style='width:100%; border-radius:16px; margin-bottom:30px;' data-aos='zoom-in'/>
+                                </b:if>
+                                
+                                <div class='info-grid'>
+                                    <div class='info-card'>
+                                        <h4><i class='fas fa-info-circle'></i> Basic Information</h4>
+                                        <ul class='info-list'>
+                                            <li><i class='fas fa-check-circle'></i> <strong>Address:</strong> Narsingdi, Bangladesh</li>
+                                            <li><i class='fas fa-check-circle'></i> <strong>Working Hours:</strong> 09:00 AM - 08:00 PM</li>
+                                            <li><i class='fas fa-check-circle'></i> <strong>Contact:</strong> +880 1XXX-XXXXXX</li>
+                                            <li><i class='fas fa-check-circle'></i> <strong>Verification:</strong> ✓ Verified Official</li>
+                                        </ul>
+                                    </div>
+                                    <div class='info-card'>
+                                        <h4><i class='fas fa-star'></i> Features</h4>
+                                        <ul class='info-list'>
+                                            <li><i class='fas fa-wifi'></i> Free WiFi Available</li>
+                                            <li><i class='fas fa-parking'></i> Parking Available</li>
+                                            <li><i class='fas fa-wheelchair'></i> Wheelchair Accessible</li>
+                                            <li><i class='fas fa-clock'></i> 24/7 Emergency Service</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                
+                                <div class='post-body'>
+                                    <data:post.body/>
+                                </div>
+                                
+                                <!-- Share Buttons -->
+                                <div style='margin-top: 40px; padding-top: 30px; border-top: 1px solid var(--gray-light);'>
+                                    <h4 style='margin-bottom: 20px;'>Share this listing:</h4>
+                                    <div style='display: flex; gap: 12px;'>
+                                        <a href='#' style='background: #1877F2; color: white; padding: 12px 24px; border-radius: var(--radius-md); text-decoration: none;'><i class='fab fa-facebook-f'></i> Facebook</a>
+                                        <a href='#' style='background: #1DA1F2; color: white; padding: 12px 24px; border-radius: var(--radius-md); text-decoration: none;'><i class='fab fa-twitter'></i> Twitter</a>
+                                        <a href='#' style='background: #0A66C2; color: white; padding: 12px 24px; border-radius: var(--radius-md); text-decoration: none;'><i class='fab fa-linkedin-in'></i> LinkedIn</a>
+                                        <a href='#' style='background: #25D366; color: white; padding: 12px 24px; border-radius: var(--radius-md); text-decoration: none;'><i class='fab fa-whatsapp'></i> WhatsApp</a>
+                                    </div>
+                                </div>
+                            </b:loop>
+                        </article>
+                        
+                        <aside>
+                            <div class='sidebar-widget' data-aos='fade-left'>
+                                <h3><i class='fas fa-tags'></i> Related Categories</h3>
+                                <div class='tag-cloud'>
+                                    <b:loop values='data:labels' var='label'>
+                                        <a expr:href='data:label.url'><data:label.name/></a>
+                                    </b:loop>
+                                </div>
+                            </div>
+                            
+                            <div class='sidebar-widget' data-aos='fade-left' data-aos-delay='100'>
+                                <h3><i class='fas fa-phone-alt'></i> Emergency Contacts</h3>
+                                <ul class='contact-list'>
+                                    <li><i class='fas fa-ambulance'></i> <strong>Ambulance:</strong> 01713-XXXXXX</li>
+                                    <li><i class='fas fa-fire-extinguisher'></i> <strong>Fire Service:</strong> 01713-XXXXXX</li>
+                                    <li><i class='fas fa-shield-alt'></i> <strong>Police:</strong> 01713-XXXXXX</li>
+                                    <li><i class='fas fa-bolt'></i> <strong>Electricity:</strong> 01713-XXXXXX</li>
+                                </ul>
+                            </div>
+                            
+                            <div class='sidebar-widget' style='background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: white;' data-aos='fade-left' data-aos-delay='200'>
+                                <h3 style='color: white;'><i class='fas fa-life-ring'></i> Need Emergency Help?</h3>
+                                <p style='color: rgba(255,255,255,0.9); margin-bottom: 20px;'>Contact our 24/7 district support desk for immediate assistance.</p>
+                                <a href='tel:01713000000' style='display: block; background: white; color: var(--primary); text-align: center; padding: 15px; border-radius: var(--radius-md); text-decoration: none; font-weight: 700; margin-bottom: 12px;'>
+                                    <i class='fas fa-phone'></i> Call Emergency
+                                </a>
+                                <a href='/p/contact.html' style='display: block; background: transparent; color: white; text-align: center; padding: 15px; border-radius: var(--radius-md); text-decoration: none; font-weight: 700; border: 2px solid white;'>
+                                    <i class='fas fa-envelope'></i> Send Message
+                                </a>
+                            </div>
+                        </aside>
+                    </div>
+
+                <b:elseif cond='data:view.isPage'/>
+                    <!-- Static Page View -->
+                    <article class='static-page' data-aos='fade-up'>
+                        <b:loop values='data:posts' var='post'>
+                            <h1 style='text-align: center; font-size: 48px; margin-bottom: 30px;'><data:post.title/></h1>
+                            <div class='post-body'>
+                                <data:post.body/>
+                            </div>
+                        </b:loop>
+                    </article>
+
+                <b:else/>
+                    <!-- Blog Listing View -->
+                    <div class='listing-grid'>
+                        <b:loop values='data:posts' var='post'>
+                            <div class='listing-card' data-aos='fade-up'>
+                                <b:if cond='data:post.featuredImage'>
+                                    <div class='listing-image' expr:style='&quot;background-image: url(&quot; + data:post.featuredImage + &quot;)&quot;'>
+                                        <div class='listing-overlay'></div>
+                                    </div>
+                                <b:else/>
+                                    <div class='listing-image' style='background-image: url(https://via.placeholder.com/400x200);'>
+                                        <div class='listing-overlay'></div>
+                                    </div>
+                                </b:if>
+                                <span class='listing-badge'><i class='fas fa-check-circle'></i> Verified</span>
+                                <div class='listing-content'>
+                                    <div class='listing-category'>
+                                        <i class='fas fa-tag'></i> <data:post.labels/>
+                                    </div>
+                                    <h3 class='listing-title'>
+                                        <a expr:href='data:post.url'><data:post.title/></a>
+                                    </h3>
+                                    <p style='color: var(--text-p); font-size: 14px; margin-bottom: 16px;'><data:post.snippet/></p>
+                                    <div class='listing-meta'>
+                                        <span><i class='fas fa-map-marker-alt'></i> Narsingdi</span>
+                                        <span><i class='fas fa-phone'></i> Contact</span>
+                                    </div>
+                                    <div class='listing-footer'>
+                                        <div class='rating'>
+                                            <i class='fas fa-star'></i>
+                                            <i class='fas fa-star'></i>
+                                            <i class='fas fa-star'></i>
+                                            <i class='fas fa-star'></i>
+                                            <i class='fas fa-star-half-alt'></i>
+                                            <span>4.5</span>
+                                        </div>
+                                        <a expr:href='data:post.url' style='color: var(--primary); font-weight: 700; text-decoration: none;'>
+                                            View Details <i class='fas fa-arrow-right'></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </b:loop>
+                    </div>
+                </b:if>
+            </b:includable>
+        </b:widget>
+    </b:section>
+
+    <!-- Homepage Additional Sections -->
+    <b:if cond='data:view.isHomepage'>
+        <!-- Map Section -->
+        <h2 class='section-title' data-aos='fade-right'>
+            <i class='fas fa-map'></i> Interactive District Map
+        </h2>
+        <div class='map-container' data-aos='fade-up'>
+            <div class='map-overlay'>
+                <h4 style='margin-bottom: 8px;'>Quick Navigation</h4>
+                <div style='display: flex; flex-direction: column; gap: 8px;'>
+                    <button class='btn-outline' style='width: 100%;' onclick='zoomToArea("sadar")'>Sadar</button>
+                    <button class='btn-outline' style='width: 100%;' onclick='zoomToArea("madhabdi")'>Madhabdi</button>
+                    <button class='btn-outline' style='width: 100%;' onclick='zoomToArea("palash")'>Palash</button>
+                </div>
+            </div>
+            <iframe allowfullscreen='' height='450' loading='lazy' src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d116666.257018318!2d90.63846664911765!3d23.96677942767936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x37543261a34078e3%3A0x6e7e8b61e27a1e0!2sNarsingdi%20District!5e0!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd' style='border:0; width:100%;'></iframe>
+        </div>
+
+        <!-- Newsletter -->
+        <div class='newsletter-box' data-aos='zoom-in'>
+            <h2><i class='fas fa-bell'></i> Stay Updated</h2>
+            <p>Subscribe to receive daily updates, emergency alerts, and new listings in Narsingdi District</p>
+            <div class='newsletter-form'>
+                <input placeholder='Enter your email address' type='email'/>
+                <button type='button'>
+                    <i class='fas fa-paper-plane'></i> Subscribe
+                </button>
+            </div>
+        </div>
+    </b:if>
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class='container'>
+        <div class='footer-grid'>
+            <div class='footer-about'>
+                <h3><i class='fas fa-compass'></i> NARSINGDI PRO</h3>
+                <p>The official digital directory for Narsingdi District. Providing verified data, emergency contacts, and business listings for citizens and visitors since 2024.</p>
+                <div class='social-links'>
+                    <a href='#'><i class='fab fa-facebook-f'></i></a>
+                    <a href='#'><i class='fab fa-twitter'></i></a>
+                    <a href='#'><i class='fab fa-linkedin-in'></i></a>
+                    <a href='#'><i class='fab fa-youtube'></i></a>
+                    <a href='#'><i class='fab fa-instagram'></i></a>
+                </div>
+            </div>
+            
+            <div class='footer-links'>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href='/'><i class='fas fa-chevron-right'></i> Home</a></li>
+                    <li><a href='/p/about.html'><i class='fas fa-chevron-right'></i> About Us</a></li>
+                    <li><a href='/p/contact.html'><i class='fas fa-chevron-right'></i> Contact</a></li>
+                    <li><a href='/p/emergency.html'><i class='fas fa-chevron-right'></i> Emergency</a></li>
+                    <li><a href='/p/add-listing.html'><i class='fas fa-chevron-right'></i> Add Listing</a></li>
+                </ul>
+            </div>
+            
+            <div class='footer-links'>
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href='/search/label/Hospitals'><i class='fas fa-chevron-right'></i> Hospitals</a></li>
+                    <li><a href='/search/label/Police'><i class='fas fa-chevron-right'></i> Police Stations</a></li>
+                    <li><a href='/search/label/Education'><i class='fas fa-chevron-right'></i> Education</a></li>
+                    <li><a href='/search/label/Banks'><i class='fas fa-chevron-right'></i> Banks</a></li>
+                    <li><a href='/search/label/Hotels'><i class='fas fa-chevron-right'></i> Hotels</a></li>
+                </ul>
+            </div>
+            
+            <div class='footer-contact'>
+                <h4>Contact Info</h4>
+                <p><i class='fas fa-map-marker-alt'></i> Narsingdi Sadar, Narsingdi, Bangladesh</p>
+                <p><i class='fas fa-phone'></i> +880 1713-XXXXXX</p>
+                <p><i class='fas fa-envelope'></i> info@narsingdipro.gov.bd</p>
+                <p><i class='fas fa-clock'></i> Mon - Fri: 9:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+        
+        <div class='footer-bottom'>
+            <p>© 2024 Narsingdi Pro Directory System. All rights reserved. | Built with <i class='fas fa-heart' style='color: var(--danger);'></i> for Narsingdi District</p>
+            <p style='margin-top: 10px;'>
+                <a href='/p/privacy.html' style='color: #94A3B8; text-decoration: none; margin: 0 10px;'>Privacy Policy</a> |
+                <a href='/p/terms.html' style='color: #94A3B8; text-decoration: none; margin: 0 10px;'>Terms of Service</a> |
+                <a href='/p/sitemap.html' style='color: #94A3B8; text-decoration: none; margin: 0 10px;'>Sitemap</a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src='https://unpkg.com/aos@2.3.1/dist/aos.js'></script>
+<script>
+// Initialize AOS
+AOS.init({
+    duration: 800,
+    once: true,
+    offset: 100
+});
+
+// Scroll to top functionality
+window.addEventListener('scroll', function() {
+    var scrollTop = document.getElementById('scrollTop');
+    if (window.pageYOffset > 300) {
+        scrollTop.classList.add('visible');
+    } else {
+        scrollTop.classList.remove('visible');
+    }
+});
+
+// Map zoom functions (placeholder)
+function zoomToArea(area) {
+    console.log('Zooming to:', area);
+    // This would integrate with Google Maps API
+    alert('Map zoom feature - would zoom to ' + area + ' area');
+}
+
+// Search filter enhancements
+document.addEventListener('DOMContentLoaded', function() {
+    var searchInput = document.querySelector('.search-wrap input');
+    if (searchInput) {
+        searchInput.addEventListener('keyup', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                document.querySelector('.search-wrap').submit();
+            }
+        });
+    }
+});
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+
+// Add loading animation to buttons
+document.querySelectorAll('.btn-primary, .btn-outline').forEach(button => {
+    button.addEventListener('click', function() {
+        if (this.classList.contains('btn-primary')) {
+            this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Loading...';
+            setTimeout(() => {
+                this.innerHTML = this.originalHTML || 'Search';
+            }, 2000);
+        }
+    });
+});
+
+// Newsletter subscription
+document.querySelector('.newsletter-form button')?.addEventListener('click', function() {
+    var email = document.querySelector('.newsletter-form input').value;
+    if (email && email.includes('@')) {
+        this.innerHTML = '<i class="fas fa-check"></i> Subscribed!';
+        this.style.background = 'var(--success)';
+        setTimeout(() => {
+            this.innerHTML = '<i class="fas fa-paper-plane"></i> Subscribe';
+            this.style.background = '';
+        }, 3000);
+    } else {
+        alert('Please enter a valid email address');
+    }
+});
+
+// Dynamic year in footer
+document.querySelector('.footer-bottom p:first-child').innerHTML = 
+    document.querySelector('.footer-bottom p:first-child').innerHTML.replace('2024', new Date().getFullYear());
+
+// Table row hover effect enhancement
+document.querySelectorAll('tr').forEach(row => {
+    row.addEventListener('mouseenter', function() {
+        this.style.transition = 'all 0.2s ease';
+    });
+});
+
+// Category cards animation on hover
+document.querySelectorAll('.category-card').forEach(card => {
+    card.addEventListener('mouseenter', function() {
+        this.style.transform = 'translateY(-8px) scale(1.02)';
+    });
+    card.addEventListener('mouseleave', function() {
+        this.style.transform = '';
+    });
+});
+
+// Add tooltips to important elements
+document.querySelectorAll('[data-tooltip]').forEach(el => {
+    el.setAttribute('data-tooltip', el.getAttribute('title') || 'More info');
+    el.removeAttribute('title');
+});
+
+// Mobile menu toggle (placeholder)
+function toggleMobileMenu() {
+    var navMenu = document.querySelector('.nav-menu');
+    navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
+}
+
+// Add mobile menu button if needed
+if (window.innerWidth <= 768) {
+    var header = document.querySelector('.nav-flex');
+    var mobileBtn = document.createElement('button');
+    mobileBtn.innerHTML = '<i class="fas fa-bars"></i>';
+    mobileBtn.style.cssText = 'background: none; border: none; font-size: 24px; cursor: pointer;';
+    mobileBtn.onclick = toggleMobileMenu;
+    header.appendChild(mobileBtn);
+}
+
+// Handle window resize
+window.addEventListener('resize', function() {
+    if (window.innerWidth > 768) {
+        document.querySelector('.nav-menu').style.display = 'flex';
+    } else {
+        document.querySelector('.nav-menu').style.display = 'none';
+    }
+});
+</script>
+
+<!-- Additional interactive features -->
+<script>
+// Featured listings slider
+class ListingSlider {
+    constructor() {
+        this.currentSlide = 0;
+        this.slides = document.querySelectorAll('.listing-card');
+        if (this.slides.length > 3) {
+            this.init();
+        }
+    }
+    
+    init() {
+        // Implementation for slider functionality
+        console.log('Slider initialized');
+    }
+}
+
+// Emergency alert system
+class EmergencyAlert {
+    constructor() {
+        this.checkEmergency();
+        setInterval(() => this.checkEmergency(), 60000); // Check every minute
+    }
+    
+    checkEmergency() {
+        // This would connect to a real API
+        var mockEmergency = Math.random() > 0.9; // 10% chance for demo
+        if (mockEmergency) {
+            this.showAlert();
+        }
+    }
+    
+    showAlert() {
+        var alert = document.createElement('div');
+        alert.innerHTML = `
+            <div style="position: fixed; top: 20px; right: 20px; background: var(--danger); color: white; padding: 20px; border-radius: var(--radius-md); z-index: 9999; box-shadow: var(--shadow-xl);">
+                <i class="fas fa-exclamation-triangle"></i>
+                <strong>Emergency Alert!</strong>
+                <p style="margin-top: 10px;">Heavy traffic reported near Narsingdi Sadar. Please avoid the area.</p>
+                <button onclick="this.parentElement.remove()" style="background: white; color: var(--danger); border: none; padding: 8px 16px; border-radius: var(--radius-sm); margin-top: 10px; cursor: pointer;">Dismiss</button>
+            </div>
+        `;
+        document.body.appendChild(alert);
+        setTimeout(() => alert.remove(), 10000); // Auto remove after 10 seconds
+    }
+}
+
+// Initialize features
+document.addEventListener('DOMContentLoaded', function() {
+    new ListingSlider();
+    new EmergencyAlert();
+    
+    // Add lazy loading to images
+    const images = document.querySelectorAll('img[data-src]');
+    const imageObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const img = entry.target;
+                img.src = img.dataset.src;
+                img.classList.add('fade-in');
+                observer.unobserve(img);
+            }
+        });
+    });
+    
+    images.forEach(img => imageObserver.observe(img));
+});
+
+// Search autocomplete (placeholder)
+const searchInput = document.querySelector('.search-wrap input');
+if (searchInput) {
+    const suggestions = [
+        'Police Station Narsingdi',
+        'Narsingdi Sadar Hospital',
+        'Madhabdi Police Station',
+        'Raipura Health Complex',
+        'Narsingdi Government College'
+    ];
+    
+    searchInput.addEventListener('input', function() {
+        // Implementation for autocomplete
+        console.log('Searching for:', this.value);
+    });
+}
+
+// Dark mode toggle (optional feature)
+function toggleDarkMode() {
+    document.body.classList.toggle('dark-mode');
+    localStorage.setItem('darkMode', document.body.classList.contains('dark-mode'));
+}
+
+// Check for saved dark mode preference
+if (localStorage.getItem('darkMode') === 'true') {
+    document.body.classList.add('dark-mode');
+}
+
+// Add keyboard shortcuts
+document.addEventListener('keydown', function(e) {
+    // Ctrl/Cmd + K to focus search
+    if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+        e.preventDefault();
+        document.querySelector('.search-wrap input').focus();
+    }
+    
+    // Esc to clear search
+    if (e.key === 'Escape') {
+        document.querySelector('.search-wrap input').blur();
+    }
+});
+
+// Performance monitoring
+window.addEventListener('load', function() {
+    if (window.performance) {
+        const perfData = window.performance.timing;
+        const pageLoadTime = perfData.loadEventEnd - perfData.navigationStart;
+        console.log('Page load time:', pageLoadTime, 'ms');
+    }
+});
+
+// Error tracking
+window.addEventListener('error', function(e) {
+    console.error('Runtime error:', e.error);
+    // Could send to error tracking service
+});
+</script>
+
+<!-- Structured data for SEO -->
+<script type='application/ld+json'>
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Narsingdi Pro Directory",
+  "description": "Official directory for Narsingdi District businesses and services",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Narsingdi",
+    "addressRegion": "Dhaka",
+    "addressCountry": "BD"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "23.966779",
+    "longitude": "90.638466"
+  },
+  "url": "https://www.narsingdipro.gov.bd",
+  "telephone": "+8801713XXXXXX"
+}
+</script>
+
+</body>
+</html>
