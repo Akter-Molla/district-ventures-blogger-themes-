@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsversion='3' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<meta charset='UTF-8'/>
+<meta content='width=device-width, initial-scale=1, maximum-scale=5' name='viewport'/>
+<title><data:view.title.escaped/></title>
+<b:include data='blog' name='all-head-content'/>
+
+<!-- Fonts & Icons -->
+<link href='https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap' rel='stylesheet'/>
+<link href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css' rel='stylesheet'/>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css' rel='stylesheet'/>
+
+<b:skin><![CDATA[
+/*
+---------------------------------------------------------
+ADDRESS BAZAR PRO - DYNAMIC DIRECTORY THEME
+---------------------------------------------------------
+*/
+
+/* --- 1. LAYOUT EDITOR DASHBOARD STYLING --- */
+body#layout { background: #f4f7f6; font-family: sans-serif; padding: 20px; }
+body#layout .container-fluid, body#layout .container { width: 100%; padding: 0; }
+body#layout .row { display: flex; flex-wrap: wrap; margin: 0 -10px; }
+body#layout [class*="col-"] { padding: 0 10px; box-sizing: border-box; }
+body#layout .col-md-2 { width: 20%; }
+body#layout .col-md-8 { width: 60%; }
+body#layout .col-md-12 { width: 100%; }
+
+/* Visual Aesthetics for Layout Page */
+body#layout .section { 
+  background: #fff; border: 2px dashed #ccd1d9; 
+  margin-bottom: 15px; padding: 15px; border-radius: 8px; 
+  transition: all 0.3s;
+}
+body#layout .section:hover { border-color: #5d9cec; background: #fff; }
+body#layout .section h4 { margin: 0 0 10px; font-size: 14px; color: #434a54; text-transform: uppercase; letter-spacing: 1px; }
+body#layout .widget { margin: 5px 0; border: 1px solid #e6e9ed; background: #f5f7fa; border-radius: 4px; }
+body#layout .widget .widget-content { padding: 10px; }
+
+/* Specific Section Colors */
+body#layout #section-top-nav { border-color: #28a745; background: #e8f5e9; }
+body#layout #section-header { border-color: #ffc107; background: #fff8e1; }
+body#layout #section-search { border-color: #ffca28; background: #fffde7; }
+body#layout #section-left-sidebar { border-color: #17a2b8; background: #e1f5fe; }
+body#layout #section-main { border-color: #6c757d; background: #ffffff; }
+body#layout #section-right-sidebar { border-color: #6c757d; background: #f8f9fa; }
+body#layout #section-footer { border-color: #343a40; background: #ebeeef; }
+
+/* --- 2. LIVE VIEW STYLES (The Design) --- */
+:root {
+  --primary-green: #28a745;
+  --primary-yellow: #ffc107;
+  --dark-text: #333;
+  --light-bg: #f8f9fa;
+  --border-color: #e9ecef;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--dark-text);
+  background: #fff;
+}
+a { color: #0056b3; text-decoration: none; transition: 0.3s; }
+a:hover { text-decoration: none; color: #003d80; }
+h1, h2, h3, h4, h5, h6 { font-weight: 600; color: #222; }
+
+/* --- UTILITIES --- */
+.bg-ab-green { background-color: var(--primary-green); }
+.bg-ab-yellow { background-color: var(--primary-yellow); }
+.btn-ab-green { background-color: var(--primary-green); color: #fff; border:none; padding: 8px 20px; border-radius: 4px; }
+.btn-ab-green:hover { background-color: #218838; color: #fff; }
+
+/* --- 3. HEADER & NAV --- */
+.top-nav-wrap { background: var(--primary-green); }
+.top-nav-wrap a { color: #fff; }
+.navbar { padding: 0.5rem 1rem; }
+.navbar-dark .navbar-nav .nav-link { color: rgba(255,255,255,0.9); padding: 0.8rem 1rem; font-weight: 500; }
+.navbar-dark .navbar-nav .nav-link:hover { background: rgba(0,0,0,0.1); }
+.navbar-dark .navbar-toggler { border-color: rgba(255,255,255,0.5); }
+
+.header-wrap { background: var(--primary-yellow); padding: 15px 0; border-bottom: 2px solid #e0a800; }
+.logo-img { max-height: 80px; }
+
+/* --- 4. SEARCH BAR --- */
+.search-wrap { background: #ffca28; padding: 10px 0; }
+.letter-search { display: flex; flex-wrap: wrap; justify-content: center; padding: 0; margin: 0; list-style: none; }
+.letter-search li a { 
+  display: inline-block; width: 30px; height: 30px; line-height: 30px; 
+  text-align: center; background: #fff; margin: 2px; border-radius: 4px;
+  font-weight: bold; color: #333; font-size: 13px;
+}
+.letter-search li a:hover { background: var(--primary-green); color: #fff; }
+
+.search-form .form-control { border-radius: 0; border: none; height: 42px; }
+.search-form .btn { border-radius: 0; background: var(--primary-green); color: #fff; padding: 0 25px; }
+
+/* --- 5. SIDEBARS --- */
+.sidebar-widget { background: #fff; border: 1px solid var(--border-color); margin-bottom: 20px; border-radius: 4px; overflow: hidden; }
+.sidebar-title { background: #f8f9fa; padding: 12px 15px; border-bottom: 1px solid var(--border-color); font-size: 16px; color: #333; margin: 0; }
+.sidebar-content { padding: 15px; }
+.sidebar-menu { list-style: none; padding: 0; margin: 0; }
+.sidebar-menu li { border-bottom: 1px solid #f1f1f1; }
+.sidebar-menu li a { display: block; padding: 10px 15px; color: #444; font-size: 14px; }
+.sidebar-menu li a:hover { background: #f9f9f9; color: var(--primary-green); padding-left: 20px; }
+
+/* --- 6. CONTENT SECTIONS --- */
+.section-box { background: #fff; border: 1px solid var(--border-color); margin-bottom: 20px; }
+.section-head { background: #fff; padding: 15px; border-bottom: 2px solid var(--primary-green); display: flex; justify-content: space-between; align-items: center; }
+.section-head h3 { font-size: 18px; margin: 0; color: var(--primary-green); }
+.section-body { padding: 15px; }
+
+/* Category Grid */
+.cat-grid-item { text-align: center; padding: 15px 5px; border: 1px solid #f1f1f1; margin-bottom: 10px; transition: 0.3s; background: #fff; }
+.cat-grid-item:hover { border-color: var(--primary-green); box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.cat-icon { width: 60px; height: 60px; margin: 0 auto 10px; border-radius: 50%; overflow: hidden; background: #f8f9fa; display: flex; align-items: center; justify-content: center; }
+.cat-icon img { max-width: 100%; }
+.cat-grid-item h5 { font-size: 13px; margin: 0; color: #333; }
+
+/* Business Listing Cards (Post Summary) */
+.biz-card { background: #fff; border: 1px solid var(--border-color); margin-bottom: 15px; padding: 15px; transition: 0.3s; display: flex; align-items: center; }
+.biz-card:hover { box-shadow: 0 5px 20px rgba(0,0,0,0.08); }
+.biz-thumb { width: 80px; height: 80px; border-radius: 4px; overflow: hidden; margin-right: 15px; flex-shrink: 0; }
+.biz-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.biz-info h4 { font-size: 16px; margin: 0 0 5px; color: #0056b3; }
+.biz-info p { font-size: 13px; margin: 0; color: #666; }
+.biz-tags span { display: inline-block; background: #e9ecef; padding: 2px 8px; border-radius: 3px; font-size: 11px; margin-right: 5px; margin-top: 5px; color: #555; }
+
+/* Single Post (Profile Page) */
+.profile-header { background: #fff; padding: 30px; border: 1px solid var(--border-color); margin-bottom: 20px; }
+.profile-title { font-size: 28px; color: var(--primary-green); margin-bottom: 10px; }
+.profile-meta { color: #666; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--border-color); }
+.profile-map { height: 300px; background: #f1f1f1; display: flex; align-items: center; justify-content: center; margin: 20px 0; border-radius: 8px; }
+
+/* Ad Slots */
+.ad-slot { background: #f8f9fa; border: 1px dashed #ccc; min-height: 100px; display: flex; align-items: center; justify-content: center; color: #aaa; font-size: 12px; margin-bottom: 15px; text-align: center; }
+
+/* Footer */
+.footer { background: #343a40; color: #aaa; padding: 50px 0 20px; margin-top: 40px; }
+.footer h4 { color: #fff; font-size: 18px; margin-bottom: 20px; }
+.footer ul { list-style: none; padding: 0; }
+.footer ul li { margin-bottom: 8px; }
+.footer ul li a { color: #aaa; }
+.footer ul li a:hover { color: #fff; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .letter-search { display: none; } /* Hide letters on mobile to save space */
+  .biz-card { flex-direction: column; text-align: center; }
+  .biz-thumb { margin: 0 0 15px 0; }
+}
+]]></b:skin>
+
+</head>
+<body>
+
+<!-- ========== 1. TOP NAVIGATION (Green Bar) ========== -->
+<b:section id='section-top-nav' class='top-nav-wrap' showaddelement='yes'>
+  <b:widget id='PageList1' locked='false' title='Navigation' type='PageList' version='2'>
+    <b:includable id='main'>
+      <nav class='navbar navbar-expand-lg navbar-dark container'>
+        <a class='navbar-brand d-lg-none' href='#'>Menu</a>
+        <button aria-controls='navContent' aria-expanded='false' aria-label='Toggle navigation' class='navbar-toggler' data-target='#navContent' data-toggle='collapse' type='button'>
+          <span class='navbar-toggler-icon'/>
+        </button>
+        <div class='collapse navbar-collapse' id='navContent'>
+          <ul class='navbar-nav mr-auto'>
+            <li class='nav-item active'>
+              <a class='nav-link' expr:href='data:blog.homepageUrl'>Home</a>
+            </li>
+            <b:loop values='data:links' var='link'>
+              <li class='nav-item'>
+                <a class='nav-link' expr:href='data:link.href'><data:link.title/></a>
+              </li>
+            </b:loop>
+          </ul>
+          <span class='navbar-text'>
+            <a href='#'>Login</a> | <a href='#'>Register</a>
+          </span>
+        </div>
+      </nav>
+    </b:includable>
+  </b:widget>
+</b:section>
+
+<!-- ========== 2. HEADER (Yellow Bar) ========== -->
+<b:section id='section-header' class='header-wrap' showaddelement='yes'>
+  <b:widget id='Header1' locked='false' title='AddressBazar (Header)' type='Header' version='2'>
+    <b:includable id='main'>
+      <div class='container'>
+        <div class='row align-items-center'>
+          <div class='col-6 col-md-3'>
+             <b:if cond='data:useImage'>
+                <a expr:href='data:blog.homepageUrl'><img expr:src='data:imageSrc' class='logo-img' alt='Logo'/></a>
+             <b:else/>
+                <a expr:href='data:blog.homepageUrl'><h1 style='color:#333; font-size:24px; font-weight:800; margin:0'><data:title/></h1></a>
+             </b:if>
+          </div>
+          <div class='col-md-9 d-none d-md-block'>
+             <!-- Header Ad Slot -->
+             <div class='ad-slot' style='height:90px;'>Header Ad (728x90)</div>
+          </div>
+        </div>
+      </div>
+    </b:includable>
+  </b:widget>
+</b:section>
+
+<!-- ========== 3. SEARCH & A-Z BAR ========== -->
+<div class='search-wrap'>
+  <div class='container'>
+    <div class='row align-items-center'>
+      <div class='col-md-3 d-none d-md-block'>
+         <!-- A-Z Dynamic Loop -->
+         <ul class='letter-search'>
+            <b:loop values='["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O","P","Q","R","S","T","U","V","W","X","Y","Z"]' var='char'>
+               <li><a expr:href='data:blog.searchUrl + "?q=" + data:char'><data:char/></a></li>
+            </b:loop>
+         </ul>
+      </div>
+      <div class='col-md-6 col-12'>
+        <form class='search-form' action='/search' method='get'>
+          <div class='input-group'>
+            <input class='form-control' name='q' placeholder='Search for businesses, services...' type='text'/>
+            <div class='input-group-append'>
+              <button class='btn' type='submit'><i class='fa fa-search'></i> Search</button>
+            </div>
+          </div>
+        </form>
+      </div>
+      <div class='col-md-3 text-right d-none d-md-block'>
+         <img src='https://via.placeholder.com/200x40?text=Ad' alt='Ad'/>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 4. MAIN CONTENT AREA ========== -->
+<div class='container-fluid mt-3'>
+  <div class='row'>
+    
+    <!-- LEFT SIDEBAR (Categories) -->
+    <div class='col-md-2'>
+      <b:section id='section-left-sidebar' showaddelement='yes'>
+        <!-- Categories Widget -->
+        <b:widget id='Label1' locked='false' title='Categories' type='Label' version='2'>
+          <b:includable id='main'>
+            <div class='sidebar-widget'>
+              <h3 class='sidebar-title'><data:title/></h3>
+              <ul class='sidebar-menu'>
+                <b:loop values='data:labels' var='label'>
+                  <li>
+                    <a expr:href='data:label.url'>
+                      <i class='fa fa-folder'></i> <data:label.name/> <span class='float-right'>(<data:label.count/>)</span>
+                    </a>
+                  </li>
+                </b:loop>
+              </ul>
+            </div>
+          </b:includable>
+        </b:widget>
+        
+        <!-- Left Ad Widget -->
+        <b:widget id='HTML1' locked='false' title='Left Ad' type='HTML' version='2'>
+          <b:includable id='main'>
+            <div class='sidebar-widget'>
+               <div class='sidebar-body p-0 text-center'>
+                 <data:content/>
+               </div>
+            </div>
+          </b:includable>
+        </b:widget>
+      </b:section>
+    </div>
+    
+    <!-- MAIN CONTENT (Listings) -->
+    <div class='col-md-8'>
+      <b:section id='section-main' showaddelement='yes'>
+        
+        <!-- Popular Categories Grid (HTML Widget) -->
+        <b:widget id='HTML2' locked='false' title='Popular Categories' type='HTML' version='2'>
+          <b:includable id='main'>
+            <div class='section-box'>
+              <div class='section-head'>
+                <h3><i class='fa fa-star'></i> <data:title/></h3>
+                <a class='btn btn-sm btn-outline-success' href='#'>View All</a>
+              </div>
+              <div class='section-body'>
+                <div class='row'>
+                   <!-- User can edit this HTML content in Layout to add icons -->
+                   <div class='col-4 col-md-2'>
+                     <a class='cat-grid-item d-block' href='/search/label/Hospital'>
+                       <div class='cat-icon'><i class='fa fa-hospital fa-2x text-success'></i></div>
+                       <h5>Hospital</h5>
+                     </a>
+                   </div>
+                   <div class='col-4 col-md-2'>
+                     <a class='cat-grid-item d-block' href='/search/label/Restaurant'>
+                       <div class='cat-icon'><i class='fa fa-utensils fa-2x text-danger'></i></div>
+                       <h5>Restaurant</h5>
+                     </a>
+                   </div>
+                   <div class='col-4 col-md-2'>
+                     <a class='cat-grid-item d-block' href='/search/label/IT'>
+                       <div class='cat-icon'><i class='fa fa-laptop fa-2x text-info'></i></div>
+                       <h5>IT Services</h5>
+                     </a>
+                   </div>
+                   <div class='col-4 col-md-2'>
+                     <a class='cat-grid-item d-block' href='/search/label/Construction'>
+                       <div class='cat-icon'><i class='fa fa-building fa-2x text-warning'></i></div>
+                       <h5>Construction</h5>
+                     </a>
+                   </div>
+                   <div class='col-4 col-md-2'>
+                     <a class='cat-grid-item d-block' href='/search/label/Travel'>
+                       <div class='cat-icon'><i class='fa fa-plane fa-2x text-primary'></i></div>
+                       <h5>Travel</h5>
+                     </a>
+                   </div>
+                   <div class='col-4 col-md-2'>
+                     <a class='cat-grid-item d-block' href='/search/label/Education'>
+                       <div class='cat-icon'><i class='fa fa-graduation-cap fa-2x text-secondary'></i></div>
+                       <h5>Education</h5>
+                     </a>
+                   </div>
+                </div>
+              </div>
+            </div>
+          </b:includable>
+        </b:widget>
+
+        <!-- Main Blog Widget (The Directory Logic) -->
+        <b:widget id='Blog1' locked='true' title='Business Listings' type='Blog' version='2'>
+          <b:includable id='main' var='this'>
+            
+            <!-- Ad Slot Top -->
+            <div class='ad-slot mb-4'>Ad Space - Responsive</div>
+
+            <!-- Search Page Title -->
+            <b:if cond='data:view.search.query'>
+              <div class='section-box mb-3 p-3'>
+                <h4>Search results for: <mark><data:view.search.query/></mark></h4>
+              </div>
+            </b:if>
+            
+            <!-- Label Page Title -->
+            <b:if cond='data:view.search.label'>
+              <div class='section-box mb-3 p-3'>
+                <h4>Category: <span class='text-success'><data:view.search.label/></span></h4>
+              </div>
+            </b:if>
+
+            <!-- INDEX VIEW (Grid of Businesses) -->
+            <b:if cond='data:view.isMultipleItems'>
+              <div class='section-box'>
+                <div class='section-head'>
+                   <h3><i class='fa fa-list'></i> Latest Listings</h3>
+                </div>
+                <div class='section-body'>
+                   <b:loop values='data:posts' var='post'>
+                     <article class='biz-card'>
+                       <div class='biz-thumb'>
+                         <b:if cond='data:post.featuredImage'>
+                           <img expr:alt='data:post.title' expr:src='resizeImage(data:post.featuredImage, 100, "1:1")'/>
+                         <b:else/>
+                           <img src='https://via.placeholder.com/80x80?text=No+Img'/>
+                         </b:if>
+                       </div>
+                       <div class='biz-info'>
+                          <h4><a expr:href='data:post.url'><data:post.title/></a></h4>
+                          <p class='text-muted small'>
+                             <b:if cond='data:post.labels'>
+                               <i class='fa fa-folder'></i> 
+                               <b:loop values='data:post.labels' var='label'><a expr:href='data:label.url'><data:label.name/></a><b:if cond='not data:label.isLast'>, </b:if></b:loop>
+                             </b:if>
+                          </p>
+                          <div class='biz-tags'>
+                             <span><i class='fa fa-map-marker-alt'></i> Location</span>
+                             <span><i class='fa fa-phone'></i> Contact</span>
+                             <span style='color:#28a745;'><i class='fa fa-check-circle'></i> Verified</span>
+                          </div>
+                       </div>
+                     </article>
+                   </b:loop>
+                </div>
+              </div>
+              
+              <!-- Pagination -->
+              <div class='text-center mt-4'>
+                <b:if cond='data:olderPageUrl'>
+                  <a class='btn btn-ab-green' expr:href='data:olderPageUrl'>Load More Businesses</a>
+                </b:if>
+              </div>
+            </b:if>
+
+            <!-- SINGLE POST VIEW (Business Profile) -->
+            <b:if cond='data:view.isPost'>
+              <b:loop values='data:posts' var='post'>
+                <article class='profile-header'>
+                   <div class='row'>
+                     <div class='col-md-12'>
+                       <h1 class='profile-title'><data:post.title/></h1>
+                       <div class='profile-meta'>
+                         <span class='mr-3'><i class='fa fa-folder-open'></i> <b:loop values='data:post.labels' var='label'><a expr:href='data:label.url'><data:label.name/></a><b:if cond='not data:label.isLast'>, </b:if></b:loop></span>
+                         <span class='mr-3 text-success'><i class='fa fa-check-circle'></i> Verified Business</span>
+                       </div>
+                       
+                       <!-- Quick Action Buttons -->
+                       <div class='mb-4'>
+                         <a class='btn btn-ab-green' href='tel:01xxxxxxxxx'><i class='fa fa-phone'></i> Call Now</a>
+                         <a class='btn btn-outline-secondary' href='#'><i class='fa fa-envelope'></i> Send Email</a>
+                       </div>
+
+                       <!-- Description -->
+                       <div class='content-body'>
+                         <data:post.body/>
+                       </div>
+
+                       <!-- Map Placeholder -->
+                       <div class='profile-map'>
+                         <div class='text-center text-muted'>
+                           <i class='fa fa-map-marked-alt fa-3x mb-2'></i>
+                           <p>Google Map Location</p>
+                           <small>Edit this post in HTML to embed Google Map iframe</small>
+                         </div>
+                       </div>
+
+                       <!-- Reviews Section -->
+                       <h4 class='mt-5 mb-3'><i class='fa fa-comments'></i> Reviews (<data:post.numberOfComments/>)</h4>
+                       <div id='comments'>
+                         <b:include data='post' name='comments'/>
+                       </div>
+                     </div>
+                   </div>
+                </article>
+                
+                <!-- Schema for SEO -->
+                <script type='application/ld+json'>
+                {
+                  "@context": "https://schema.org",
+                  "@type": "LocalBusiness",
+                  "name": "<data:post.title/>",
+                  "description": "<data:post.snippets.short/>",
+                  "url": "<data:post.url/>"
+                }
+                </script>
+              </b:loop>
+            </b:if>
+          </b:includable>
+          
+          <b:includable id='comments' var='post'>
+             <!-- Simple Comment List -->
+             <div class='list-group'>
+                <b:loop values='data:post.comments' var='comment'>
+                   <div class='list-group-item'>
+                     <div class='d-flex w-100 justify-content-between'>
+                       <h5 class='mb-1'><data:comment.author.name/></h5>
+                       <small><data:comment.date/></small>
+                     </div>
+                     <p class='mb-1'><data:comment.body/></p>
+                   </div>
+                </b:loop>
+             </div>
+             <div class='mt-3'>
+               <a class='btn btn-sm btn-ab-green' expr:href='data:post.commentFormIframeSrc' target='_blank'>Write a Review</a>
+             </div>
+          </b:includable>
+          <b:includable id='postQuickEdit' var='post'/>
+          <b:includable id='headerByline' var='post'/>
+          <b:includable id='post' var='post'/>
+          <b:includable id='postBody' var='post'/>
+          <b:includable id='postFooter' var='post'/>
+          <b:includable id='feedLinks'/>
+          <b:includable id='feedLinksBody' var='links'/>
+          <b:includable id='postCommentsLink' var='post'/>
+        </b:widget>
+      </b:section>
+    </div>
+
+    <!-- RIGHT SIDEBAR (Ads & Services) -->
+    <div class='col-md-2'>
+      <b:section id='section-right-sidebar' showaddelement='yes'>
+        <b:widget id='HTML3' locked='false' title='Services' type='HTML' version='2'>
+          <b:includable id='main'>
+             <div class='sidebar-widget'>
+                <h3 class='sidebar-title'><data:title/></h3>
+                <div class='sidebar-body text-center'>
+                   <data:content/>
+                </div>
+             </div>
+          </b:includable>
+        </b:widget>
+        <b:widget id='PopularPosts1' locked='false' title='Popular' type='PopularPosts' version='2'>
+          <b:includable id='main'>
+             <div class='sidebar-widget'>
+                <h3 class='sidebar-title'><data:title/></h3>
+                <ul class='sidebar-menu'>
+                   <b:loop values='data:posts' var='post'>
+                     <li><a expr:href='data:post.url'><data:post.title/></a></li>
+                   </b:loop>
+                </ul>
+             </div>
+          </b:includable>
+        </b:widget>
+      </b:section>
+    </div>
+    
+  </div>
+</div>
+
+<!-- ========== 5. FOOTER ========== -->
+<footer class='footer'>
+  <div class='container'>
+    <b:section id='section-footer' showaddelement='yes'>
+      <b:widget id='HTML4' locked='false' title='About Us' type='HTML' version='2'>
+        <b:includable id='main'>
+          <div class='row'>
+             <div class='col-md-4 mb-4'>
+               <h4><data:title/></h4>
+               <p class='text-justify'><data:content/></p>
+             </div>
+          </div>
+        </b:includable>
+      </b:widget>
+      <b:widget id='LinkList2' locked='false' title='Quick Links' type='LinkList' version='2'>
+        <b:includable id='main'>
+          <div class='row'>
+             <div class='col-md-4 mb-4'>
+               <h4><data:title/></h4>
+               <ul><b:loop values='data:links' var='link'><li><a expr:href='data:link.target'><data:link.name/></a></li></b:loop></ul>
+             </div>
+          </div>
+        </b:includable>
+      </b:widget>
+       <b:widget id='HTML5' locked='false' title='Contact' type='HTML' version='2'>
+        <b:includable id='main'>
+          <div class='row'>
+             <div class='col-md-4 mb-4'>
+               <h4><data:title/></h4>
+               <p><data:content/></p>
+             </div>
+          </div>
+        </b:includable>
+      </b:widget>
+    </b:section>
+    
+    <div class='footer-bottom text-center pt-4 mt-4 border-top'>
+      <p class='mb-0'>&#169; 2026 AddressBazar - All Rights Reserved. | Powered by Blogger</p>
+    </div>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src='https://code.jquery.com/jquery-3.5.1.slim.min.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js'></script>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js'></script>
+
+</body>
+</html>
